@@ -33,13 +33,14 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .r p{margin:4px 0 0;white-space:pre-line}
 .r small{color:var(--dim)}
 .empty{color:var(--dim)}
+.ok{color:#5fd38d}
 </style>
 </head>
 <body>
 <nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/" aria-current="page">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <main>
 <h1>Completed missions</h1>
-<p class="sub">Every result people sent through the mission form, in public. Results are checked by people; ones marked as spam or wrong are removed. <span id="upd"></span></p>
+<p class="sub">Every result people sent through the mission form, in public. An AI review agent checks each result against its sources every day and marks the good ones "checked"; spam and results that sources contradict are removed. Anyone can challenge a decision on GitHub. <span id="upd"></span></p>
 <div class="stats"><div><b id="s-res">0</b><span>results sent</span></div><div><b id="s-ppl">0</b><span>people</span></div><div><b id="s-ms">0</b><span>missions with a result</span></div></div>
 
 <h2>Leaderboard</h2>
@@ -62,7 +63,7 @@ Promise.all([fetch("/data/graph.json").then(r=>r.json()),fetch("/data/completed.
   $("s-res").textContent=items.length;$("s-ppl").textContent=lb.length;$("s-ms").textContent=new Set(items.map(i=>i.mission)).size;
   $("lb").innerHTML=lb.length?lb.slice(0,50).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><a class="who" href="https://github.com/${encodeURIComponent(p.login)}"><img src="${esc(safeUrl(p.avatar))}" alt="" loading="lazy">${esc(p.login)}</a></td><td class="n">${p.n}</td><td class="n">${p.ms.size}</td></tr>`).join(""):`<tr><td colspan="4" class="empty">Nobody yet. The first result puts you at number one.</td></tr>`;
   $("ms").innerHTML=g.missions.map(m=>{const rs=items.filter(i=>i.mission===m.id);
-    return `<section class="m" id="${esc(m.id)}"><h3>${esc(m.title)}</h3><div class="meta">${esc(m.time)} · ${rs.length} result${rs.length===1?"":"s"} · <a href="/#${esc(m.id)}">Do this mission</a></div>${rs.length?rs.map(r=>`<div class="r"><small><a href="https://github.com/${encodeURIComponent(r.login)}">${esc(r.login)}</a> · ${esc((r.created_at||"").slice(0,10))} · <a href="${esc(safeUrl(r.url))}">full result</a></small><p>${esc(r.summary)}</p></div>`).join(""):`<p class="empty">No results yet.</p>`}</section>`}).join("");
+    return `<section class="m" id="${esc(m.id)}"><h3>${esc(m.title)}</h3><div class="meta">${esc(m.time)} · ${rs.length} result${rs.length===1?"":"s"} · <a href="/#${esc(m.id)}">Do this mission</a></div>${rs.length?rs.map(r=>`<div class="r"><small><a href="https://github.com/${encodeURIComponent(r.login)}">${esc(r.login)}</a> · ${esc((r.created_at||"").slice(0,10))} ${r.verified?" · <span class=\"ok\">checked</span>":""} · <a href="${esc(safeUrl(r.url))}">full result</a></small><p>${esc(r.summary)}</p></div>`).join(""):`<p class="empty">No results yet.</p>`}</section>`}).join("");
   if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}
 });
 }
