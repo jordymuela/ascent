@@ -2,3 +2,12 @@ nav.top{position:sticky;top:0;z-index:20;display:flex;gap:4px 18px;flex-wrap:wra
 nav.top a{color:#a6b8d0;text-decoration:none;padding:6px 0}
 nav.top a:hover,nav.top a[aria-current]{color:#e9f2ff}
 nav.top .brand{color:#e9f2ff;font-weight:600;margin-right:auto}
+nav.top select.lang{font:inherit;color:#e9f2ff;background:#0b1226;border:1px solid #2a3a63;border-radius:8px;min-height:36px;padding:0 8px;cursor:pointer}
+.ai-note{padding:8px max(5vw,16px);background:#0b1226;color:#a6b8d0;font:14px/1.4 "Hanken Grotesk",system-ui,sans-serif;border-bottom:1px solid #1f2b4a}
+.ai-note a{color:#8fd3ff}
+[dir=rtl] nav.top .brand{margin-right:0;margin-left:auto}
+[dir=rtl] .mv{border-left:0;border-right:3px solid #ff5c8a;padding:4px 14px 4px 0}
+[dir=rtl] .m ol,[dir=rtl] ul{padding-left:0;padding-right:20px}
+[dir=rtl] .road,[dir=rtl] .ends,[dir=rtl] .dots{direction:ltr}
+nav.top .brand{display:inline-flex;align-items:center;gap:8px}
+nav.top .brand img{display:block}

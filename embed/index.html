@@ -4,9 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Embed the Kardashev counter · Ascent</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%238fd3ff'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta name="theme-color" content="#050814">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
 <style>
 :root{color-scheme:dark}
 body{margin:0;background:#050814;color:#e9f2ff;font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
@@ -21,24 +29,26 @@ button{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius
 </style>
 </head>
 <body>
-<nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <main>
-<h1>Embed the live Kardashev counter</h1>
-<p>Put humanity's live position on the Kardashev scale on your blog, newsletter page or dashboard. It ticks in real time from the latest world energy figures and links back to Ascent.</p>
-<h2>Dark</h2>
-<iframe src="/embed/counter.html" title="Kardashev counter"></iframe>
-<h2>Light</h2>
-<iframe src="/embed/counter.html?theme=light" title="Kardashev counter, light"></iframe>
-<h2>Code</h2>
+<h1 data-i18n="embed.title">Embed the live Kardashev counter</h1>
+<p data-i18n="embed.sub"></p>
+<h2 data-i18n="embed.dark">Dark</h2>
+<iframe id="f1" src="/embed/counter.html" title="Kardashev counter"></iframe>
+<h2 data-i18n="embed.light">Light</h2>
+<iframe id="f2" src="/embed/counter.html?theme=light" title="Kardashev counter, light"></iframe>
+<h2 data-i18n="embed.code">Code</h2>
 <pre id="code"></pre>
-<button id="copy">Copy code</button>
-<h2>How it's calculated</h2>
-<p>Humanity used about 600 exajoules in 2025, an average of 19.0 terawatts (Energy Institute Statistical Review 2026). Sagan's formula K = (log₁₀ P − 6) / 10, with P in watts, gives 0.7286. The counter grows that power at 1.7% a year, the 2025 growth rate, so it is an estimate between yearly data releases, not a live meter reading.</p>
+<button id="copy" data-i18n="embed.copy">Copy code</button>
+<h2 data-i18n="embed.how">How it's calculated</h2>
+<p data-i18n="embed.howtext"></p>
 </main>
 <script>
-const code=`<iframe src="${location.origin}/embed/counter.html" title="Humanity on the Kardashev scale" width="460" height="110" style="border:0;border-radius:12px;max-width:100%" loading="lazy"></iframe>`;
+const L=i18n.lang==="en"?"":"?lang="+i18n.lang;
+if(L){document.getElementById("f1").src="/embed/counter.html"+L;document.getElementById("f2").src="/embed/counter.html"+L+"&theme=light";}
+const code=`<iframe src="${location.origin}/embed/counter.html${L}" title="Humanity on the Kardashev scale" width="460" height="110" style="border:0;border-radius:12px;max-width:100%" loading="lazy"></iframe>`;
 document.getElementById("code").textContent=code;
-document.getElementById("copy").addEventListener("click",async e=>{try{await navigator.clipboard.writeText(code);e.target.textContent="Copied";}catch(_){}});
+document.getElementById("copy").addEventListener("click",async e=>{try{await navigator.clipboard.writeText(code);e.target.textContent=i18n.t("embed.copied");}catch(_){}});
 </script>
 </body>
 </html>

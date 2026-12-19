@@ -19,20 +19,23 @@ a{color:inherit;text-decoration:none;display:block;width:100%;padding:14px 18px;
 </head>
 <body>
 <a href="/" target="_blank" rel="noopener" id="link">
-  <div class="k">Humanity: <b id="k">K 0.7286</b> of Type I</div>
+  <div class="k" id="kl">Humanity: <b id="k">K 0.7286</b> of Type I</div>
   <div class="bar"><i id="bar"></i></div>
-  <div class="s">Energy used today so far: <span class="e" id="e">0</span> · Kardashev scale, live from Ascent</div>
+  <div class="s"><span id="tl">Energy used today so far:</span> <span class="e" id="e">0</span> · <span id="sl">Kardashev scale, live from Ascent</span></div>
 </a>
 <script>
 // Based on 600 EJ in 2025 (Energy Institute 2026) = 19.0 TW average; Sagan's K = (log10 P - 6) / 10.
 const P0=1.90e13, G=0.017, T0=Date.UTC(2025,6,2); // mid-2025 reference, 1.7%/yr growth
 const q=new URLSearchParams(location.search);
+const LANG=(q.get("lang")||"en").replace(/[^a-z]/g,"").slice(0,2)||"en";
+if(LANG!=="en"){document.documentElement.lang=LANG;if(LANG==="ar")document.documentElement.dir="rtl";
+  fetch("/i18n/"+LANG+".json").then(r=>r.ok?r.json():{}).then(S=>{if(S["counter.k"]){document.getElementById("kl").innerHTML=S["counter.k"];}if(S["counter.today"])document.getElementById("tl").textContent=S["counter.today"];if(S["counter.src"])document.getElementById("sl").textContent=S["counter.src"];}).catch(()=>{});}
 if(q.get("theme")==="light")document.body.classList.add("light");
 document.getElementById("link").href=location.origin+"/";
 const site=q.get("site");if(site&&/^https:\/\//.test(site))document.getElementById("link").href=site;
 function fmt(j){const u=[["ZJ",1e21],["EJ",1e18],["PJ",1e15],["TJ",1e12]];for(const[n,v]of u)if(j>=v)return (j/v).toFixed(j/v<10?3:1)+" "+n;return j.toExponential(2)+" J";}
 function tick(){const now=Date.now(),yrs=(now-T0)/3.15576e10,P=P0*Math.pow(1+G,yrs),K=(Math.log10(P)-6)/10;
-  document.getElementById("k").textContent="K "+K.toFixed(5);
+  const ke=document.getElementById("k");if(ke)ke.textContent="K "+K.toLocaleString(LANG,{minimumFractionDigits:5,maximumFractionDigits:5});
   document.getElementById("bar").style.width=(((K-0)/1)*100).toFixed(2)+"%";
   const mid=new Date();mid.setUTCHours(0,0,0,0);document.getElementById("e").textContent=fmt(P*(now-mid)/1000);
   requestAnimationFrame(tick);}

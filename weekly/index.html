@@ -6,9 +6,17 @@
 <title>What moved this week · Ascent</title>
 <meta name="description" content="A weekly digest of research that shifted the picture on the barriers between humanity and a Type I civilization.">
 <link rel="alternate" type="application/rss+xml" title="Ascent: what moved" href="/feed.xml">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%238fd3ff'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta name="theme-color" content="#050814">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
 <style>
 :root{color-scheme:dark}
 body{margin:0;background:#050814;color:#e9f2ff;font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif}
@@ -23,21 +31,22 @@ h2{font-weight:600;font-size:21px;margin:36px 0 6px}
 </style>
 </head>
 <body>
-<nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <main>
-<h1>What moved</h1>
-<p class="sub">Every day an AI agent reads new arXiv papers on each barrier and notes the few that change the picture. Here they are, week by week. Follow along with the <a href="/feed.xml">RSS feed</a>; an email version is coming.</p>
+<h1 data-i18n="weekly.title">What moved</h1>
+<p class="sub" data-i18n="weekly.sub"></p>
 <div id="weeks"></div>
 </main>
 <script>
 {
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function monday(d){const t=new Date(d+"T00:00:00Z");const w=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-w);return t.toISOString().slice(0,10);}
-fetch("/data/graph.json").then(r=>r.json()).then(g=>{
+const {t,date}=i18n;
+function monday(d){const x=new Date(d+"T00:00:00Z");const w=(x.getUTCDay()+6)%7;x.setUTCDate(x.getUTCDate()-w);return x.toISOString().slice(0,10);}
+i18n.graph().then(g=>{
   const by={};(g.moves||[]).forEach(m=>{(by[monday(m.date)]=by[monday(m.date)]||[]).push(m);});
   const weeks=Object.keys(by).sort().reverse();
   const title=id=>{const n=g.nodes.find(x=>x.id===id);if(!n)return"";const b=g.nodes.find(x=>x.id===n.parent);return (b?b.title+" · ":"")+n.title;};
-  document.getElementById("weeks").innerHTML=weeks.length?weeks.map(w=>`<h2>Week of ${new Date(w+"T00:00:00Z").toLocaleDateString(undefined,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})}</h2>`+by[w].map(m=>`<div class="mv"><b>${esc(m.headline)}</b><span>${esc(m.date)} · ${esc(title(m.node))}${/^https:\/\//.test(m.url)?` · <a href="${esc(m.url)}">paper</a>`:""}</span></div>`).join("")).join(""):`<p class="sub">The first moves land after the agent's next daily run.</p>`;
+  document.getElementById("weeks").innerHTML=weeks.length?weeks.map(w=>`<h2>${esc(t("weekly.week",{d:date(w,{day:"numeric",month:"long",year:"numeric"})}))}</h2>`+by[w].map(m=>`<div class="mv"><b>${esc(m.headline)}</b><span>${esc(date(m.date,{day:"numeric",month:"short"}))} · ${esc(title(m.node))}${/^https:\/\//.test(m.url)?` · <a href="${esc(m.url)}">${esc(t("moved.paper"))}</a>`:""}</span></div>`).join("")).join(""):`<p class="sub">${esc(t("weekly.none"))}</p>`;
 });
 }
 </script>

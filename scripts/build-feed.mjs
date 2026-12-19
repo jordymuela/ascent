@@ -1,6 +1,6 @@
 // Builds feed.xml (RSS) from the "moves" in data/graph.json.
 import { readFileSync, writeFileSync } from "node:fs";
-const site = (process.env.SITE_URL || "https://ascent.vercel.app").replace(/\/$/, "");
+const site = (process.env.SITE_URL || "https://ascent-type1.vercel.app").replace(/\/$/, "");
 const g = JSON.parse(readFileSync("data/graph.json", "utf8"));
 const x = (s) => String(s ?? "").replace(/[<>&'"]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c]));
 const nodeTitle = (id) => {

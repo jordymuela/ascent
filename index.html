@@ -8,9 +8,17 @@
 <meta property="og:title" content="Ascent: what stands between us and Type I">
 <meta property="og:description" content="Nine barriers, the latest research on each, and small missions anyone can take on.">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%238fd3ff'/%3E%3C/svg%3E">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta name="theme-color" content="#050814">
 <link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -80,47 +88,49 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <header class="band"><div class="wrap hero"><div>
  <h1>Ascent</h1>
- <p class="lede">A live map of what stops humanity from becoming a Type I civilization, and what you can do about it.</p>
- <p class="what">A Type I civilization can use all the energy that reaches its planet, roughly 500 times what we use today. Physicists rank us at about 0.73 on that scale. The physics allows the rest; what holds us back is mostly cooperation, scattered knowledge and where we spend our attention. This map shows each barrier, the research on it, and small missions anyone can take on.</p>
- <div class="cta"><a class="btn main" href="#missions">Pick a mission</a><a class="btn" href="/globe/">See Earth at Type I in 3D</a><a class="btn" href="/essay/">Read the 5-minute essay</a></div>
- </div><figure class="scale"><div class="dots" id="dots" role="img" aria-label="520 squares, one lit: today's energy use is one five-hundred-twentieth of Type I"></div><figcaption><b>1 lit square</b> = all the energy humanity uses today, about 19 terawatts. <b>All 520</b> = a Type I civilization.</figcaption></figure>
+ <p class="lede" data-i18n="home.lede">A live map of what stops humanity from becoming a Type I civilization, and what you can do about it.</p>
+ <p class="what" data-i18n="home.what">A Type I civilization can use all the energy that reaches its planet, roughly 500 times what we use today. Physicists rank us at about 0.73 on that scale. The physics allows the rest; what holds us back is mostly cooperation, scattered knowledge and where we spend our attention. This map shows each barrier, the research on it, and small missions anyone can take on.</p>
+ <div class="cta"><a class="btn main" href="#missions" data-i18n="home.cta.mission">Pick a mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See Earth at Type I in 3D</a><a class="btn" href="/essay/" data-i18n="home.cta.essay">Read the 5-minute essay</a></div>
+ </div><figure class="scale"><div class="dots" id="dots" role="img" data-i18n-attr="aria-label:home.dots.aria" aria-label="520 squares, one lit: today's energy use is one five-hundred-twentieth of Type I"></div><figcaption data-i18n="home.scale"><b>1 lit square</b> = all the energy humanity uses today, about 19 terawatts. <b>All 520</b> = a Type I civilization.</figcaption></figure>
 </div></header>
 
 <section class="band" id="map"><div class="wrap">
- <h2>The road from 0.73 to 1.0</h2>
- <p class="sub">Each dot is a stage on the Kardashev scale. Barriers marked "today" already hold us back; the others bite as we grow. Tap one to open it.</p>
+ <h2 data-i18n="road.h">The road from 0.73 to 1.0</h2>
+ <p class="sub" data-i18n="road.sub">Each dot is a stage on the Kardashev scale. Barriers marked "today" already hold us back; the others bite as we grow. Tap one to open it.</p>
  <div class="road" id="road"><div class="axis"></div></div>
- <div class="ends"><span>Today, 0.73</span><span>Type I, 1.0</span></div>
+ <div class="ends"><span data-i18n="road.start">Today, 0.73</span><span data-i18n="road.end">Type I, 1.0</span></div>
  <div class="cards" id="cards" style="margin-top:24px"></div>
  <div id="detail" aria-live="polite"></div>
 </div></section>
 
 <section class="band moved"><div class="wrap">
- <h2>What moved</h2>
- <p class="sub">An AI agent reads new arXiv papers every day, files them under the right barrier and notes anything that shifts the picture. <span id="upd"></span></p>
+ <h2 data-i18n="moved.h">What moved</h2>
+ <p class="sub"><span data-i18n="moved.sub">An AI agent reads new arXiv papers every day, files them under the right barrier and notes anything that shifts the picture.</span> <span id="upd"></span></p>
  <div id="moves"></div>
- <p class="sub" style="margin-top:16px"><a href="/weekly/">Read the weekly digest</a> · <a href="/feed.xml">RSS feed</a></p>
+ <p class="sub" style="margin-top:16px" data-i18n="moved.links"><a href="/weekly/">Read the weekly digest</a> · <a href="/feed.xml">RSS feed</a></p>
 </div></section>
 
 <section class="band" id="missions"><div class="wrap">
- <h2>Missions</h2>
- <p class="sub">Small, real tasks. No degree needed for most of them, just curiosity and an AI assistant. When you finish one, press "Send your result": it opens a short public form on GitHub (a free account is needed). Every result appears on the <a href="/missions/">completed missions and leaderboard</a> page. Stuck? "Copy AI prompt" gives you a ready prompt for ChatGPT, Gemini, Claude or any other assistant.</p>
+ <h2 data-i18n="missions.h">Missions</h2>
+ <p class="sub" data-i18n="missions.sub">Small, real tasks. No degree needed for most of them, just curiosity and an AI assistant. When you finish one, press "Send your result": it opens a short public form on GitHub (a free account is needed). Every result appears on the <a href="/missions/">completed missions and leaderboard</a> page. Stuck? "Copy AI prompt" gives you a ready prompt for ChatGPT, Gemini, Claude or any other assistant.</p>
  <div class="ms" id="ms"></div>
 </div></section>
 
-<footer class="band"><div class="wrap"><a href="/embed/">Embed the live Kardashev counter</a> on your site. Ascent is open source: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a>, code under MIT, text and data under CC BY 4.0. Built from 9 barriers, 33 sub-problems and the arXiv papers listed under each. Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. Summaries are written by AI from the sources and are being checked by people; tell us when one is wrong.</div></footer>
+<footer class="band"><div class="wrap" data-i18n="footer"><a href="/embed/">Embed the live Kardashev counter</a> on your site. Ascent is open source: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a>, code under MIT, text and data under CC BY 4.0. Built from 9 barriers, 33 sub-problems and the arXiv papers listed under each. Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. Summaries are written by AI from the sources and are being checked by people; tell us when one is wrong.</div></footer>
 
 <script>
 {
 const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const {t,num,date}=i18n;
 const K0=0.7286;
 const REPO="jordymuela/ascent";
 let DONE={};
 let G=null;
+const kf=k=>num(k,{minimumFractionDigits:2,maximumFractionDigits:2});
 function pos(k){return ((k-K0)/(1-K0))*100;}
 function render(){
   $("dots").innerHTML="<i></i>".repeat(520);
@@ -128,16 +138,16 @@ function render(){
   const kids=id=>G.nodes.filter(n=>n.parent===id);
   const ks=[...new Set(bars.map(b=>b.k))];
   $("road").insertAdjacentHTML("beforeend",ks.map(k=>{const bs=bars.filter(b=>b.k===k);const p=Math.min(97,Math.max(3,pos(k)));
-    return `<div class="stop" style="left:${p}%"><button data-id="${esc(bs[0].id)}" aria-label="${esc(bs.map(b=>b.title).join(", "))}"></button></div><div class="mark" style="left:${p}%">${k<0.73?"today":"K "+k.toFixed(2)}</div>`}).join(""));
+    return `<div class="stop" style="left:${p}%"><button data-id="${esc(bs[0].id)}" aria-label="${esc(bs.map(b=>b.title).join(", "))}"></button></div><div class="mark" style="left:${p}%">${k<0.73?esc(t("road.today")):"K "+kf(k)}</div>`}).join(""));
   $("cards").innerHTML=bars.map(b=>{const n=kids(b.id),pc=n.reduce((s,x)=>s+(x.papers||[]).length,0);
-    return `<button class="card" data-id="${esc(b.id)}"><b>${esc(b.title)}</b><span>${esc(b.summary)}</span><small>${b.k<0.73?"Holding us back today":"Bites at K "+b.k.toFixed(2)} · ${n.length} sub-problems · ${pc} papers</small></button>`}).join("");
+    return `<button class="card" data-id="${esc(b.id)}"><b>${esc(b.title)}</b><span>${esc(b.summary)}</span><small>${esc(b.k<0.73?t("card.today"):t("card.bites",{k:kf(b.k)}))} · ${esc(t("card.subs",{n:num(n.length)}))} · ${esc(t("card.papers",{n:num(pc)}))}</small></button>`}).join("");
   const moves=G.moves||[];
-  $("upd").textContent="Last update: "+G.updated+".";
+  $("upd").textContent=t("moved.last",{d:date(G.updated,{day:"numeric",month:"long",year:"numeric"})});
   $("moves").innerHTML=moves.length?moves.slice(0,8).map(m=>{const n=G.nodes.find(x=>x.id===m.node);
-    return `<div class="mv"><b>${esc(m.headline)}</b><span>${esc(m.date)} · ${esc(n?n.title:"")} · ${/^https:\/\//.test(m.url)?`<a href="${esc(m.url)}">paper</a>`:""}</span></div>`}).join(""):`<p class="sub">The agent's first daily report lands tomorrow.</p>`;
-  $("ms").innerHTML=G.missions.map(m=>{const n=G.nodes.find(x=>x.id===m.node);
-    const c=DONE[m.id]||0, u=`https://github.com/${REPO}/issues/new?template=mission.yml&title=${encodeURIComponent("["+m.id+"] "+m.title)}&mission=${encodeURIComponent(m.id+" · "+m.title)}`;
-    return `<div class="m" id="${esc(m.id)}"><h4>${esc(m.title)}</h4><div class="meta">${esc(m.time)} · ${esc(m.who)} · ${esc(n?n.title:"")}</div><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small" data-prompt="${esc(m.id)}">Copy AI prompt</button><a class="btn small" href="${u}" target="_blank" rel="noopener">Send your result</a><a class="done" href="/missions/#${esc(m.id)}">${c?c+(c===1?" person has":" people have")+" done this":"Be the first"}</a></div></div>`}).join("");
+    return `<div class="mv"><b>${esc(m.headline)}</b><span>${esc(date(m.date,{day:"numeric",month:"short",year:"numeric"}))} · ${esc(n?n.title:"")} · ${/^https:\/\//.test(m.url)?`<a href="${esc(m.url)}">${esc(t("moved.paper"))}</a>`:""}</span></div>`}).join(""):`<p class="sub">${esc(t("moved.none"))}</p>`;
+  $("ms").innerHTML=G.missions.map(m=>{const n=G.nodes.find(x=>x.id===m.node);const en=m.title_en||m.title;
+    const c=DONE[m.id]||0, u=`https://github.com/${REPO}/issues/new?template=mission.yml&title=${encodeURIComponent("["+m.id+"] "+en)}&mission=${encodeURIComponent(m.id+" · "+en)}`;
+    return `<div class="m" id="${esc(m.id)}"><h4>${esc(m.title)}</h4><div class="meta">${esc(m.time)} · ${esc(m.who)} · ${esc(n?n.title:"")}</div><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small" data-prompt="${esc(m.id)}">${esc(t("m.copy"))}</button><a class="btn small" href="${u}" target="_blank" rel="noopener">${esc(t("m.send"))}</a><a class="done" href="/missions/#${esc(m.id)}">${esc(c?t("m.done",{n:num(c)}):t("m.first"))}</a></div></div>`}).join("");
   open(location.hash.slice(1)||null,false);
 }
 function open(id,scroll){
@@ -145,27 +155,15 @@ function open(id,scroll){
   document.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",c.dataset.id===id));
   if(!b){$("detail").innerHTML="";return;}
   const subs=G.nodes.filter(n=>n.parent===id);
-  $("detail").innerHTML=`<h3>${esc(b.title)}</h3><p class="sub">${esc(b.summary)}</p>`+subs.map(s=>`<details><summary>${esc(s.title)}<span>${(s.papers||[]).length} papers</span></summary><div class="body"><p>${esc(s.summary)}</p><p><span class="unb">What would unblock it:</span> ${esc(s.unblock)}</p><ul class="papers">${(s.papers||[]).map(p=>`<li><a href="https://arxiv.org/abs/${encodeURIComponent(p.id)}">${esc(p.title.replace(/\$/g,""))}</a> <em>${esc(p.year)}</em></li>`).join("")}</ul></div></details>`).join("");
+  $("detail").innerHTML=`<h3>${esc(b.title)}</h3><p class="sub">${esc(b.summary)}</p>`+subs.map(s=>`<details><summary>${esc(s.title)}<span>${esc(t("card.papers",{n:num((s.papers||[]).length)}))}</span></summary><div class="body"><p>${esc(s.summary)}</p><p><span class="unb">${esc(t("detail.unblock"))}</span> ${esc(s.unblock)}</p>${i18n.lang!=="en"&&(s.papers||[]).length?`<p class="sub" style="margin:0">${esc(t("detail.papers_en"))}</p>`:""}<ul class="papers" lang="en">${(s.papers||[]).map(p=>`<li><a href="https://arxiv.org/abs/${encodeURIComponent(p.id)}">${esc(p.title.replace(/\$/g,""))}</a> <em>${esc(p.year)}</em></li>`).join("")}</ul></div></details>`).join("");
   if(scroll)$("detail").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
 }
 function promptFor(m){const n=G.nodes.find(x=>x.id===m.node)||{},b=G.nodes.find(x=>x.id===n.parent)||n;
-  return `I'm doing a mission for Ascent (${location.origin}), an open map of what stands between humanity and a Type I civilization.
-
-Mission: ${m.title} (${m.id}, about ${m.time})
-Barrier: ${b.title||""}
-Sub-problem: ${n.title||""}. ${n.summary||""}
-What would unblock it: ${n.unblock||""}
-
-Steps:
-${m.steps.map((s,i)=>(i+1)+". "+s).join("\n")}
-
-Why it matters: ${m.why}
-
-Please guide me through these steps one at a time. Ask me for anything only I can provide (my location, what my friend said, my own numbers). Use real sources with links and say clearly when you are unsure or a number is an estimate; never invent figures or citations. When we finish, write my result in under 150 words with the sources listed, ready to paste into the Ascent submission form.`;}
-document.addEventListener("click",async e=>{const p=e.target.closest("[data-prompt]");if(p){const m=G.missions.find(x=>x.id===p.dataset.prompt);const t=promptFor(m);try{await navigator.clipboard.writeText(t);p.textContent="Copied. Paste it into any AI";}catch(_){prompt("Copy this prompt:",t);}setTimeout(()=>p.textContent="Copy AI prompt",4000);return;}
+  return t("prompt",{site:location.origin,title:m.title,id:m.id,time:m.time,barrier:b.title||"",sub:n.title||"",summary:n.summary||"",unblock:n.unblock||"",steps:m.steps.map((s,i)=>(i+1)+". "+s).join("\n"),why:m.why,language:i18n.name});}
+document.addEventListener("click",async e=>{const p=e.target.closest("[data-prompt]");if(p){const m=G.missions.find(x=>x.id===p.dataset.prompt);const tx=promptFor(m);try{await navigator.clipboard.writeText(tx);p.textContent=t("m.copied");}catch(_){prompt(t("m.copy"),tx);}setTimeout(()=>p.textContent=t("m.copy"),4000);return;}
   const b=e.target.closest("[data-id]");if(!b)return;history.replaceState(null,"","#"+b.dataset.id);open(b.dataset.id,true);});
 addEventListener("hashchange",()=>open(location.hash.slice(1),true));
-Promise.all([fetch("/data/graph.json").then(r=>r.json()),fetch("/data/completed.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([d,c])=>{G=d;(c.items||[]).forEach(i=>{DONE[i.mission]=(DONE[i.mission]||0)+1;});render();}).catch(()=>{$("cards").textContent="Couldn't load the map data. Reload to try again.";});
+Promise.all([i18n.graph(),fetch("/data/completed.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([d,c])=>{G=d;(c.items||[]).forEach(i=>{DONE[i.mission]=(DONE[i.mission]||0)+1;});render();}).catch(()=>{$("cards").textContent=t("err.load");});
 }
 </script>
 </body>

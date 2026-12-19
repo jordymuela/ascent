@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Completed missions and leaderboard · Ascent</title>
 <meta name="description" content="Every mission result people have sent to Ascent, and who has done the most.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%238fd3ff'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta name="theme-color" content="#050814">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
 <style>
 :root{color-scheme:dark;--ink:#e9f2ff;--dim:#a6b8d0;--sky:#8fd3ff;--line:#1f2b4a;--band:#0b1226}
 body{margin:0;background:#050814;color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
@@ -37,17 +45,17 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
-<nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/" aria-current="page">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed" aria-current="page">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <main>
-<h1>Completed missions</h1>
-<p class="sub">Every result people sent through the mission form, in public. An AI review agent checks each result against its sources every day and marks the good ones "checked"; spam and results that sources contradict are removed. Anyone can challenge a decision on GitHub. <span id="upd"></span></p>
-<div class="stats"><div><b id="s-res">0</b><span>results sent</span></div><div><b id="s-ppl">0</b><span>people</span></div><div><b id="s-ms">0</b><span>missions with a result</span></div></div>
+<h1 data-i18n="done.title">Completed missions</h1>
+<p class="sub"><span data-i18n="done.sub"></span> <span id="upd"></span></p>
+<div class="stats"><div><b id="s-res">0</b><span data-i18n="done.results">results sent</span></div><div><b id="s-ppl">0</b><span data-i18n="done.people">people</span></div><div><b id="s-ms">0</b><span data-i18n="done.missions">missions with a result</span></div></div>
 
-<h2>Leaderboard</h2>
-<p class="sub">Ranked by results sent, then by how many different missions. Want to be on it? <a href="/#missions">Pick a mission</a>.</p>
-<table><thead><tr><th class="rank">#</th><th>Who</th><th class="n">Results</th><th class="n">Missions</th></tr></thead><tbody id="lb"></tbody></table>
+<h2 data-i18n="done.lb.h">Leaderboard</h2>
+<p class="sub" data-i18n="done.lb.sub"></p>
+<table><thead><tr><th class="rank">#</th><th data-i18n="done.lb.who">Who</th><th class="n" data-i18n="done.lb.results">Results</th><th class="n" data-i18n="done.lb.missions">Missions</th></tr></thead><tbody id="lb"></tbody></table>
 
-<h2>Results by mission</h2>
+<h2 data-i18n="done.by.h">Results by mission</h2>
 <div class="ms" id="ms"></div>
 </main>
 <script>
@@ -55,16 +63,17 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
-Promise.all([fetch("/data/graph.json").then(r=>r.json()),fetch("/data/completed.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([g,c])=>{
+const {t,num,date}=i18n;
+Promise.all([i18n.graph(),fetch("/data/completed.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([g,c])=>{
   const items=c.items||[];
-  if(c.updated)$("upd").textContent="Last refreshed "+new Date(c.updated).toLocaleString()+".";
+  if(c.updated)$("upd").textContent=t("done.refreshed",{d:new Date(c.updated).toLocaleString(i18n.lang)});
   const people={};items.forEach(i=>{const p=people[i.login]||(people[i.login]={login:i.login,avatar:i.avatar,n:0,ms:new Set()});p.n++;p.ms.add(i.mission);});
   const lb=Object.values(people).sort((a,b)=>b.n-a.n||b.ms.size-a.ms.size||a.login.localeCompare(b.login));
-  $("s-res").textContent=items.length;$("s-ppl").textContent=lb.length;$("s-ms").textContent=new Set(items.map(i=>i.mission)).size;
-  $("lb").innerHTML=lb.length?lb.slice(0,50).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><a class="who" href="https://github.com/${encodeURIComponent(p.login)}"><img src="${esc(safeUrl(p.avatar))}" alt="" loading="lazy">${esc(p.login)}</a></td><td class="n">${p.n}</td><td class="n">${p.ms.size}</td></tr>`).join(""):`<tr><td colspan="4" class="empty">Nobody yet. The first result puts you at number one.</td></tr>`;
+  $("s-res").textContent=num(items.length);$("s-ppl").textContent=num(lb.length);$("s-ms").textContent=num(new Set(items.map(i=>i.mission)).size);
+  $("lb").innerHTML=lb.length?lb.slice(0,50).map((p,i)=>`<tr><td class="rank">${num(i+1)}</td><td><a class="who" href="https://github.com/${encodeURIComponent(p.login)}"><img src="${esc(safeUrl(p.avatar))}" alt="" loading="lazy">${esc(p.login)}</a></td><td class="n">${num(p.n)}</td><td class="n">${num(p.ms.size)}</td></tr>`).join(""):`<tr><td colspan="4" class="empty">${esc(t("done.lb.empty"))}</td></tr>`;
   $("ms").innerHTML=g.missions.map(m=>{const rs=items.filter(i=>i.mission===m.id);
-    return `<section class="m" id="${esc(m.id)}"><h3>${esc(m.title)}</h3><div class="meta">${esc(m.time)} · ${rs.length} result${rs.length===1?"":"s"} · <a href="/#${esc(m.id)}">Do this mission</a></div>${rs.length?rs.map(r=>`<div class="r"><small><a href="https://github.com/${encodeURIComponent(r.login)}">${esc(r.login)}</a> · ${esc((r.created_at||"").slice(0,10))} ${r.verified?" · <span class=\"ok\">checked</span>":""} · <a href="${esc(safeUrl(r.url))}">full result</a></small><p>${esc(r.summary)}</p></div>`).join(""):`<p class="empty">No results yet.</p>`}</section>`}).join("");
-  if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}
+    return `<section class="m" id="${esc(m.id)}"><h3>${esc(m.title)}</h3><div class="meta">${esc(m.time)} · ${esc(t("done.count",{n:num(rs.length)}))} · <a href="/#${esc(m.id)}">${esc(t("done.do"))}</a></div>${rs.length?rs.map(r=>`<div class="r"><small><a href="https://github.com/${encodeURIComponent(r.login)}">${esc(r.login)}</a> · ${esc(date((r.created_at||"").slice(0,10)))}${r.verified?` · <span class="ok">${esc(t("done.checked"))}</span>`:""} · <a href="${esc(safeUrl(r.url))}">${esc(t("done.full"))}</a></small><p dir="auto">${esc(r.summary)}</p></div>`).join(""):`<p class="empty">${esc(t("done.none"))}</p>`}</section>`}).join("");
+  if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();}
 });
 }
 </script>
