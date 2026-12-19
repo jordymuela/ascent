@@ -1,0 +1,9 @@
+{
+  "name": "ascent",
+  "private": true,
+  "type": "module",
+  "description": "Static site; the only server code is api/chat.js (Vercel function).",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}

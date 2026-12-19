@@ -158,5 +158,14 @@
 "quiz.2": "¿Qué nos frena sobre todo?|Ponernos de acuerdo y construir|Las leyes de la física|Falta de luz solar|La luz solar y la física están ahí. Lo difícil es humano.",
 "quiz.3": "En una hora, la luz solar que llega a la Tierra trae…|Más energía de la que usamos en un año|Un día de nuestra energía|Casi nada útil|El Sol nos envía una cantidad enorme de energía.",
 "quiz.4": "¿De dónde sale todavía la mayor parte de nuestra energía?|Carbón, petróleo y gas|Paneles solares|Centrales nucleares|Cerca del 86% aún sale de quemar combustibles fósiles.",
-"quiz.5": "¿Por qué un mundo Tipo I llevaría trabajo al espacio?|El calor residual calentaría la Tierra|La Tierra se queda sin sol|Los cohetes ya son baratos|Toda la energía acaba en calor. Demasiada en tierra calienta el planeta."
+"quiz.5": "¿Por qué un mundo Tipo I llevaría trabajo al espacio?|El calor residual calentaría la Tierra|La Tierra se queda sin sol|Los cohetes ya son baratos|Toda la energía acaba en calor. Demasiada en tierra calienta el planeta.",
+"ask.lead2": "Pregúntame lo que quieras sobre energía, el Tipo I o esta web. Respondo con palabras sencillas.",
+"ask.send": "Enviar",
+"ask.wait": "Pensando…",
+"ask.err": "Ahora no he podido responder. Inténtalo de nuevo o pregunta a tu propia IA abajo.",
+"ask.busy": "Hay muchas preguntas ahora mismo. Vuelve a intentarlo en unos minutos.",
+"ask.refused": "Con eso no puedo ayudar. Prueba con una pregunta sobre energía o Ascent.",
+"ask.or": "O pregunta a tu propia IA:",
+"ask.note": "Las respuestas vienen de una IA (Claude) y pueden fallar. Las preguntas se guardan de forma anónima, sin tu nombre ni tu IP, para saber qué quiere aprender la gente. No compartas datos personales.",
+"ask.new": "Nueva charla"
 }

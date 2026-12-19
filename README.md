@@ -39,3 +39,7 @@ Energy figures: Energy Institute Statistical Review of World Energy 2026; Ember 
 ## License
 
 Code: MIT. Text and data, including mission results: CC BY 4.0. See [LICENSE](LICENSE).
+
+## Built-in AI guide (optional)
+
+`api/chat.js` is a small Vercel function that answers visitors' questions with Claude Haiku. It switches on when the Vercel project has an `ANTHROPIC_API_KEY` environment variable; without it, the "Ask AI" button only offers to open the question in the visitor's own ChatGPT, Claude or Gemini. Limits: 15 questions per visitor per hour and 1,500 per day for the whole site, on top of the monthly spend limit set on the Anthropic account. If an Upstash Redis store is connected (Vercel Marketplace, free tier), the limits become global and questions are kept anonymously (text, language and page only; no names or IPs) in the list `ascent:questions`.

@@ -158,5 +158,14 @@
 "quiz.2": "Apa yang paling menghalangi kita?|Manusia sepakat dan membangun|Hukum fisika|Kurang sinar matahari|Sinar matahari dan fisikanya ada. Yang sulit adalah manusianya.",
 "quiz.3": "Dalam satu jam, sinar matahari yang mengenai Bumi membawa…|Lebih banyak energi dari pemakaian kita setahun|Energi kita selama sehari|Hampir tidak berguna|Matahari mengirim energi yang sangat besar.",
 "quiz.4": "Dari mana sebagian besar energi kita masih berasal?|Batu bara, minyak, dan gas|Panel surya|Pembangkit nuklir|Sekitar 86% masih dari membakar bahan bakar fosil.",
-"quiz.5": "Kenapa dunia Tipe I memindahkan sebagian kerja ke luar angkasa?|Panas buangan akan menghangatkan Bumi|Bumi kehabisan sinar matahari|Roket sudah murah|Semua energi akhirnya jadi panas. Terlalu banyak di darat menghangatkan planet."
+"quiz.5": "Kenapa dunia Tipe I memindahkan sebagian kerja ke luar angkasa?|Panas buangan akan menghangatkan Bumi|Bumi kehabisan sinar matahari|Roket sudah murah|Semua energi akhirnya jadi panas. Terlalu banyak di darat menghangatkan planet.",
+"ask.lead2": "Tanya apa saja tentang energi, Tipe I, atau situs ini. Aku jawab dengan kata-kata sederhana.",
+"ask.send": "Kirim",
+"ask.wait": "Berpikir…",
+"ask.err": "Belum bisa menjawab sekarang. Coba lagi, atau tanya AI-mu sendiri di bawah.",
+"ask.busy": "Sedang banyak pertanyaan. Coba lagi beberapa menit lagi.",
+"ask.refused": "Aku tidak bisa membantu yang itu. Coba tanya soal energi atau Ascent.",
+"ask.or": "Atau tanya AI-mu sendiri:",
+"ask.note": "Jawaban berasal dari AI (Claude) dan bisa keliru. Pertanyaan disimpan secara anonim, tanpa nama atau IP, untuk tahu apa yang ingin diketahui orang. Jangan bagikan data pribadi.",
+"ask.new": "Obrolan baru"
 }

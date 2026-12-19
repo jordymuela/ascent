@@ -158,5 +158,14 @@
 "quiz.2": "Qu'est-ce qui nous bloque surtout ?|S'entendre et construire|Les lois de la physique|Le manque de soleil|Le soleil et la physique sont là. Le plus dur est humain.",
 "quiz.3": "En une heure, la lumière du Soleil qui frappe la Terre apporte…|Plus d'énergie que nous n'en utilisons en un an|Une journée de notre énergie|Presque rien d'utile|Le Soleil nous envoie une quantité énorme d'énergie.",
 "quiz.4": "D'où vient encore la plus grande partie de notre énergie ?|Charbon, pétrole et gaz|Panneaux solaires|Centrales nucléaires|Environ 86 % viennent encore des énergies fossiles.",
-"quiz.5": "Pourquoi un monde de Type I enverrait-il du travail dans l'espace ?|La chaleur perdue réchaufferait la Terre|La Terre manque de soleil|Les fusées sont déjà bon marché|Toute énergie finit en chaleur. Trop au sol réchauffe la planète."
+"quiz.5": "Pourquoi un monde de Type I enverrait-il du travail dans l'espace ?|La chaleur perdue réchaufferait la Terre|La Terre manque de soleil|Les fusées sont déjà bon marché|Toute énergie finit en chaleur. Trop au sol réchauffe la planète.",
+"ask.lead2": "Demande-moi ce que tu veux sur l'énergie, le Type I ou ce site. Je réponds avec des mots simples.",
+"ask.send": "Envoyer",
+"ask.wait": "Je réfléchis…",
+"ask.err": "Je n'ai pas pu répondre pour l'instant. Réessaie, ou demande à ta propre IA ci-dessous.",
+"ask.busy": "Beaucoup de questions en ce moment. Réessaie dans quelques minutes.",
+"ask.refused": "Je ne peux pas aider pour celle-ci. Essaie une question sur l'énergie ou Ascent.",
+"ask.or": "Ou demande à ta propre IA :",
+"ask.note": "Les réponses viennent d'une IA (Claude) et peuvent se tromper. Les questions sont gardées anonymement, sans ton nom ni ton IP, pour savoir ce que les gens veulent comprendre. Ne partage pas d'infos personnelles.",
+"ask.new": "Nouvelle discussion"
 }
