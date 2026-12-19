@@ -4,16 +4,16 @@
   {
    "id": "coord",
    "parent": null,
-   "title": "Coordination failure",
-   "summary": "Nations, firms and people can't agree and act at planet scale.",
+   "title": "People can't agree",
+   "summary": "Countries, companies and people struggle to agree on big shared plans and then act on them.",
    "k": 0.7286
   },
   {
    "id": "c_policy",
    "parent": "coord",
-   "title": "Aligning climate and energy policy",
-   "summary": "Carbon pricing covers under a third of emissions and rules differ by country, so clean energy competes on an uneven field.",
-   "unblock": "A price or standard most big emitters adopt together.",
+   "title": "Different rules in every country",
+   "summary": "Less than a third of the world's carbon pollution has a price, and every country sets its own rules, so clean energy often competes at a disadvantage.",
+   "unblock": "Big polluting countries agreeing on the same price or standard.",
    "query": "abs:\"carbon price\" AND abs:policy",
    "papers": [
     {
@@ -63,9 +63,9 @@
   {
    "id": "c_grid",
    "parent": "coord",
-   "title": "Cross-border grid deals",
-   "summary": "Linking national grids needs long-term trust between neighbours who often compete.",
-   "unblock": "Treaties that make shared grids as normal as shared trade.",
+   "title": "Sharing power across borders",
+   "summary": "Connecting countries' electricity networks means trusting neighbours who are often rivals.",
+   "unblock": "Agreements that make sharing electricity as normal as trading goods.",
    "query": "abs:\"cross-border\" AND abs:electricity AND abs:interconnection",
    "papers": [
     {
@@ -115,9 +115,9 @@
   {
    "id": "c_permit",
    "parent": "coord",
-   "title": "Permitting and transmission speed",
-   "summary": "New lines take 7 to 10 years to approve in many countries, longer than building the plants they connect.",
-   "unblock": "Fast-track permitting and interconnection queue reform.",
+   "title": "Slow paperwork",
+   "summary": "In many countries a new power line takes 7 to 10 years to approve, longer than building the power plants it connects.",
+   "unblock": "Faster approvals and shorter waiting lists to connect to the grid.",
    "query": "abs:\"transmission expansion\" AND abs:planning",
    "papers": [
     {
@@ -167,9 +167,9 @@
   {
    "id": "c_finance",
    "parent": "coord",
-   "title": "Finance for the Global South",
-   "summary": "Capital costs in developing countries are two to three times higher, so cheap solar is still expensive to build there.",
-   "unblock": "Risk-sharing finance that lowers the cost of capital.",
+   "title": "Expensive loans in poorer countries",
+   "summary": "Borrowing money costs two to three times more in poorer countries, so even cheap solar panels are expensive to build there.",
+   "unblock": "Loans where rich and poor countries share the risk, making money cheaper to borrow.",
    "query": "abs:\"cost of capital\" AND abs:renewable",
    "papers": [
     {
@@ -189,9 +189,9 @@
   {
    "id": "c_tools",
    "parent": "coord",
-   "title": "Tools for collective decisions",
-   "summary": "There is no proven way for millions of people to deliberate and commit to a shared plan.",
-   "unblock": "Platforms that turn large-scale input into decisions people trust.",
+   "title": "Deciding together at scale",
+   "summary": "Nobody has found a reliable way for millions of people to discuss and agree on a shared plan.",
+   "unblock": "Online tools that turn millions of opinions into decisions people trust.",
    "query": "abs:\"collective intelligence\" AND abs:deliberation",
    "papers": [
     {
@@ -241,16 +241,16 @@
   {
    "id": "growth",
    "parent": null,
-   "title": "Energy growth is too slow",
-   "summary": "At 1.7% a year, Type I is about 370 years away.",
+   "title": "Energy is growing too slowly",
+   "summary": "At today's pace of 1.7% a year, we'd need about 370 years to get there.",
    "k": 0.76
   },
   {
    "id": "g_pv",
    "parent": "growth",
-   "title": "Cheaper, better solar cells",
-   "summary": "Silicon cells are near their limit; perovskite tandems promise more but don't yet last long enough.",
-   "unblock": "Tandem cells that keep 90% output for 25 years.",
+   "title": "Cheaper, better solar panels",
+   "summary": "Today's silicon panels are close to their best. New layered panels could do better but don't last long enough yet.",
+   "unblock": "New panels that still work at 90% after 25 years.",
    "query": "abs:perovskite AND abs:tandem AND abs:stability",
    "papers": [
     {
@@ -273,7 +273,7 @@
     },
     {
      "id": "2306.14172",
-     "title": "Molecular dynamics simulations of nucleation of hexagonal($\u03b4$) and cubic($\u03b1$)-FAPbI$_3$ perovskites from solution",
+     "title": "Molecular dynamics simulations of nucleation of hexagonal($δ$) and cubic($α$)-FAPbI$_3$ perovskites from solution",
      "year": 2023,
      "abstract": "Solar to power conversion certified efficiencies of formamidinium lead iodide based single-junction perovskite solar cell is now 26%, all perovskite-perovskite tandem $\\sim$28%, and the perovskite-silicon tandem solar cell is $\\sim$34% going beyond gallium arsenide solar cells. Therefore, it is now one of the most promising materials for generating cheaper sunlight-based electricity. This material has two commonly known polymorphs; one is a thermodynamically stable yellow hexagonal phase. The other one is a metastable black perovskite phase: a powerful photo-active material. Thousands of exper"
     },
@@ -300,9 +300,9 @@
   {
    "id": "g_storage",
    "parent": "growth",
-   "title": "Long-duration storage",
-   "summary": "Batteries cover hours; a solar-heavy world needs days to seasons of storage.",
-   "unblock": "Storage under $20 per kWh that lasts days.",
+   "title": "Storing energy for days",
+   "summary": "Batteries store power for hours. A world running on sunlight needs to store it for days, even whole seasons.",
+   "unblock": "Storage cheap enough (under $20 per kWh) to last for days.",
    "query": "abs:\"long-duration energy storage\"",
    "papers": [
     {
@@ -352,9 +352,9 @@
   {
    "id": "g_fusion",
    "parent": "growth",
-   "title": "Fusion power plants",
-   "summary": "Experiments have reached gain, but no plant yet makes net electricity for the grid.",
-   "unblock": "A plant that runs continuously and sells power.",
+   "title": "Fusion power",
+   "summary": "Fusion is how the Sun makes energy. Labs have made it work for an instant, but no power plant sells fusion electricity yet.",
+   "unblock": "A fusion plant that runs non-stop and sells power.",
    "query": "abs:fusion AND abs:\"power plant\"",
    "papers": [
     {
@@ -401,9 +401,9 @@
   {
    "id": "g_fission",
    "parent": "growth",
-   "title": "Advanced fission",
-   "summary": "Small modular reactors could build faster, but first units are late and over budget.",
-   "unblock": "A design built repeatedly at falling cost.",
+   "title": "Next-generation nuclear",
+   "summary": "Smaller nuclear plants could be built faster, but the first ones are late and over budget.",
+   "unblock": "One design built many times, getting cheaper each time.",
    "query": "abs:\"small modular reactor\"",
    "papers": [
     {
@@ -447,9 +447,9 @@
   {
    "id": "g_geo",
    "parent": "growth",
-   "title": "Enhanced geothermal",
-   "summary": "Hot rock exists everywhere deep down; drilling cost decides if it pays.",
-   "unblock": "Drilling to 6+ km at oil-and-gas prices.",
+   "title": "Heat from deep underground",
+   "summary": "There's hot rock everywhere if you drill deep enough. The question is whether drilling can get cheap enough.",
+   "unblock": "Drilling 6 km deep as cheaply as oil companies drill today.",
    "query": "abs:\"enhanced geothermal\"",
    "papers": [
     {
@@ -484,9 +484,9 @@
   {
    "id": "g_minerals",
    "parent": "growth",
-   "title": "Critical minerals",
-   "summary": "Lithium, copper and rare earths may run short as build-out speeds up.",
-   "unblock": "New supply, recycling, and chemistries that avoid scarce metals.",
+   "title": "Running short of key metals",
+   "summary": "Lithium, copper and other key metals could run short as we build faster.",
+   "unblock": "New mines, more recycling, and batteries that skip rare metals.",
    "query": "abs:\"critical minerals\" AND abs:energy",
    "papers": [
     {
@@ -531,16 +531,16 @@
   {
    "id": "grid",
    "parent": null,
-   "title": "Planetary supergrid",
-   "summary": "Moving power from where the sun shines to where it's night.",
+   "title": "A power grid for the whole planet",
+   "summary": "Sending electricity from where it's sunny to where it's night.",
    "k": 0.8
   },
   {
    "id": "p_hvdc",
    "parent": "grid",
-   "title": "Long-distance HVDC lines",
-   "summary": "Ultra-high-voltage DC can move power thousands of km with low loss, but few intercontinental links exist.",
-   "unblock": "Cheaper converters and subsea cables.",
+   "title": "Super power lines across continents",
+   "summary": "Special high-voltage cables can carry power thousands of kilometres with little loss, but very few cross between continents.",
+   "unblock": "Cheaper equipment and undersea cables.",
    "query": "abs:HVDC AND abs:\"long distance\"",
    "papers": [
     {
@@ -588,9 +588,9 @@
   {
    "id": "p_model",
    "parent": "grid",
-   "title": "Open models of a global grid",
-   "summary": "Planners need open models showing how a world grid would run hour by hour.",
-   "unblock": "Open global models trusted by governments.",
+   "title": "A shared plan for a world grid",
+   "summary": "Planners need open, public simulations showing how a worldwide grid would work hour by hour.",
+   "unblock": "Free, open simulations that governments trust.",
    "query": "abs:\"energy system model\" AND abs:global AND abs:open",
    "papers": [
     {
@@ -634,9 +634,9 @@
   {
    "id": "p_resil",
    "parent": "grid",
-   "title": "Grid stability with mostly solar and wind",
-   "summary": "Grids lose natural inertia as spinning generators retire, raising blackout risk.",
-   "unblock": "Grid-forming inverters standard everywhere.",
+   "title": "Keeping the lights on with sun and wind",
+   "summary": "Old power plants have heavy spinning machines that keep the grid steady. As they close, blackouts become a bigger risk.",
+   "unblock": "Smart equipment on solar and wind farms that keeps the grid steady by itself.",
    "query": "abs:\"grid-forming\" AND abs:inverter",
    "papers": [
     {
@@ -686,16 +686,16 @@
   {
    "id": "maint",
    "parent": null,
-   "title": "Maintenance forever",
-   "summary": "Solar and wind fleets must be rebuilt every 25 to 30 years.",
+   "title": "Fixing it forever",
+   "summary": "Solar and wind farms wear out and must be rebuilt every 25 to 30 years.",
    "k": 0.85
   },
   {
    "id": "m_cycles",
    "parent": "maint",
-   "title": "Renewal cycles",
-   "summary": "Fast build-out now means huge replacement waves later; factory output may swing 15 to 60%.",
-   "unblock": "Planning production for the renewal phase, not just growth.",
+   "title": "Waves of replacement",
+   "summary": "Building fast now means huge waves of replacement later, which could make factory output swing by 15 to 60%.",
+   "unblock": "Planning factories for the replacement years, not just the boom.",
    "query": "abs:photovoltaic AND abs:lifetime AND abs:replacement",
    "papers": [
     {
@@ -717,8 +717,8 @@
    "id": "m_recycle",
    "parent": "maint",
    "title": "Recycling panels, turbines and batteries",
-   "summary": "Millions of tonnes of panels and blades will retire each year by the 2040s.",
-   "unblock": "Recycling that recovers silver, silicon and lithium at a profit.",
+   "summary": "By the 2040s, millions of tonnes of old panels and turbine blades will be thrown out every year.",
+   "unblock": "Recycling that recovers silver, silicon and lithium and still makes money.",
    "query": "abs:recycling AND (abs:photovoltaic OR abs:battery)",
    "papers": [
     {
@@ -766,8 +766,8 @@
    "id": "m_robots",
    "parent": "maint",
    "title": "Robots to build and repair",
-   "summary": "Installing and fixing terawatts of hardware needs more labour than exists.",
-   "unblock": "Autonomous robots for solar farms and lines.",
+   "summary": "Installing and fixing that much equipment needs more workers than exist.",
+   "unblock": "Robots that install and repair solar farms and power lines on their own.",
    "query": "abs:robot AND (abs:photovoltaic OR abs:\"wind turbine\") AND abs:maintenance",
    "papers": [
     {
@@ -791,16 +791,16 @@
   {
    "id": "heat",
    "parent": null,
-   "title": "The heat ceiling",
-   "summary": "Around 1,000 TW, waste heat alone warms the planet as much as today's CO2.",
+   "title": "Too much heat",
+   "summary": "Using about 50 times today's energy would heat the planet as much as today's CO2, just from the waste heat.",
    "k": 0.9
   },
   {
    "id": "h_flux",
    "parent": "heat",
-   "title": "Waste heat from energy use",
-   "summary": "All energy used ends as heat; past a point it changes climate whatever the source.",
-   "unblock": "Accurate limits for how much heat Earth's surface can take.",
+   "title": "Waste heat",
+   "summary": "All energy we use ends up as heat. Past a point, that heat changes the climate, even if the energy is clean.",
+   "unblock": "Knowing precisely how much heat the planet can safely take.",
    "query": "abs:\"waste heat\" AND abs:climate",
    "papers": [
     {
@@ -843,9 +843,9 @@
   {
    "id": "h_cool",
    "parent": "heat",
-   "title": "Sending heat to space",
-   "summary": "Radiative cooling can dump heat straight to space through the atmosphere's window.",
-   "unblock": "Large-scale radiative cooling surfaces.",
+   "title": "Sending heat into space",
+   "summary": "Some special surfaces can send heat straight out to space, even in daylight.",
+   "unblock": "Cooling surfaces that work at city or country scale.",
    "query": "abs:\"radiative cooling\" AND abs:daytime",
    "papers": [
     {
@@ -892,8 +892,8 @@
   {
    "id": "h_compute",
    "parent": "heat",
-   "title": "Moving computing off-planet",
-   "summary": "Computing is the fastest-growing energy use; doing it in orbit keeps the heat away.",
+   "title": "Moving computers to space",
+   "summary": "Computers and AI are the fastest-growing use of energy. Running them in orbit would keep their heat off Earth.",
    "unblock": "Data centres in orbit that pay for themselves.",
    "query": "abs:\"data center\" AND abs:space AND abs:orbit",
    "papers": [
@@ -944,16 +944,16 @@
   {
    "id": "space",
    "parent": null,
-   "title": "Getting to orbit cheaply",
-   "summary": "Orbital power and industry need launch costs far below today's.",
+   "title": "Getting to space cheaply",
+   "summary": "Power stations and factories in space need rockets far cheaper than today's.",
    "k": 0.95
   },
   {
    "id": "s_launch",
    "parent": "space",
-   "title": "Launch cost",
-   "summary": "Reusable rockets cut costs about tenfold; orbital industry needs another tenfold.",
-   "unblock": "Fully reusable heavy launch flying daily.",
+   "title": "Cheaper rockets",
+   "summary": "Reusable rockets made launches about ten times cheaper. Space industry needs another tenfold drop.",
+   "unblock": "Big, fully reusable rockets flying every day.",
    "query": "abs:\"launch vehicle\" AND abs:reusable",
    "papers": [
     {
@@ -996,9 +996,9 @@
   {
    "id": "s_ssp",
    "parent": "space",
-   "title": "Space-based solar power",
-   "summary": "Collectors in orbit see sunlight 24 hours a day and beam power down.",
-   "unblock": "A demo that beams useful power at competitive cost.",
+   "title": "Solar power from space",
+   "summary": "Solar panels in orbit get sunlight 24 hours a day and could beam the power down to Earth.",
+   "unblock": "A test that beams down useful power at a fair price.",
    "query": "abs:\"space-based solar power\"",
    "papers": [
     {
@@ -1037,9 +1037,9 @@
   {
    "id": "s_debris",
    "parent": "space",
-   "title": "Space debris",
-   "summary": "More satellites raise collision risk that could close orbits for decades.",
-   "unblock": "Active debris removal and enforced traffic rules.",
+   "title": "Space junk",
+   "summary": "More satellites mean more crashes, and the debris could make some orbits unusable for decades.",
+   "unblock": "Cleaning up old debris and enforcing traffic rules in space.",
    "query": "abs:\"space debris\" AND abs:removal",
    "papers": [
     {
@@ -1086,16 +1086,16 @@
   {
    "id": "risk",
    "parent": null,
-   "title": "Surviving ourselves",
-   "summary": "AI, bio and nuclear risks could end the journey early: the possible Great Filter.",
+   "title": "Not destroying ourselves",
+   "summary": "AI, engineered diseases and nuclear war could end the journey early.",
    "k": 0.7286
   },
   {
    "id": "r_ai",
    "parent": "risk",
-   "title": "AI alignment and control",
-   "summary": "More capable AI raises the stakes of systems that pursue the wrong goals.",
-   "unblock": "Reliable ways to verify what AI systems will do.",
+   "title": "Making AI safe",
+   "summary": "The more powerful AI gets, the more it matters that it does what we actually want.",
+   "unblock": "Reliable ways to check what an AI system will do before we use it.",
    "query": "abs:\"AI alignment\"",
    "papers": [
     {
@@ -1144,9 +1144,9 @@
   {
    "id": "r_bio",
    "parent": "risk",
-   "title": "Biosecurity",
-   "summary": "Cheaper biotech makes engineered pandemics easier to create.",
-   "unblock": "Early detection and fast vaccines for any new pathogen.",
+   "title": "Preventing man-made pandemics",
+   "summary": "As biotech gets cheaper, it gets easier to create dangerous diseases.",
+   "unblock": "Spotting new diseases early and making vaccines fast.",
    "query": "abs:biosecurity OR abs:\"pandemic preparedness\"",
    "papers": [
     {
@@ -1197,8 +1197,8 @@
    "id": "r_nuke",
    "parent": "risk",
    "title": "Nuclear war",
-   "summary": "A large exchange could collapse food systems through nuclear winter.",
-   "unblock": "Lower arsenals and resilient food supply.",
+   "summary": "A large nuclear war could block sunlight and collapse food production worldwide.",
+   "unblock": "Fewer nuclear weapons and food systems that can survive a shock.",
    "query": "abs:\"nuclear winter\"",
    "papers": [
     {
@@ -1217,8 +1217,8 @@
    "id": "r_tip",
    "parent": "risk",
    "title": "Climate tipping points",
-   "summary": "Ice sheets, the Atlantic circulation and forests may flip past thresholds.",
-   "unblock": "Early warning and fast decarbonisation.",
+   "summary": "Ice sheets, ocean currents and rainforests could suddenly change for good once pushed too far.",
+   "unblock": "Early warnings and cutting emissions fast.",
    "query": "abs:\"tipping point\" AND abs:climate",
    "papers": [
     {
@@ -1265,15 +1265,15 @@
   {
    "id": "know",
    "parent": null,
-   "title": "Scattered knowledge",
-   "summary": "Research sits in silos; nobody holds a live map of what blocks what.",
+   "title": "Knowledge is scattered",
+   "summary": "Research is spread across thousands of places; nobody has a clear, up-to-date picture of what's blocking what.",
    "k": 0.7286
   },
   {
    "id": "k_synth",
    "parent": "know",
-   "title": "Reading the literature at scale",
-   "summary": "Tens of thousands of papers a month; no human can follow even one field.",
+   "title": "Too much to read",
+   "summary": "Tens of thousands of research papers come out every month. Nobody can keep up, even in one field.",
    "unblock": "AI that reads everything and flags what changed, with sources.",
    "query": "abs:\"literature review\" AND abs:\"large language model\"",
    "papers": [
@@ -1323,9 +1323,9 @@
   {
    "id": "k_ai4sci",
    "parent": "know",
-   "title": "AI that does science",
-   "summary": "AI is starting to propose hypotheses and run experiments.",
-   "unblock": "Agents that produce results experts verify.",
+   "title": "AI that does research",
+   "summary": "AI is starting to come up with ideas and run experiments.",
+   "unblock": "AI research assistants whose results experts can check.",
    "query": "abs:\"AI scientist\" OR abs:\"automated scientific discovery\"",
    "papers": [
     {
@@ -1374,9 +1374,9 @@
   {
    "id": "k_repro",
    "parent": "know",
-   "title": "Reproducibility",
-   "summary": "Many findings don't replicate, so progress built on them stalls.",
-   "unblock": "Shared data, code and automatic replication.",
+   "title": "Results that don't hold up",
+   "summary": "Many research findings can't be repeated, so work built on them stalls.",
+   "unblock": "Sharing data and code so results can be checked automatically.",
    "query": "abs:reproducibility AND abs:research",
    "papers": [
     {
@@ -1425,15 +1425,15 @@
    "id": "attn",
    "parent": null,
    "title": "Wasted attention",
-   "summary": "Billions of hours a day go to feeds that move no barrier.",
+   "summary": "Billions of hours a day go into endless feeds that don't fix anything.",
    "k": 0.7286
   },
   {
    "id": "t_social",
    "parent": "attn",
-   "title": "The cost of the attention economy",
-   "summary": "Average users spend over two hours a day on social media.",
-   "unblock": "Products as engaging as feeds but pointed at real work.",
+   "title": "The cost of endless scrolling",
+   "summary": "The average person spends over two hours a day on social media.",
+   "unblock": "Apps as fun as social media, but pointed at real problems.",
    "query": "abs:\"social media\" AND abs:\"time spent\"",
    "papers": [
     {
@@ -1470,9 +1470,9 @@
   {
    "id": "t_citizen",
    "parent": "attn",
-   "title": "Citizen science",
-   "summary": "Volunteers have classified galaxies, folded proteins and found planets.",
-   "unblock": "On-ramps that match people to real tasks in minutes.",
+   "title": "Science by everyone",
+   "summary": "Ordinary volunteers have already helped classify galaxies, fold proteins and find new planets.",
+   "unblock": "Easy ways in that match people to a real task in minutes.",
    "query": "abs:\"citizen science\"",
    "papers": [
     {
@@ -1521,9 +1521,9 @@
   {
    "id": "t_compute",
    "parent": "attn",
-   "title": "Compute and cognition access",
-   "summary": "Even today's energy could support far more thinking than we use; access decides who benefits.",
-   "unblock": "Cheap AI research tools for anyone working on hard problems.",
+   "title": "Who gets to use AI",
+   "summary": "Today's energy could already power far more AI than we use; who gets access decides who benefits.",
+   "unblock": "Cheap AI research tools for anyone tackling a hard problem.",
    "query": "abs:\"energy efficiency\" AND abs:computing AND abs:AI",
    "papers": [
     {
@@ -1549,41 +1549,80 @@
  "moves": [],
  "missions": [
   {
+   "id": "m11",
+   "node": "t_compute",
+   "title": "Ask an AI one big question",
+   "time": "10 min",
+   "who": "Anyone",
+   "steps": [
+    "Open ChatGPT, Gemini, Claude or any AI you like.",
+    "Ask: \"What would my daily life look like if clean energy were ten times cheaper?\"",
+    "Send us the one answer that surprised you most, and which AI you asked."
+   ],
+   "why": "Picturing the payoff is how people start to care."
+  },
+  {
    "id": "m1",
    "node": "t_social",
    "title": "Explain Type I to one friend",
    "time": "10 min",
    "who": "Anyone",
    "steps": [
-    "Send a friend the Earth at Type I globe.",
-    "Ask them what confused them and what surprised them.",
-    "Write down their answer in two lines."
+    "Send a friend the 3D globe on this site.",
+    "Ask what confused them and what surprised them.",
+    "Write their answer in two lines."
    ],
    "why": "If the idea can't spread, nothing else happens."
   },
   {
+   "id": "m12",
+   "node": "t_citizen",
+   "title": "Tell us what confused you",
+   "time": "10 min",
+   "who": "Anyone",
+   "steps": [
+    "Spend five minutes on this site.",
+    "Note the first word or sentence you didn't understand.",
+    "Send it, plus one thing you'd change."
+   ],
+   "why": "Ascent is for everyone. Every confusing word you find makes it clearer for the next person."
+  },
+  {
+   "id": "m15",
+   "node": "t_citizen",
+   "title": "Check a translation",
+   "time": "20 min",
+   "who": "Anyone who speaks two languages",
+   "steps": [
+    "Switch this site to your language with the menu at the top.",
+    "Read the home page and one mission.",
+    "Send any wrong or clumsy sentences with a better version."
+   ],
+   "why": "The site was translated by AI; native speakers make it right."
+  },
+  {
    "id": "m2",
    "node": "k_synth",
-   "title": "Check a claim",
+   "title": "Check one summary",
    "time": "15 min",
    "who": "Anyone",
    "steps": [
-    "Open any sub-problem below.",
-    "Read its summary, then open its newest paper.",
-    "Say whether the summary matches what the paper says."
+    "Open any barrier on the map and pick one of its problems.",
+    "Read our short summary, then open the newest paper listed (an AI can help you read it).",
+    "Tell us whether the summary matches what the paper says."
    ],
-   "why": "Every claim here should be checked by a human."
+   "why": "People checking AI's work is what makes this map trustworthy."
   },
   {
    "id": "m3",
    "node": "k_synth",
    "title": "Find a paper we missed",
    "time": "20 min",
-   "who": "Anyone with AI",
+   "who": "Anyone with an AI assistant",
    "steps": [
-    "Pick a sub-problem.",
-    "Ask your AI assistant for the most important recent paper on it.",
-    "Check the paper exists, then send its link and one line on why it matters."
+    "Pick one problem on the map.",
+    "Ask your AI assistant for the most important recent research on it.",
+    "Check the paper really exists, then send its link and one line on why it matters."
    ],
    "why": "The map is only as good as what it has read."
   },
@@ -1653,30 +1692,69 @@
    "why": "Real blockers often never make it into papers."
   },
   {
-   "id": "m9",
-   "node": "k_synth",
-   "title": "Improve the paper filter",
-   "time": "A weekend",
-   "who": "Developers",
+   "id": "m13",
+   "node": "t_citizen",
+   "title": "Redesign one screen",
+   "time": "A few hours",
+   "who": "Designers",
    "steps": [
-    "Each sub-problem has a search query and keywords.",
-    "Improve one so it finds more relevant arXiv papers and fewer off-topic ones.",
-    "Share your query and a before-and-after list."
+    "Pick one screen of Ascent: the home page, the map or a mission card.",
+    "Redesign it so a first-time visitor gets it in five seconds.",
+    "Share a picture or a Figma link and one line on what you changed."
    ],
-   "why": "Better filters mean the daily agent reads the right things."
+   "why": "Good design decides whether people stay or leave."
+  },
+  {
+   "id": "m14",
+   "node": "k_synth",
+   "title": "Explain one barrier in 100 words",
+   "time": "30 min",
+   "who": "Writers",
+   "steps": [
+    "Pick one barrier on the map.",
+    "Explain it in under 100 words for someone who hates science.",
+    "Send your text; the best ones go on the site."
+   ],
+   "why": "Clear words reach people that research papers never will."
   },
   {
    "id": "m10",
    "node": "p_hvdc",
-   "title": "Draw one bottleneck",
+   "title": "Draw one problem",
    "time": "A few hours",
    "who": "Designers",
    "steps": [
-    "Pick a sub-problem.",
-    "Make one diagram a non-expert understands in ten seconds.",
+    "Pick one problem on the map.",
+    "Draw one picture that someone with no science background gets in ten seconds.",
     "Share it as an image."
    ],
    "why": "Clear pictures move more people than papers do."
+  },
+  {
+   "id": "m16",
+   "node": "k_synth",
+   "title": "Build something with Ascent's data",
+   "time": "A weekend",
+   "who": "Builders",
+   "steps": [
+    "Ascent's data is free and open on GitHub (data/graph.json).",
+    "Build a small tool with it: a bot, a widget, a game or a dashboard.",
+    "Share the link and what it does."
+   ],
+   "why": "Open data only matters if people build on it."
+  },
+  {
+   "id": "m9",
+   "node": "k_synth",
+   "title": "Improve the research filter",
+   "time": "A weekend",
+   "who": "Developers",
+   "steps": [
+    "Each problem on the map has a search query and keywords (in data/graph.json).",
+    "Improve one so it finds more relevant arXiv papers and fewer off-topic ones.",
+    "Share your query and a before-and-after list."
+   ],
+   "why": "Better filters mean the daily agent reads the right things."
   }
  ]
 }

@@ -91,35 +91,35 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 <nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
 <header class="band"><div class="wrap hero"><div>
  <h1>Ascent</h1>
- <p class="lede" data-i18n="home.lede">A live map of what stops humanity from becoming a Type I civilization, and what you can do about it.</p>
- <p class="what" data-i18n="home.what">A Type I civilization can use all the energy that reaches its planet, roughly 500 times what we use today. Physicists rank us at about 0.73 on that scale. The physics allows the rest; what holds us back is mostly cooperation, scattered knowledge and where we spend our attention. This map shows each barrier, the research on it, and small missions anyone can take on.</p>
- <div class="cta"><a class="btn main" href="#missions" data-i18n="home.cta.mission">Pick a mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See Earth at Type I in 3D</a><a class="btn" href="/essay/" data-i18n="home.cta.essay">Read the 5-minute essay</a></div>
- </div><figure class="scale"><div class="dots" id="dots" role="img" data-i18n-attr="aria-label:home.dots.aria" aria-label="520 squares, one lit: today's energy use is one five-hundred-twentieth of Type I"></div><figcaption data-i18n="home.scale"><b>1 lit square</b> = all the energy humanity uses today, about 19 terawatts. <b>All 520</b> = a Type I civilization.</figcaption></figure>
+ <p class="lede" data-i18n="home.lede">Cheap, clean energy for everyone. What's stopping us, and how you can help in 10 minutes.</p>
+ <p class="what" data-i18n="home.what">Almost everything you care about runs on energy: your food, your phone, your health care, your rent. If energy became clean and almost free, life would get easier for everyone. Scientists call a world that uses all the sunlight reaching Earth a "Type I civilization". Today we use about one five-hundredth of that. Getting there isn't blocked by physics. It's blocked by things people can fix: slow paperwork, disagreements between countries, and attention spent on endless scrolling. This site shows each problem in plain words, and small tasks anyone can do.</p>
+ <div class="cta"><a class="btn main" href="#missions" data-i18n="home.cta.mission">Start with a 10-minute mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See the future Earth in 3D</a><a class="btn" href="/essay/" data-i18n="home.cta.essay">Read the 5-minute story</a></div>
+ </div><figure class="scale"><div class="dots" id="dots" role="img" data-i18n-attr="aria-label:home.dots.aria" aria-label="520 squares, one lit: today's energy use is one five-hundred-twentieth of Type I"></div><figcaption data-i18n="home.scale"><b>1 lit square</b> = all the energy humanity uses today. <b>All 520 squares</b> = what a Type I world would use.</figcaption></figure>
 </div></header>
 
 <section class="band" id="map"><div class="wrap">
- <h2 data-i18n="road.h">The road from 0.73 to 1.0</h2>
- <p class="sub" data-i18n="road.sub">Each dot is a stage on the Kardashev scale. Barriers marked "today" already hold us back; the others bite as we grow. Tap one to open it.</p>
+ <h2 data-i18n="road.h">The road ahead</h2>
+ <p class="sub" data-i18n="road.sub">Some problems hold us back today. Others only show up once we use much more energy. Tap a dot to see the problem.</p>
  <div class="road" id="road"><div class="axis"></div></div>
- <div class="ends"><span data-i18n="road.start">Today, 0.73</span><span data-i18n="road.end">Type I, 1.0</span></div>
+ <div class="ends"><span data-i18n="road.start">Today</span><span data-i18n="road.end">Type I</span></div>
  <div class="cards" id="cards" style="margin-top:24px"></div>
  <div id="detail" aria-live="polite"></div>
 </div></section>
 
 <section class="band moved"><div class="wrap">
  <h2 data-i18n="moved.h">What moved</h2>
- <p class="sub"><span data-i18n="moved.sub">An AI agent reads new arXiv papers every day, files them under the right barrier and notes anything that shifts the picture.</span> <span id="upd"></span></p>
+ <p class="sub"><span data-i18n="moved.sub">Every day an AI reads the newest science papers on these problems and notes anything important.</span> <span id="upd"></span></p>
  <div id="moves"></div>
  <p class="sub" style="margin-top:16px" data-i18n="moved.links"><a href="/weekly/">Read the weekly digest</a> · <a href="/feed.xml">RSS feed</a></p>
 </div></section>
 
 <section class="band" id="missions"><div class="wrap">
- <h2 data-i18n="missions.h">Missions</h2>
- <p class="sub" data-i18n="missions.sub">Small, real tasks. No degree needed for most of them, just curiosity and an AI assistant. When you finish one, press "Send your result": it opens a short public form on GitHub (a free account is needed). Every result appears on the <a href="/missions/">completed missions and leaderboard</a> page. Stuck? "Copy AI prompt" gives you a ready prompt for ChatGPT, Gemini, Claude or any other assistant.</p>
+ <h2 data-i18n="missions.h">Missions: small things you can do</h2>
+ <p class="sub" data-i18n="missions.sub">Pick one. Most need no science, just curiosity, and many take 10 minutes. Stuck? "Copy AI prompt" gives you a ready message to paste into ChatGPT, Gemini, Claude or any AI, and it walks you through. When you're done, press "Send your result": it opens a short public form on GitHub (free account needed). Your result shows up on the <a href="/missions/">completed missions and leaderboard</a>. You can write in any language.</p>
  <div class="ms" id="ms"></div>
 </div></section>
 
-<footer class="band"><div class="wrap" data-i18n="footer"><a href="/embed/">Embed the live Kardashev counter</a> on your site. Ascent is open source: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a>, code under MIT, text and data under CC BY 4.0. Built from 9 barriers, 33 sub-problems and the arXiv papers listed under each. Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. Summaries are written by AI from the sources and are being checked by people; tell us when one is wrong.</div></footer>
+<footer class="band"><div class="wrap" data-i18n="footer"><a href="/embed/">Put the live counter</a> on your own site. Ascent is free and open: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a> (code MIT, text and data CC BY 4.0). Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. AI writes the summaries from these sources and people check them; tell us when one is wrong.</div></footer>
 
 <script>
 {
@@ -131,6 +131,7 @@ const REPO="jordymuela/ascent";
 let DONE={};
 let G=null;
 const kf=k=>num(k,{minimumFractionDigits:2,maximumFractionDigits:2});
+const mult=k=>num(Math.round(Math.pow(10,(k-0.7286)*10)));
 function pos(k){return ((k-K0)/(1-K0))*100;}
 function render(){
   $("dots").innerHTML="<i></i>".repeat(520);
@@ -138,9 +139,9 @@ function render(){
   const kids=id=>G.nodes.filter(n=>n.parent===id);
   const ks=[...new Set(bars.map(b=>b.k))];
   $("road").insertAdjacentHTML("beforeend",ks.map(k=>{const bs=bars.filter(b=>b.k===k);const p=Math.min(97,Math.max(3,pos(k)));
-    return `<div class="stop" style="left:${p}%"><button data-id="${esc(bs[0].id)}" aria-label="${esc(bs.map(b=>b.title).join(", "))}"></button></div><div class="mark" style="left:${p}%">${k<0.73?esc(t("road.today")):"K "+kf(k)}</div>`}).join(""));
+    return `<div class="stop" style="left:${p}%"><button data-id="${esc(bs[0].id)}" aria-label="${esc(bs.map(b=>b.title).join(", "))}"></button></div><div class="mark" style="left:${p}%">${k<0.73?esc(t("road.today")):esc(t("road.later",{x:mult(k)}))}</div>`}).join(""));
   $("cards").innerHTML=bars.map(b=>{const n=kids(b.id),pc=n.reduce((s,x)=>s+(x.papers||[]).length,0);
-    return `<button class="card" data-id="${esc(b.id)}"><b>${esc(b.title)}</b><span>${esc(b.summary)}</span><small>${esc(b.k<0.73?t("card.today"):t("card.bites",{k:kf(b.k)}))} · ${esc(t("card.subs",{n:num(n.length)}))} · ${esc(t("card.papers",{n:num(pc)}))}</small></button>`}).join("");
+    return `<button class="card" data-id="${esc(b.id)}"><b>${esc(b.title)}</b><span>${esc(b.summary)}</span><small>${esc(b.k<0.73?t("card.today"):t("card.bites",{x:mult(b.k)}))} · ${esc(t("card.subs",{n:num(n.length)}))} · ${esc(t("card.papers",{n:num(pc)}))}</small></button>`}).join("");
   const moves=G.moves||[];
   $("upd").textContent=t("moved.last",{d:date(G.updated,{day:"numeric",month:"long",year:"numeric"})});
   $("moves").innerHTML=moves.length?moves.slice(0,8).map(m=>{const n=G.nodes.find(x=>x.id===m.node);

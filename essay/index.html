@@ -41,7 +41,7 @@ td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
 </head>
 <body>
 <nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay" aria-current="page">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
-<article>
+<article id="essay">
 <h1>What stands between us and Type I</h1>
 <p class="by">Jordan Muela · 19 December 2026</p>
 <p class="lede">Humanity uses about one five-hundredth of the energy a planetary civilization would. The research says we are not short of physics or sunlight. We are short of cooperation, shared knowledge and attention, and those are things ordinary people, armed with AI, can now help fix.</p>
@@ -49,6 +49,7 @@ td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
 <h2>What a Type I civilization is</h2>
 <p>In 1964 the Soviet astronomer Nikolai Kardashev proposed ranking civilizations by one thing: how much energy they can use. A <strong>Type I</strong> civilization uses all the energy available on its home planet. Type II uses all the energy of its star. Type III uses a whole galaxy.</p>
 <p>Carl Sagan later turned this into a sliding scale, so a civilization can be 0.5 or 0.9 instead of just 0, I, II or III. Energy is a good yardstick because almost everything we do, from growing food to running hospitals to training AI, runs on it. More usable energy means more of everything else is possible.</p>
+<p>Not everyone draws the line in the same place. The physicist Michio Kaku, in <em>Physics of the Future</em>, sets Type I at all the sunlight falling on Earth, about ten times higher than Sagan’s figure used here, and expects us to get there in about a century. Researchers who model today’s growth rates are less optimistic, as the numbers below show.</p>
 
 <h2>Where we are: 0.73</h2>
 <p>In 2025 humanity used just over 600 exajoules of energy, about <strong>19 terawatts</strong> running non-stop (<a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute</a>). On Sagan’s scale that puts us at about <strong>0.73</strong> (<a href="https://arxiv.org/abs/2208.12617">arXiv 2208.12617</a>).</p>
@@ -77,9 +78,9 @@ td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
 </ul>
 
 <h2>How long it could take</h2>
-<p>At today’s pace, about 370 years. The date depends almost entirely on how fast energy use grows:</p>
+<p>At today’s pace, about 370 years. The date depends almost entirely on how fast the energy we produce and use grows each year:</p>
 <table>
-<thead><tr><th>Yearly growth in energy use</th><th>Type I reached around</th></tr></thead>
+<thead><tr><th>Yearly growth in energy produced and used</th><th>Type I reached around</th></tr></thead>
 <tbody>
 <tr><td>1.7% (today’s pace)</td><td>2396</td></tr>
 <tr><td>3%</td><td>2236</td></tr>
@@ -88,15 +89,23 @@ td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
 </tbody>
 </table>
 <p>These are simple compound-growth estimates from today’s 0.73. Published models land between 2271 and 2371 (<a href="https://arxiv.org/abs/2510.03249">arXiv 2510.03249</a>, <a href="https://arxiv.org/abs/2204.07070">arXiv 2204.07070</a>). Faster growth is not automatically good: one analysis warns that AI-driven demand could compress centuries of resource use into decades (<a href="https://arxiv.org/abs/2604.23026">arXiv 2604.23026</a>). Speed only helps if the barriers above are handled along the way.</p>
+<p>A note on what “growth” means here. The Kardashev scale counts how much energy a civilization commands, so climbing it means producing far more energy, and in practice that means clean energy: sunlight, wind, geothermal, fission and later fusion. Saving energy does not move us up the scale on its own. It still matters, because every unit used well does more, and less waste means less heat and pollution. The goal is much more clean energy, used wisely.</p>
+
+<h2>AI: the scaling tool</h2>
+<p>Why does the table go all the way to 15% a year? Because AI is the first technology that could push energy growth that fast, from both ends at once.</p>
+<p><strong>AI needs energy.</strong> Data centres used 17% more electricity in 2025 than the year before (IEA). At Davos in January 2026, Elon Musk said the limit on AI is no longer chips but power: “We’re very soon going to be producing more chips than we can turn on” (World Economic Forum). China added 429 gigawatts of new power capacity in 2024, more than six times what the US added (MIT Technology Review). Sam Altman made the same link in <em>The Intelligence Age</em>: making AI cheap for everyone needs abundant compute, which needs lots of energy and chips. AI is turning energy into the most valuable thing on Earth, and that pulls money into building it.</p>
+<p><strong>AI can make energy cheaper.</strong> Dario Amodei, who runs the AI company Anthropic, argues in <em>Machines of Loving Grace</em> that AI could give us 50 to 100 years of scientific progress in 5 to 10 years, a “country of geniuses in a datacenter”, and expects that to include better clean energy technology and ways to pull carbon out of the air. Alexandr Wang, Meta’s chief AI officer, argued in November 2026 that superintelligence is arriving and will speed up research across science, while warning that we must not accept a “handover” of society to machines. Musk’s own numbers show the room to grow: a square of solar panels about 100 miles on a side could power the whole United States, and beyond Earth “the Sun rounds up to 100% of all energy.”</p>
+<p><strong>The catch.</strong> Amodei is also clear that intelligence “isn’t magic fairy dust”. Experiments take time, factories take time, and the physical world moves at its own speed. AI might design a better battery in a week, but a new power line can still take ten years to approve. That is why the barriers above, coordination most of all, stay the real bottleneck, and why AI also sits on the list of risks. Vitalik Buterin’s idea of “d/acc”, speeding up the technologies that make us safer and better at deciding together, is a useful compass here. Pointing AI at those barriers, not only at more chatbots, is the bet behind Ascent.</p>
 
 <h2>What anyone can do now</h2>
 <p>The three barriers that bind today, coordination, scattered knowledge and wasted attention, are exactly the ones a person with a laptop and an AI assistant can work on.</p>
+<p>Kaku puts the deeper problem plainly: “There is no collective self-awareness that this historic transition is taking place.” Carl Sagan asked the same thing in <em>Cosmos</em> in 1980: “We know who speaks for the nations. But who speaks for the human species? Who speaks for Earth?”</p>
 <p>That is why I built <strong>Ascent</strong>: a live map of every barrier above, broken into concrete sub-problems, each with what would unblock it and the latest research. An AI agent reads new papers every day and notes what moved. Next to the map are small missions: check a claim, find a paper we missed, time how long a solar permit takes where you live, interview someone who builds energy systems.</p>
 <p>None of them needs a physics degree. Most take less than an hour. If a few thousand people spent one hour a week there instead of scrolling, the map would know more than any single institute.</p>
 <div class="cta"><a class="btn main" href="/globe/">See Earth at Type I in 3D</a><a class="btn" href="/#missions">Pick a mission on Ascent</a></div>
 
 <h2>Sources</h2>
-<ul class="src">
+<ul class="src" lang="en">
 <li><a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute Statistical Review of World Energy 2026 (summary)</a></li>
 <li><a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember, Global Electricity Review 2026</a></li>
 <li><a href="https://arxiv.org/abs/2208.12617">2060: Civilization, Energy, and Progression of Mankind on the Kardashev Scale (arXiv 2208.12617)</a></li>
@@ -107,7 +116,17 @@ td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
 <li><a href="https://arxiv.org/abs/2605.22840">The Cognitive Kardashev Scale (arXiv 2605.22840)</a></li>
 <li><a href="https://arxiv.org/abs/2604.23026">AI Hastens Limits to Exponential Growth (arXiv 2604.23026)</a></li>
 <li><a href="https://arxiv.org/abs/2305.05653">Could AI be the Great Filter? (arXiv 2305.05653)</a></li>
+<li><a href="https://www.darioamodei.com/essay/machines-of-loving-grace">Dario Amodei, Machines of Loving Grace (2024)</a></li>
+<li><a href="https://ia.samaltman.com/">Sam Altman, The Intelligence Age (2024)</a></li>
+<li><a href="https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html">Vitalik Buterin, My techno-optimism (2023)</a></li>
+<li><a href="https://www.weforum.org/stories/artificial-intelligence/elon-musk-technology-abundant-future-davos-2026/">World Economic Forum: Elon Musk at Davos 2026</a></li>
+<li><a href="https://www.technologyreview.com/2025/11/10/1126805/the-state-of-ai-energy-is-king-and-the-us-is-falling-behind/">MIT Technology Review: The State of AI, energy is king (2025)</a></li>
+<li><a href="https://www.nacionale.com/en/articles/what-did-alexandr-wang-say-superintelligence-arriving-meta-ai-chief-handover-warning">Coverage of Alexandr Wang, Superintelligence is Arriving (Nov 2026)</a></li>
+<li><a href="https://www.iea.org/reports/energy-and-ai">IEA, Energy and AI</a></li>
 </ul>
 </article>
+<script>
+i18n.ready.then(()=>{if(i18n.lang==="en")return;fetch("/essay/content/"+i18n.lang+".html").then(r=>r.ok?r.text():null).then(h=>{if(h){const a=document.getElementById("essay");a.innerHTML=h;a.lang=i18n.lang;}}).catch(()=>{});});
+</script>
 </body>
 </html>
