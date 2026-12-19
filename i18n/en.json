@@ -98,5 +98,17 @@
 "filter.anyone": "Anyone",
 "filter.design": "Designers",
 "filter.write": "Writers",
-"filter.build": "Builders"
+"filter.build": "Builders",
+"nav.support": "Support",
+"ask.btn": "Ask AI",
+"ask.h": "Ask anything about Ascent",
+"ask.lead": "Lost? Type a question and your favourite AI will explain it simply, using what this site covers.",
+"ask.ph": "For example: what does Type I mean for my electricity bill?",
+"ask.s1": "What is a Type I civilization, in simple words?",
+"ask.s2": "Which mission should I start with?",
+"ask.s3": "Why is cheap clean energy not here yet?",
+"ask.empty": "Type a question first.",
+"ask.copied": "Question copied. Paste it into Gemini.",
+"ask.priv": "Your question opens in that AI's site. Ascent doesn't see or store it.",
+"ask.close": "Close"
 }

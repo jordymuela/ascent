@@ -106,6 +106,8 @@ label{font-size:14px;color:var(--dim)}
 .gnav select.lang{font:inherit;font-size:14px;color:var(--ink);background:var(--btn);border:1px solid var(--edge);border-radius:8px;min-height:34px;padding:0 8px;cursor:pointer}
 aside .ai-note{font-size:13px;color:var(--dim);margin-top:-8px}
 aside .ai-note a{color:var(--sky)}
+#askbtn,#askbox{right:auto !important;left:18px !important}
+[dir=rtl] #askbtn,[dir=rtl] #askbox{left:auto !important;right:18px !important}
 [dir=rtl] .figs b,[dir=rtl] .k b{direction:ltr;text-align:right}
 [dir=rtl] .k{justify-content:flex-start}
 </style>
@@ -583,5 +585,6 @@ if(location.hash) {intro.hidden=true; route();}
 frame();
 }
 </script>
+<script src="/assets/ask.js" defer></script>
 </body>
 </html>

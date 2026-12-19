@@ -98,5 +98,17 @@
 "filter.anyone": "Tout le monde",
 "filter.design": "Designers",
 "filter.write": "Rédacteurs",
-"filter.build": "Développeurs"
+"filter.build": "Développeurs",
+"nav.support": "Soutenir",
+"ask.btn": "Demander à l'IA",
+"ask.h": "Posez n'importe quelle question sur Ascent",
+"ask.lead": "Perdu ? Tapez une question et votre IA préférée vous l'expliquera simplement, à partir de ce que couvre ce site.",
+"ask.ph": "Par exemple : que change le Type I pour ma facture d'électricité ?",
+"ask.s1": "Qu'est-ce qu'une civilisation de Type I, en mots simples ?",
+"ask.s2": "Par quelle mission commencer ?",
+"ask.s3": "Pourquoi l'énergie propre et bon marché n'est-elle pas encore là ?",
+"ask.empty": "Tapez d'abord une question.",
+"ask.copied": "Question copiée. Collez-la dans Gemini.",
+"ask.priv": "Votre question s'ouvre sur le site de cette IA. Ascent ne la voit pas et ne la garde pas.",
+"ask.close": "Fermer"
 }

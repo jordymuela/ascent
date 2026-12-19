@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Ascent</title>
+<meta name="description" content="Ascent is a free, open map of what stands between humanity and cheap, clean energy for everyone. Here is what support pays for.">
+<meta property="og:title" content="Support Ascent">
+<meta property="og:description" content="A free, open map of the barriers to cheap, clean energy, kept fresh by AI agents and people. Here is what support unlocks.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://ascent-type1.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050814">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script src="/i18n.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#050814;--card:#0c142b;--ink:#eef4ff;--dim:#9fb1cb;--faint:#6f82a3;--sky:#8fd3ff;--gold:#ffc46b;--pink:#ff5c8a;--line:#1a2645;--line2:#25345c;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--sky)}
+main{max-width:1100px;margin:0 auto;padding:0 max(5vw,20px)}
+.hero{position:relative;padding:clamp(64px,9vw,120px) 0 clamp(40px,6vw,72px)}
+.hero::before{content:"";position:absolute;right:-180px;top:-140px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,107,.35),rgba(255,92,138,.12) 45%,transparent 70%);filter:blur(8px);animation:breathe 7s ease-in-out infinite;z-index:-1}
+@keyframes breathe{50%{transform:scale(1.08)}}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor;opacity:.6}
+h1{font-weight:600;font-size:clamp(38px,6vw,72px);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:16ch}
+.lede{color:var(--dim);font-size:clamp(18px,2vw,21px);max-width:60ch;margin:22px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--sky);color:#04101f;border-color:var(--sky)}
+section{padding:clamp(40px,6vw,72px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.15;letter-spacing:-.01em;margin:0 0 14px}
+.sub{color:var(--dim);max-width:62ch;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.c{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.c b{display:block;font-size:19px;margin-bottom:6px}
+.c p{margin:0;color:var(--dim)}
+.tier .amt{font:600 clamp(32px,4vw,44px)/1 "Hanken Grotesk",sans-serif;color:var(--gold);margin-bottom:12px;display:block}
+.tier:nth-child(2) .amt{color:var(--sky)}.tier:nth-child(3) .amt{color:var(--pink)}
+.ways .no{font:12px/1 var(--mono);color:var(--faint);display:block;margin-bottom:14px}
+.note{color:var(--faint);font-size:14px;margin-top:18px}
+.big{font-size:clamp(20px,2.4vw,26px);line-height:1.45;max-width:46ch;margin:0}
+@media(prefers-reduced-motion:reduce){.hero::before{animation:none}}
+</style>
+</head>
+<body>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="/support/" data-i18n="nav.support" aria-current="page">Support</a><a class="navcta" href="/#missions" data-i18n="nav.start">Start a mission</a></nav>
+<main>
+<header class="hero">
+ <p class="eyebrow">Support Ascent</p>
+ <h1>Help map the road to cheap, clean energy for everyone</h1>
+ <p class="lede">Ascent is a free, open map of what stands between humanity and a Type I civilization, starting with energy. AI agents read new research every day and people check the work. Everything stays free and open, forever. Support pays for the people and time that keep it growing.</p>
+ <div class="cta"><a class="btn main" href="https://github.com/jordymuela/ascent/issues/new?labels=support&title=Supporting%20Ascent">Talk to us about supporting</a><a class="btn" href="/">See what is live</a></div>
+</header>
+
+<section>
+ <p class="eyebrow">Why it matters</p>
+ <p class="big">Energy decides what food, heat, travel and medicine cost. The research that could make it cheap and clean is spread across thousands of papers a week. Funders, builders and the public cannot see which barriers matter most, what moved this week, or where they could help. Ascent puts that picture in one place, in plain words, in 10 languages.</p>
+</section>
+
+<section>
+ <p class="eyebrow">Live today</p>
+ <h2>Already built, already free</h2>
+ <div class="grid">
+  <div class="c"><b>The barrier map</b><p>9 big barriers and 33 smaller problems, in plain language, each linked to the latest research.</p></div>
+  <div class="c"><b>Daily research agents</b><p>AI agents read new papers every day, update the map and fact-check it, so it never goes stale.</p></div>
+  <div class="c"><b>Missions for anyone</b><p>From 10-minute tasks that need no science to work for designers, writers and engineers, with a public leaderboard.</p></div>
+  <div class="c"><b>A 3D globe and an essay</b><p>What Earth looks like as a Type I civilization, in 10 languages.</p></div>
+ </div>
+</section>
+
+<section>
+ <p class="eyebrow">What support unlocks</p>
+ <h2>What support pays for</h2>
+ <p class="sub">Ascent is run by its founder with open-source tools and AI automation. These are the next steps, by budget.</p>
+ <div class="grid">
+  <div class="c tier"><span class="amt">€12k</span><b>One year, part time</b><p>More barriers, better data and the first paid product.</p></div>
+  <div class="c tier"><span class="amt">€30k</span><b>Full time, with help</b><p>The founder full time, plus a designer and human translators.</p></div>
+  <div class="c tier"><span class="amt">€50k+</span><b>Beyond energy</b><p>The same map for food, health, space and digital infrastructure.</p></div>
+ </div>
+</section>
+
+<section>
+ <p class="eyebrow">Ways to help</p>
+ <h2>Pick what fits you</h2>
+ <div class="grid ways">
+  <div class="c"><span class="no">01</span><b>Foundations and grants</b><p>Ascent is open source and open data, a fit for public-interest technology and climate grants. We can send a short summary.</p></div>
+  <div class="c"><span class="no">02</span><b>Sponsors</b><p>Companies and labs working on clean energy can sponsor a barrier or a language. The map's content stays independent.</p></div>
+  <div class="c"><span class="no">03</span><b>Donations</b><p>One-off and monthly donations are coming soon. Until then, the best gift is time: <a href="/#missions">do a mission</a>.</p></div>
+  <div class="c"><span class="no">04</span><b>Share it</b><p>Send Ascent to one person who cares about energy or the future. <a href="/embed/">Embed the live counter</a> on your site.</p></div>
+ </div>
+ <p class="note">Ascent will stay free and open. A paid weekly brief for climate investors and R&amp;D teams is planned to help fund it, alongside grants, donations and sponsors.</p>
+</section>
+
+<section>
+ <p class="eyebrow">Founder</p>
+ <h2>Jordan Muela</h2>
+ <p class="sub">Jordan sets the direction and checks the work; AI agents do the daily reading. To talk about grants, sponsorship or partnerships, open a short note on GitHub and Jordan will reply.</p>
+ <div class="cta" style="margin-top:0"><a class="btn main" href="https://github.com/jordymuela/ascent/issues/new?labels=support&title=Supporting%20Ascent">Get in touch</a><a class="btn" href="https://github.com/jordymuela/ascent">See the code and data</a></div>
+</section>
+</main>
+<footer class="sitefoot"><div class="sf-in">
+ <div><div class="brandline"><img src="/assets/ascent-mark.svg" alt="" width="28" height="28">Ascent</div><div data-i18n="footer"><a href="/embed/">Put the live counter</a> on your own site. Ascent is free and open: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a> (code MIT, text and data CC BY 4.0). Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. AI writes the summaries from these sources and people check them; tell us when one is wrong.</div></div>
+ <div><h5 data-i18n="foot.explore">Explore</h5><ul><li><a href="/#map" data-i18n="nav.map">Map</a></li><li><a href="/#missions" data-i18n="nav.missions">Missions</a></li><li><a href="/missions/" data-i18n="nav.completed">Completed</a></li><li><a href="/globe/" data-i18n="nav.globe">Globe</a></li><li><a href="/essay/" data-i18n="nav.essay">Essay</a></li><li><a href="/support/" data-i18n="nav.support">Support</a></li></ul></div>
+ <div><h5 data-i18n="foot.open">Open data</h5><ul><li><a href="https://github.com/jordymuela/ascent">GitHub</a></li><li><a href="/weekly/" data-i18n="weekly.title">What moved</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/embed/" data-i18n="embed.title">Embed the live Kardashev counter</a></li></ul></div>
+</div></footer>
+<script src="/assets/ask.js" defer></script>
+</body>
+</html>

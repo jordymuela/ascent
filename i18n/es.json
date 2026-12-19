@@ -98,5 +98,17 @@
 "filter.anyone": "Cualquiera",
 "filter.design": "Diseñadores",
 "filter.write": "Escritores",
-"filter.build": "Desarrolladores"
+"filter.build": "Desarrolladores",
+"nav.support": "Apoyar",
+"ask.btn": "Pregunta a la IA",
+"ask.h": "Pregunta lo que quieras sobre Ascent",
+"ask.lead": "¿Perdido? Escribe una pregunta y tu IA favorita te lo explicará de forma sencilla, con lo que cubre este sitio.",
+"ask.ph": "Por ejemplo: ¿qué significa el Tipo I para mi factura de la luz?",
+"ask.s1": "¿Qué es una civilización de Tipo I, en palabras simples?",
+"ask.s2": "¿Con qué misión debería empezar?",
+"ask.s3": "¿Por qué todavía no tenemos energía limpia y barata?",
+"ask.empty": "Escribe primero una pregunta.",
+"ask.copied": "Pregunta copiada. Pégala en Gemini.",
+"ask.priv": "Tu pregunta se abre en el sitio de esa IA. Ascent no la ve ni la guarda.",
+"ask.close": "Cerrar"
 }

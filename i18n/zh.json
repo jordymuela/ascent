@@ -98,5 +98,17 @@
 "filter.anyone": "任何人",
 "filter.design": "设计师",
 "filter.write": "写作者",
-"filter.build": "开发者"
+"filter.build": "开发者",
+"nav.support": "支持我们",
+"ask.btn": "问 AI",
+"ask.h": "关于 Ascent，想问什么都行",
+"ask.lead": "看不懂？输入问题，你常用的 AI 会用简单的话结合本站内容解释给你听。",
+"ask.ph": "例如：I 型文明对我的电费意味着什么？",
+"ask.s1": "用简单的话说，什么是 I 型文明？",
+"ask.s2": "我应该从哪个任务开始？",
+"ask.s3": "为什么便宜的清洁能源还没到来？",
+"ask.empty": "请先输入问题。",
+"ask.copied": "问题已复制。请粘贴到 Gemini。",
+"ask.priv": "你的问题会在该 AI 的网站打开。Ascent 看不到也不保存。",
+"ask.close": "关闭"
 }

@@ -2,6 +2,7 @@
 (function () {
   const LANGS = { en: "English", zh: "中文", hi: "हिन्दी", es: "Español", ar: "العربية", fr: "Français", bn: "বাংলা", pt: "Português", ru: "Русский", id: "Bahasa Indonesia" };
   const RTL = { ar: 1 };
+  const FLAG = { en: "🇬🇧", zh: "🇨🇳", hi: "🇮🇳", es: "🇪🇸", ar: "🇸🇦", fr: "🇫🇷", bn: "🇧🇩", pt: "🇧🇷", ru: "🇷🇺", id: "🇮🇩" };
   function pick() {
     const q = new URLSearchParams(location.search).get("lang");
     if (q && LANGS[q]) { try { localStorage.setItem("lang", q); } catch (_) {} return q; }
@@ -30,7 +31,7 @@
     if (!nav || nav.querySelector(".lang")) return;
     const sel = document.createElement("select");
     sel.className = "lang"; sel.setAttribute("aria-label", t("lang.label"));
-    for (const [k, v] of Object.entries(LANGS)) { const o = document.createElement("option"); o.value = k; o.textContent = v; o.lang = k; if (k === lang) o.selected = true; sel.appendChild(o); }
+    for (const [k, v] of Object.entries(LANGS)) { const o = document.createElement("option"); o.value = k; o.textContent = (FLAG[k] ? FLAG[k] + "  " : "") + v; o.lang = k; if (k === lang) o.selected = true; sel.appendChild(o); }
     sel.addEventListener("change", () => {
       try { localStorage.setItem("lang", sel.value); } catch (_) {}
       const u = new URL(location.href); u.searchParams.delete("lang"); location.href = u.pathname + u.search + u.hash;

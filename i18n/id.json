@@ -98,5 +98,17 @@
 "filter.anyone": "Siapa saja",
 "filter.design": "Desainer",
 "filter.write": "Penulis",
-"filter.build": "Pengembang"
+"filter.build": "Pengembang",
+"nav.support": "Dukung",
+"ask.btn": "Tanya AI",
+"ask.h": "Tanya apa saja tentang Ascent",
+"ask.lead": "Bingung? Ketik pertanyaan dan AI favoritmu akan menjelaskannya dengan sederhana, berdasarkan isi situs ini.",
+"ask.ph": "Misalnya: apa arti Tipe I untuk tagihan listrikku?",
+"ask.s1": "Apa itu peradaban Tipe I, dengan kata sederhana?",
+"ask.s2": "Misi mana yang sebaiknya kumulai?",
+"ask.s3": "Kenapa energi bersih yang murah belum ada?",
+"ask.empty": "Ketik pertanyaan dulu.",
+"ask.copied": "Pertanyaan disalin. Tempel di Gemini.",
+"ask.priv": "Pertanyaanmu dibuka di situs AI itu. Ascent tidak melihat atau menyimpannya.",
+"ask.close": "Tutup"
 }

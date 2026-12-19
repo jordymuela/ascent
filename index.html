@@ -133,18 +133,48 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 .foot ul a{color:var(--dim);text-decoration:none}.foot ul a:hover{color:var(--ink)}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.how{grid-template-columns:minmax(0,1fr)}.how div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:24px}.foot{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.mark{display:none}.road{height:90px}}
+
+/* live hero */
+header.hero-band{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:center;padding-bottom:clamp(40px,6vw,72px);isolation:isolate}
+header.hero-band>.wrap{position:relative;z-index:2;width:100%}
+#space{position:absolute;inset:0;z-index:0;opacity:0;transition:opacity 1.6s ease}
+#space.on{opacity:1}
+#space canvas{display:block;width:100%;height:100%}
+header.hero-band::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(5,8,20,.94) 0%,rgba(5,8,20,.72) 38%,rgba(5,8,20,.1) 70%,rgba(5,8,20,0) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(5,8,20,0) 22%)}
+[dir=rtl] header.hero-band::after{background:linear-gradient(270deg,rgba(5,8,20,.94) 0%,rgba(5,8,20,.72) 38%,rgba(5,8,20,.1) 70%,rgba(5,8,20,0) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(5,8,20,0) 22%)}
+@media(max-width:860px){header.hero-band::after{background:linear-gradient(180deg,rgba(5,8,20,.15) 0%,rgba(5,8,20,.8) 32%,rgba(5,8,20,.94) 60%,var(--bg) 100%)}header.hero-band{padding-top:clamp(200px,52vw,300px)}}
+.hero h1{background:linear-gradient(100deg,#fff 0%,#eef4ff 35%,#bfe6ff 50%,#ffd8a0 62%,#eef4ff 78%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.scale.panel{backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);background:rgba(10,17,36,.55)}
+.dots i{transition:background .35s,box-shadow .35s}
+.dots i.lit{background:#ffc46b;box-shadow:0 0 8px rgba(255,196,107,.7)}
+.btn.main{position:relative;box-shadow:0 0 0 0 rgba(143,211,255,.5);animation:ping 2.8s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(143,211,255,.45)}70%,100%{box-shadow:0 0 0 16px rgba(143,211,255,0)}}
+.scrollcue{position:absolute;left:50%;bottom:18px;z-index:2;width:22px;height:36px;margin-left:-11px;border:1.5px solid rgba(238,244,255,.35);border-radius:12px}
+.scrollcue::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--sky);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+/* motion on scroll */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.card,.m,.mv{position:relative;overflow:hidden}
+.card::before,.m::before,.mv::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(143,211,255,.14),transparent 60%)}
+.card:hover::before,.m:hover::before,.mv:hover::before{opacity:1}
+.m{transition:border-color .2s,transform .25s}
+.m:hover{transform:translateY(-3px);border-color:var(--line2)}
+.band.alt{background:radial-gradient(50% 80% at 80% 10%,rgba(143,211,255,.07),transparent 70%),radial-gradient(40% 70% at 10% 90%,rgba(255,92,138,.06),transparent 70%),var(--band)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1,.btn.main,.scrollcue::after{animation:none}}
 </style>
 </head>
 <body>
-<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a><a class="navcta" href="/#missions" data-i18n="nav.start">Start a mission</a></nav>
-<header class="band hero-band"><div class="wrap"><div class="hero"><div>
+<nav class="top"><a href="/" class="brand"><img src="/assets/ascent-mark.svg" alt="" width="26" height="26">Ascent</a><a href="/#map" data-i18n="nav.map">Map</a><a href="/#missions" data-i18n="nav.missions">Missions</a><a href="/missions/" data-i18n="nav.completed">Completed</a><a href="/globe/" data-i18n="nav.globe">Globe</a><a href="/essay/" data-i18n="nav.essay">Essay</a><a href="/support/" data-i18n="nav.support">Support</a><a class="navcta" href="/#missions" data-i18n="nav.start">Start a mission</a></nav>
+<header class="band hero-band"><div id="space" aria-hidden="true"></div><div class="wrap"><div class="hero"><div>
  <p class="eyebrow" data-i18n="home.eyebrow">Ascent · a free, open project</p>
  <h1 data-i18n="home.lede">Cheap, clean energy for everyone. What's stopping us, and how you can help in 10 minutes.</h1>
  <p class="what" data-i18n="home.what">Almost everything you care about runs on energy: your food, your phone, your health care, your rent. If energy became clean and almost free, life would get easier for everyone. Scientists call a world that uses all the sunlight reaching Earth a "Type I civilization". Today we use about one five-hundredth of that. Getting there isn't blocked by physics. It's blocked by things people can fix: slow paperwork, disagreements between countries, and attention spent on endless scrolling. This site shows each problem in plain words, and small tasks anyone can do.</p>
  <div class="cta"><a class="btn main" href="#missions" data-i18n="home.cta.mission">Start with a 10-minute mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See the future Earth in 3D</a><a class="btn" href="/essay/" data-i18n="home.cta.essay">Read the 5-minute story</a></div>
  </div><figure class="scale panel"><div class="dots" id="dots" role="img" data-i18n-attr="aria-label:home.dots.aria" aria-label="520 squares, one lit: all the energy we use today is one of 520 squares of what Earth receives"></div><figcaption data-i18n="home.scale"><b>1 lit square</b> = all the energy humanity uses today. <b>All 520 squares</b> = what a Type I world would use.</figcaption></figure></div>
  <div class="stats"><div class="stat"><b id="st-p">9</b><span data-i18n="stat.problems">big problems, explained simply</span></div><div class="stat"><b id="st-m">16</b><span data-i18n="stat.missions">missions anyone can do</span></div><div class="stat"><b>10</b><span data-i18n="stat.langs">languages</span></div><div class="stat"><b data-i18n="stat.daily.v">Daily</b><span data-i18n="stat.daily">new research read by AI</span></div></div>
-</div></header>
+</div><a class="scrollcue" href="#map" aria-label="Scroll"></a></header>
 
 <section class="band" id="map"><div class="wrap">
  <p class="eyebrow" data-i18n="sec.map">The problems</p>
@@ -176,7 +206,7 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 
 <footer class="band"><div class="wrap foot">
  <div><div class="brandline"><img src="/assets/ascent-mark.svg" alt="" width="28" height="28">Ascent</div><div data-i18n="footer"><a href="/embed/">Put the live counter</a> on your own site. Ascent is free and open: <a href="https://github.com/jordymuela/ascent">code and data on GitHub</a> (code MIT, text and data CC BY 4.0). Energy figures: <a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute 2026 Review</a>, <a href="https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/">Ember 2026</a>. AI writes the summaries from these sources and people check them; tell us when one is wrong.</div></div>
- <div><h5 data-i18n="foot.explore">Explore</h5><ul><li><a href="/#map" data-i18n="nav.map">Map</a></li><li><a href="/#missions" data-i18n="nav.missions">Missions</a></li><li><a href="/missions/" data-i18n="nav.completed">Completed</a></li><li><a href="/globe/" data-i18n="nav.globe">Globe</a></li><li><a href="/essay/" data-i18n="nav.essay">Essay</a></li></ul></div>
+ <div><h5 data-i18n="foot.explore">Explore</h5><ul><li><a href="/#map" data-i18n="nav.map">Map</a></li><li><a href="/#missions" data-i18n="nav.missions">Missions</a></li><li><a href="/missions/" data-i18n="nav.completed">Completed</a></li><li><a href="/globe/" data-i18n="nav.globe">Globe</a></li><li><a href="/essay/" data-i18n="nav.essay">Essay</a></li><li><a href="/support/" data-i18n="nav.support">Support</a></li></ul></div>
  <div><h5 data-i18n="foot.open">Open data</h5><ul><li><a href="https://github.com/jordymuela/ascent">GitHub</a></li><li><a href="/weekly/" data-i18n="weekly.title">What moved</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/embed/" data-i18n="embed.title">Embed the live Kardashev counter</a></li></ul></div>
 </div></footer>
 
@@ -229,5 +259,28 @@ addEventListener("hashchange",()=>open(location.hash.slice(1),true));
 Promise.all([i18n.graph(),fetch("/data/completed.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([d,c])=>{G=d;(c.items||[]).forEach(i=>{DONE[i.mission]=(DONE[i.mission]||0)+1;});render();}).catch(()=>{$("cards").textContent=t("err.load");});
 }
 </script>
+
+<script src="/globe/vendor/three.min.js" defer></script>
+<script src="/assets/hero3d.js" defer></script>
+<script>
+(function(){
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ // reveal on scroll
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{rootMargin:"0px 0px -8% 0px"});
+ const mark=()=>document.querySelectorAll(".band:not(.hero-band) h2,.band:not(.hero-band) .sub,.band:not(.hero-band) .eyebrow,.how>div,.card,.mv,.m,.road,.stats .stat").forEach((el,i)=>{if(el.classList.contains("rv"))return;el.classList.add("rv");el.style.transitionDelay=(i%4)*70+"ms";io.observe(el);});
+ if(!reduce){mark();new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});}
+ // count up numbers once visible
+ const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cnt.unobserve(e.target);const b=e.target,txt=b.textContent.trim(),n=parseInt(txt.replace(/\D/g,""),10);if(!n||reduce)return;const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1200),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=(window.i18n?i18n.num(v):v);if(k<1)requestAnimationFrame(f);})(t0);}),{threshold:.6});
+ setTimeout(()=>document.querySelectorAll(".stat b").forEach(b=>cnt.observe(b)),600);
+ // light follows the pointer on cards
+ document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card,.m,.mv");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px");},{passive:true});
+ // the 520 squares: light them all, like a Type I world, then fall back to today
+ let played=false;
+ function wave(){const ds=[...document.querySelectorAll("#dots i")];if(!ds.length||reduce)return;ds.forEach((d,i)=>setTimeout(()=>d.classList.add("lit"),300+i*4));setTimeout(()=>ds.forEach((d,i)=>setTimeout(()=>d.classList.remove("lit"),(ds.length-i)*2)),300+ds.length*4+1600);}
+ const dio=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!played){played=true;setTimeout(wave,900);}},{threshold:.5});
+ const dt=setInterval(()=>{const d=document.getElementById("dots");if(d&&d.children.length){clearInterval(dt);dio.observe(d);d.addEventListener("pointerenter",()=>{if(!d.querySelector(".lit"))wave();});}},200);
+})();
+</script>
+<script src="/assets/ask.js" defer></script>
 </body>
 </html>
