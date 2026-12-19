@@ -11,3 +11,10 @@ nav.top select.lang{font:inherit;color:#e9f2ff;background:#0b1226;border:1px sol
 [dir=rtl] .road,[dir=rtl] .ends,[dir=rtl] .dots{direction:ltr}
 nav.top .brand{display:inline-flex;align-items:center;gap:8px}
 nav.top .brand img{display:block}
+nav.top{gap:4px 22px;padding:12px max(5vw,20px)}
+nav.top a.navcta{color:#04101f;background:#8fd3ff;border-radius:999px;padding:7px 16px;font-weight:600}
+nav.top a.navcta:hover{color:#04101f;background:#b3e2ff}
+@media(max-width:720px){nav.top a.navcta{display:none}}
+@media(max-width:720px){nav.top{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:16px}nav.top::-webkit-scrollbar{display:none}nav.top a,nav.top select{flex:none}}
+@media(max-width:720px){nav.top .brand{order:-2}nav.top select.lang{order:-1;min-height:32px}}
+[dir=rtl] .eyebrow,[dir=rtl] .ends,[dir=rtl] .mark,[dir=rtl] .foot h5,:lang(hi) .eyebrow,:lang(bn) .eyebrow,:lang(hi) .ends,:lang(bn) .ends{letter-spacing:0;font-family:inherit}
