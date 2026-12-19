@@ -640,6 +640,12 @@
    "query": "abs:\"grid-forming\" AND abs:inverter",
    "papers": [
     {
+     "id": "2612.25657",
+     "title": "Non-Intrusive Stability Enforcement for Power Transmission Systems with IBRs",
+     "year": 2026,
+     "abstract": "The integration of utility-scale grid-forming (GFM) inverter-based resources (IBRs) such as solar, wind, and battery storage into power transmission systems with synchronous generators (SGs) can introduce adverse dynamic interactions even when individual inverter-based resources exhibit stable operation in islanded mode. This paper proposes a non-intrusive stability enforcement interface (SEI) for transmission systems to mitigate these interactions and enhance stability without modifying the internal controllers of the IBRs or communicating with the rest of the system. The SEI uses local termi"
+    },
+    {
      "id": "2608.26851",
      "title": "Comparative Assessment of Frequency Scans using EMT and RMS Models",
      "year": 2026,
@@ -1329,6 +1335,12 @@
    "query": "abs:\"AI scientist\" OR abs:\"automated scientific discovery\"",
    "papers": [
     {
+     "id": "2612.23943",
+     "title": "An AI scientist for verifiable wireless communications research",
+     "year": 2026,
+     "abstract": "Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-specific ray tracing. It pairs an off-the-shelf large language model coding agent with an independent"
+    },
+    {
      "id": "2608.25770",
      "title": "HypoForge: A Self-Improving Multi-Agent Framework for Automated Hypothesis Generation and Testing via Scientific Skill Learning",
      "year": 2026,
@@ -1379,6 +1391,18 @@
    "unblock": "Sharing data and code so results can be checked automatically.",
    "query": "abs:reproducibility AND abs:research",
    "papers": [
+    {
+     "id": "2612.26571",
+     "title": "RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification",
+     "year": 2026,
+     "abstract": "Respiratory sound classification (RSC) has continued to evolve through advances in methods and models. However, inconsistencies across experimental protocols make it difficult to accurately assess research progress and limit the reproducibility of reported results. To address this issue, we introduce RSC-Toolkit, which aims to standardize model training, evaluation, and cross-dataset comparison under a unified experimental framework. Using the toolkit, we benchmark 35 model configurations on ICBHI and SPRSound, including zero-shot transfer from ICBHI to SPRSound. For directly comparable publis"
+    },
+    {
+     "id": "2612.25928",
+     "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+     "year": 2026,
+     "abstract": "Open-ended bioinformatics studies admit multiple defensible conclusions. Evaluating an autonomous research agent must go beyond the final answer to ask whether each claim is backed by a reproducible analysis and by figures traceable to the data. We introduce Codar-Bio-Bench, 20 public-data studies across six omics areas and three task families, with inputs from under a megabyte to more than ten gigabytes. Agents run analyses in a sandbox and submit a report, claim index, figures, and source tables. Our four-signal protocol combines research outcome, source-table figure verification, execution "
+    },
     {
      "id": "2602.03863",
      "title": "Overcoming Barriers to Computational Reproducibility",
@@ -1527,6 +1551,12 @@
    "query": "abs:\"energy efficiency\" AND abs:computing AND abs:AI",
    "papers": [
     {
+     "id": "2612.28168",
+     "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+     "year": 2026,
+     "abstract": "Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense computational cost of the dense, synchronous matrix multiplications underlying these models fundamentally restricts their deployment in real-time, resource-constrained environments. By contrast, biological nervous systems process complex sensory streams with exceptional energy efficiency using sparse, event-driven temporal spikes. While Spiking Neural Networks (SNN"
+    },
+    {
      "id": "2509.02250",
      "title": "TREE:Token-Responsive Energy Efficiency Framework For Green AI-Integrated 6G Networks",
      "year": 2025,
@@ -1546,7 +1576,26 @@
    ]
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "date": "2026-12-19",
+   "node": "k_ai4sci",
+   "headline": "Researchers report an AI system that ran 40 wireless-network studies on its own, with every result traceable and reproducible by rerunning its code.",
+   "url": "https://arxiv.org/abs/2612.23943"
+  },
+  {
+   "date": "2026-12-19",
+   "node": "t_compute",
+   "headline": "A study suggests a brain-inspired, much smaller image-and-text AI could keep up to 92.5% of its reasoning while using 84.3% less energy.",
+   "url": "https://arxiv.org/abs/2612.28168"
+  },
+  {
+   "date": "2026-12-19",
+   "node": "p_resil",
+   "headline": "Researchers propose an add-on that, in computer simulations, stopped a solar, wind or battery plant from shaking the grid without changing its own controls.",
+   "url": "https://arxiv.org/abs/2612.25657"
+  }
+ ],
  "missions": [
   {
    "id": "m11",
