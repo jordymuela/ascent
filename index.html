@@ -105,9 +105,6 @@ summary span{color:var(--faint);font-weight:400;font-size:14px;white-space:nowra
 .how b{display:block;font-size:20px;margin:14px 0 6px}
 .how p{margin:0;color:var(--dim)}
 /* missions */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}
-.filters button{font:inherit;font-size:14px;cursor:pointer;min-height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--dim)}
-.filters button[aria-pressed=true]{background:var(--ink);color:#050814;border-color:var(--ink)}
 .ms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .m{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--card);transition:border-color .2s}
 .m:hover{border-color:var(--line2)}
@@ -248,7 +245,6 @@ header.hero-band::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
  <p class="sub" data-i18n="game.sub">Every mission earns points. Level up from Spark to Type I. Your progress is saved on this device.</p>
  <div class="hud" id="hud"></div>
  <div class="quiz" id="quiz"></div>
- <div class="filters" id="filters" role="group"></div>
  <div class="ms" id="ms"></div>
 </div></section>
 
@@ -335,12 +331,10 @@ function render(){
   $("upd").textContent=t("moved.last",{d:date(G.updated,{day:"numeric",month:"long",year:"numeric"})});
   $("moves").innerHTML=moves.length?moves.slice(0,3).map(m=>{const n=G.nodes.find(x=>x.id===m.node);
     return `<div class="mv"><b>${esc(m.headline)}</b><span>${esc(date(m.date,{day:"numeric",month:"short",year:"numeric"}))} · ${esc(n?n.title:"")} · ${/^https:\/\//.test(m.url)?`<a href="${esc(m.url)}">${esc(t("moved.paper"))}</a>`:""}</span></div>`}).join(""):`<p class="sub">${esc(t("moved.none"))}</p>`;
-  const CAT={m13:"design",m10:"design",m14:"write",m16:"build",m9:"build"},cat=m=>CAT[m.id]||"anyone";
-  $("filters").innerHTML=["all","anyone","design","write","build"].map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-who="${i?c:""}">${esc(t("filter."+c))}</button>`).join("");
   $("ms").innerHTML=G.missions.map((m,i)=>{const en=m.title_en||m.title;
     const c=DONE[m.id]||0, u=`https://github.com/${REPO}/issues/new?template=mission.yml&title=${encodeURIComponent("["+m.id+"] "+en)}&mission=${encodeURIComponent(m.id+" · "+en)}`;
     const xp=GAME.xp(m.id), did=GAME.has(m.id);
-    return `<article class="m${i===0?" first":""}${did?" did":""}" id="${esc(m.id)}" data-who="${cat(m)}"><div class="mhead"><span class="mem" aria-hidden="true">${MICON[m.id]||"✨"}</span><div><h4>${esc(m.title)}</h4><div class="mtop"><span class="pill time">${esc(m.time)}</span><span class="pill xp">+${num(xp)} XP</span></div></div></div><button class="mplay" type="button" aria-expanded="false" data-play="${esc(m.id)}">${esc(did?t("game.didok"):t("game.play"))}</button><div class="mbody" hidden><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small main" data-prompt="${esc(m.id)}">${esc(t("m.copy"))}</button><button class="btn small did" type="button" data-did="${esc(m.id)}">${esc(did?t("game.undo"):t("game.did",{n:num(xp)}))}</button><a class="btn small" href="${u}" target="_blank" rel="noopener">${esc(t("m.send"))}</a><a class="done" href="/missions/#${esc(m.id)}">${esc(c?t("m.done",{n:num(c)}):t("m.first"))}</a></div></div></article>`}).join("");
+    return `<article class="m${i===0?" first":""}${did?" did":""}" id="${esc(m.id)}"><div class="mhead"><span class="mem" aria-hidden="true">${MICON[m.id]||"✨"}</span><div><h4>${esc(m.title)}</h4><div class="mtop"><span class="pill time">${esc(m.time)}</span><span class="pill xp">+${num(xp)} XP</span></div></div></div><button class="mplay" type="button" aria-expanded="false" data-play="${esc(m.id)}">${esc(did?t("game.didok"):t("game.play"))}</button><div class="mbody" hidden><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small main" data-prompt="${esc(m.id)}">${esc(t("m.copy"))}</button><button class="btn small did" type="button" data-did="${esc(m.id)}">${esc(did?t("game.undo"):t("game.did",{n:num(xp)}))}</button><a class="btn small" href="${u}" target="_blank" rel="noopener">${esc(t("m.send"))}</a><a class="done" href="/missions/#${esc(m.id)}">${esc(c?t("m.done",{n:num(c)}):t("m.first"))}</a></div></div></article>`}).join("");
   GAME.hud();GAME.quiz();
   open(location.hash.slice(1)||null,false);
 }
@@ -356,7 +350,6 @@ function promptFor(m){const n=G.nodes.find(x=>x.id===m.node)||{},b=G.nodes.find(
   return t("prompt",{site:location.origin,title:m.title,id:m.id,time:m.time,barrier:b.title||"",sub:n.title||"",summary:n.summary||"",unblock:n.unblock||"",steps:m.steps.map((s,i)=>(i+1)+". "+s).join("\n"),why:m.why,language:i18n.name});}
 document.addEventListener("click",async e=>{const pl=e.target.closest("[data-play]");if(pl){const a=pl.closest(".m"),bd=a.querySelector(".mbody"),o=bd.hidden;bd.hidden=!o;pl.setAttribute("aria-expanded",String(o));a.classList.toggle("open",o);if(o)pl.textContent=t("game.hide");else pl.textContent=GAME.has(a.id)?t("game.didok"):t("game.play");return;}
   const dd=e.target.closest("[data-did]");if(dd){GAME.toggle(dd.dataset.did,dd);return;}
-  const f=e.target.closest("#filters button");if(f){document.querySelectorAll("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===f));document.querySelectorAll(".m").forEach(m=>m.hidden=!!f.dataset.who&&m.dataset.who!==f.dataset.who);return;}
   const p=e.target.closest("[data-prompt]");if(p){const m=G.missions.find(x=>x.id===p.dataset.prompt);const tx=promptFor(m);try{await navigator.clipboard.writeText(tx);p.textContent=t("m.copied");}catch(_){prompt(t("m.copy"),tx);}setTimeout(()=>p.textContent=t("m.copy"),4000);return;}
   const b=e.target.closest("[data-id]");if(!b)return;history.replaceState(null,"","#"+b.dataset.id);open(b.dataset.id,true);});
 addEventListener("hashchange",()=>open(location.hash.slice(1),true));
