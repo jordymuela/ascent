@@ -1,0 +1,4 @@
+nav.top{position:sticky;top:0;z-index:20;display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center;padding:10px max(5vw,16px);background:rgba(5,8,20,.86);backdrop-filter:blur(8px);border-bottom:1px solid #1f2b4a;font:15px/1.4 "Hanken Grotesk",system-ui,sans-serif}
+nav.top a{color:#a6b8d0;text-decoration:none;padding:6px 0}
+nav.top a:hover,nav.top a[aria-current]{color:#e9f2ff}
+nav.top .brand{color:#e9f2ff;font-weight:600;margin-right:auto}

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Pick a mission
+    url: https://github.com/jordymuela/ascent#missions
+    about: See the missions on the Ascent site first, then use "Send your result".

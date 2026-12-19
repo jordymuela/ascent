@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What moved this week · Ascent</title>
+<meta name="description" content="A weekly digest of research that shifted the picture on the barriers between humanity and a Type I civilization.">
+<link rel="alternate" type="application/rss+xml" title="Ascent: what moved" href="/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%238fd3ff'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#050814;color:#e9f2ff;font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+a{color:#8fd3ff}
+main{max-width:760px;margin:0 auto;padding:40px max(5vw,16px) 80px}
+h1{font-weight:300;font-size:clamp(32px,5vw,46px);margin:0 0 8px;line-height:1.1}
+h2{font-weight:600;font-size:21px;margin:36px 0 6px}
+.sub{color:#a6b8d0}
+.mv{border-left:3px solid #ff5c8a;padding:4px 0 4px 14px;margin:14px 0}
+.mv b{display:block;font-weight:600}
+.mv span{color:#a6b8d0;font-size:14px}
+</style>
+</head>
+<body>
+<nav class="top"><a href="/" class="brand">Ascent</a><a href="/#map">Map</a><a href="/#missions">Missions</a><a href="/missions/">Completed</a><a href="/globe/">Globe</a><a href="/essay/">Essay</a><a href="https://github.com/jordymuela/ascent">GitHub</a></nav>
+<main>
+<h1>What moved</h1>
+<p class="sub">Every day an AI agent reads new arXiv papers on each barrier and notes the few that change the picture. Here they are, week by week. Follow along with the <a href="/feed.xml">RSS feed</a>; an email version is coming.</p>
+<div id="weeks"></div>
+</main>
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function monday(d){const t=new Date(d+"T00:00:00Z");const w=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-w);return t.toISOString().slice(0,10);}
+fetch("/data/graph.json").then(r=>r.json()).then(g=>{
+  const by={};(g.moves||[]).forEach(m=>{(by[monday(m.date)]=by[monday(m.date)]||[]).push(m);});
+  const weeks=Object.keys(by).sort().reverse();
+  const title=id=>{const n=g.nodes.find(x=>x.id===id);if(!n)return"";const b=g.nodes.find(x=>x.id===n.parent);return (b?b.title+" · ":"")+n.title;};
+  document.getElementById("weeks").innerHTML=weeks.length?weeks.map(w=>`<h2>Week of ${new Date(w+"T00:00:00Z").toLocaleDateString(undefined,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})}</h2>`+by[w].map(m=>`<div class="mv"><b>${esc(m.headline)}</b><span>${esc(m.date)} · ${esc(title(m.node))}${/^https:\/\//.test(m.url)?` · <a href="${esc(m.url)}">paper</a>`:""}</span></div>`).join("")).join(""):`<p class="sub">The first moves land after the agent's next daily run.</p>`;
+});
+}
+</script>
+</body>
+</html>

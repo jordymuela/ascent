@@ -1,0 +1,46 @@
+name: Mission result
+description: Send the result of an Ascent mission. It will appear on the public completed-missions page and leaderboard.
+title: "[m?] Mission result"
+labels: ["mission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for doing a mission. Everything you write here is public and licensed CC BY 4.0 so others can build on it. Please don't include private details about other people.
+  - type: input
+    id: mission
+    attributes:
+      label: Mission
+      description: Filled in for you when you came from the site, e.g. "m3 · Find a paper we missed".
+      placeholder: m1 · Explain Type I to one friend
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Your result
+      description: What you found or did, in plain words. A few lines is perfect.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that back up your result (papers, official data, your own notes).
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Did you use an AI assistant?
+      options:
+        - "No"
+        - ChatGPT
+        - Claude
+        - Gemini
+        - Another one
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Check
+      options:
+        - label: This is my own work, accurate to the best of my knowledge, and I agree to share it under CC BY 4.0.
+          required: true

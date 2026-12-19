@@ -1,0 +1,1682 @@
+{
+ "updated": "2026-12-19",
+ "nodes": [
+  {
+   "id": "coord",
+   "parent": null,
+   "title": "Coordination failure",
+   "summary": "Nations, firms and people can't agree and act at planet scale.",
+   "k": 0.7286
+  },
+  {
+   "id": "c_policy",
+   "parent": "coord",
+   "title": "Aligning climate and energy policy",
+   "summary": "Carbon pricing covers under a third of emissions and rules differ by country, so clean energy competes on an uneven field.",
+   "unblock": "A price or standard most big emitters adopt together.",
+   "query": "abs:\"carbon price\" AND abs:policy",
+   "papers": [
+    {
+     "id": "2610.41103",
+     "title": "Optimal climate policy in incomplete electricity markets",
+     "year": 2026,
+     "abstract": "Incomplete long-term contracting in electricity markets can expose investors and consumers to inefficient levels of risk. This paper investigates how incompleteness impacts the optimal choice of climate policy. We develop a game-theoretic model of optimal policy-making in anticipation of how electricity market agents react to a given policy when gas prices and demand are uncertain and contracting is incomplete. In illustrative experiments, we observe that renewable subsidies and carbon prices induce an insurance co-benefit when markets are incomplete. This is because, relative to a complete ma"
+    },
+    {
+     "id": "2610.07239",
+     "title": "Optimal Retirement of European Fossil Fuel Power Plants and the Cost of Delay",
+     "year": 2026,
+     "abstract": "Mitigation pathways require fossil power plants to retire well before the end of their technical lives, yet retirement decisions are typically derived from cost-minimizing system models rather than from the decision facing the plant's owner. This study investigates the carbon price threshold at which closure becomes more advantageous for an operator, as well as the ongoing costs associated with continued emissions. A finite-horizon Markov decision process is solved plant by plant for the European fossil fleet of 850 units, with a carbon price that moves stochastically and plants that age deter"
+    },
+    {
+     "id": "2608.12363",
+     "title": "EU-ETS under attack? The impact of carbon price suppression on the decarbonization of the power sector",
+     "year": 2026,
+     "abstract": "European countries are debating policies to mitigate the increased energy costs caused by renewed geopolitical tensions, while pursuing decarbonization and electrification. A notable example is Italy's 2026 Decreto Bollette package, which proposes to remove the carbon price equivalent from the bids of certain gas-driven power plants to wholesale electricity markets, among other provisions. We use this as a case study to assess the long-term implications of suppressing the carbon price signal in the electricity market for investment, emissions, and consumer costs. We employ a stylized Italian p"
+    },
+    {
+     "id": "2512.24520",
+     "title": "Optimal Carbon Prices in an Unequal World: The Role of Regional Welfare Weights",
+     "year": 2025,
+     "abstract": "How should nations price carbon? This paper examines how the treatment of global inequality, captured by regional welfare weights, affects optimal carbon prices. I develop theory to identify the conditions under which accounting for differences in marginal utilities of consumption across countries leads to more stringent global climate policy in the absence of international transfers. I further establish a connection between the optimal uniform carbon prices implied by different welfare weights and heterogeneous regional preferences over climate policy stringency. In calibrated simulations, I "
+    },
+    {
+     "id": "2503.10644",
+     "title": "Combined climate stress testing of supply-chain networks and the financial system with nation-wide firm-level emission estimates",
+     "year": 2025,
+     "abstract": "On the way towards carbon neutrality, climate stress testing provides estimates for the physical and transition risks that climate change poses to the economy and the financial system. Missing firm-level CO2 emissions data severely impedes the assessment of transition risks originating from carbon pricing. Based on the individual emissions of all Hungarian firms (410,523), as estimated from their fossil fuel purchases, we conduct a stress test of both actual and hypothetical carbon pricing policies. Using a simple 1:1 economic ABM and introducing the new carbon-to-profit ratio, we identify fir"
+    },
+    {
+     "id": "2404.09467",
+     "title": "The Role of Carbon Pricing in Food Inflation: Evidence from Canadian Provinces",
+     "year": 2024,
+     "abstract": "In the search for political-economic tools for greenhouse gas mitigation, carbon pricing, which includes carbon tax and cap-and-trade, is implemented by many governments. However, the inflating food prices in carbon-pricing countries, such as Canada, have led many to believe such policies harm food affordability. This study aims to identify changes in food prices induced by carbon pricing using the case of Canadian provinces. Using the staggered difference-in-difference (DiD) approach, we find an overall deflationary effect of carbon pricing on food prices (measured by monthly provincial food "
+    }
+   ],
+   "terms": [
+    "carbon pric",
+    "emissions trading",
+    "climate policy",
+    "carbon tax"
+   ]
+  },
+  {
+   "id": "c_grid",
+   "parent": "coord",
+   "title": "Cross-border grid deals",
+   "summary": "Linking national grids needs long-term trust between neighbours who often compete.",
+   "unblock": "Treaties that make shared grids as normal as shared trade.",
+   "query": "abs:\"cross-border\" AND abs:electricity AND abs:interconnection",
+   "papers": [
+    {
+     "id": "2603.08248",
+     "title": "Coupling Europe's Capacity Markets",
+     "year": 2026,
+     "abstract": "European Member States are increasingly introducing national capacity mechanisms (CMs) to manage growing adequacy risks. However, isolated national CMs are inefficient in highly interconnected electricity systems, such as the European system. While progress has been made in facilitating cross-border participation by generation capacity in CMs, existing arrangements are prone to under- or over-investment and do not properly value the contribution of interconnection capacity to Member States' adequacy targets. We argue that national capacity markets, offering long-term contracts, need a second t"
+    },
+    {
+     "id": "2607.00977",
+     "title": "Competitive effects of transmission constraints in the German electricity market",
+     "year": 2026,
+     "abstract": "This paper estimates the effect of cross-border transmission constraints on suspected market power abuse in the German wholesale electricity market. Using a 2SRI instrumental variables approach, we study suspected strategic behavior by German gas- and coal-fired power plants in 2022-2024. Cross-border transmission constraints are measured using the maximum and minimum bounds of zonal net position, while suspected market power abuse is measured as the upward or downward deviation of observed dispatch from a modeled competitive benchmark. We find that transmission constraints significantly eleva"
+    },
+    {
+     "id": "2605.03304",
+     "title": "Will the Carbon Border Adjustment Mechanism Impact European Electricity Prices? A GNN-Based Network Analysis",
+     "year": 2026,
+     "abstract": "The European Union's Carbon Border Adjustment Mechanism (CBAM) creates a complex challenge for the interconnected European electricity market. Traditional static analyses often miss the cross-border spillover effects that are vital for understanding this policy. This paper addresses this gap by developing a spatio-temporal Graph Neural Network (GNN) framework. It quantifies how CBAM affects electricity prices and carbon intensity (CI) at the same time. We modeled a subgraph of eight European countries. Our results suggest that CBAM is not just a uniform tax. Instead, it acts as a tool that tra"
+    },
+    {
+     "id": "2405.17166",
+     "title": "Cross-border cannibalization: Spillover effects of wind and solar energy on interconnected European electricity markets",
+     "year": 2024,
+     "abstract": "The average revenue, or market value, of wind and solar energy tends to fall with increasing market shares, as is now evident across European electricity markets. At the same time, these markets have become more interconnected. In this paper, we empirically study the multiple cross-border effects on the value of renewable energy: on one hand, interconnection is a flexibility resource that allows to export energy when it is locally abundant, benefitting renewables. On the other hand, wind and solar radiation are correlated across space, so neighboring supply adds to the local one to depress dom"
+    },
+    {
+     "id": "2009.05194",
+     "title": "Scenario Forecast of Cross-border Electric Interconnection towards Renewables in South America",
+     "year": 2020,
+     "abstract": "Cross-border Electric Interconnection towards renewables is a promising solution for electric sector under the UN 2030 sustainable development goals which is widely promoted in emerging economies. This paper comprehensively investigates state of art in renewable resources and cross-border electric interconnection in South America. Based on the raw data collected from typical countries, a long-term scenario forecast methodology is applied to estimate key indicators of electric sector in target years, comparing the prospects of active promoting cross-border Interconnections Towards Renewables (I"
+    },
+    {
+     "id": "1908.02848",
+     "title": "Principal Cross-Border Flow Patterns in the European Electricity Markets",
+     "year": 2019,
+     "abstract": "The interconnected European Electricity Markets see considerable cross-border trade between different countries. In conjunction with the structure and technical characteristics of the power grid and its operating rules, the corresponding commercial flows translate into actual physical flows on the interconnection lines. From the interplay of different physical, technical, and economic factors thus emerge complex spatiotemporal power flow patterns. Using Principal Component Analysis, in this contribution hourly time-series of cross-border physical flows between European countries in 2017 and 20"
+    }
+   ],
+   "terms": [
+    "cross-border",
+    "interconnect",
+    "transnational",
+    "market coupling"
+   ]
+  },
+  {
+   "id": "c_permit",
+   "parent": "coord",
+   "title": "Permitting and transmission speed",
+   "summary": "New lines take 7 to 10 years to approve in many countries, longer than building the plants they connect.",
+   "unblock": "Fast-track permitting and interconnection queue reform.",
+   "query": "abs:\"transmission expansion\" AND abs:planning",
+   "papers": [
+    {
+     "id": "2603.29867",
+     "title": "Analyzing Performance and Scalability of Benders Decomposition for Generation and Transmission Expansion Planning Models",
+     "year": 2026,
+     "abstract": "Generation and Transmission Expansion Planning (GTEP) problems co-optimize generation and transmission expansion, enabling them to provide better planning decisions than traditional Generation Expansion Planning or Transmission Expansion Planning problems, but GTEPs can be computationally complex or intractable. Benders Decomposition (BD) has been applied to expansion planning problems, with various methods applied to accelerate convergence. In this work, we test strategies for improving the performance of BD on GTEP models with nodal resolution and DCOPF constraints. We also present an altern"
+    },
+    {
+     "id": "2301.00931",
+     "title": "Optimal Grid Layouts for Hybrid Offshore Assets in the North Sea under Different Market Designs",
+     "year": 2023,
+     "abstract": "This work examines the Generation and Transmission Expansion (GATE) planning problem of offshore grids under different market clearing mechanisms: a Home Market Design (HMD), a zonal cleared Offshore Bidding Zone (zOBZ) and a nodal cleared Offshore Bidding Zone (nOBZ). It aims at answering two questions. 1) Is knowing the market structure a priori necessary for effective generation and transmission expansion planning? 2) Which market mechanism results in the highest overall social welfare? To this end a multi-period, stochastic GATE planning formulation is developed for both nodal and zonal ma"
+    },
+    {
+     "id": "2101.04048",
+     "title": "Optimize the Co-expansion of Generation and Transmission Considering Wind Power in the US Eastern Interconnection",
+     "year": 2021,
+     "abstract": "This paper studies the generation and transmission expansion co-optimization problem with a high wind power penetration rate in large-scale power grids. In this paper, generation and transmission expansion co-optimization is modeled as a mixed-integer programming (MIP) problem. A scenario creation method is proposed to capture the variation and correlation of both load and wind power across regions for large-scale power grids. Obtained scenarios that represent load and wind uncertainties can be easily introduced into the MIP problem and then solved to obtain the co-optimized generation and tra"
+    },
+    {
+     "id": "1910.01616",
+     "title": "A Stochastic-Robust Approach to Hierarchical Generation-Transmission Expansion Planning",
+     "year": 2019,
+     "abstract": "In this paper, the differences between an integrated and hierarchical generation and transmission expansion planning approaches are first described. Then, the hierarchical approach is described in detail. In general terms, in this scheme the investment decisions are made in steps, instead of an overall optimization scheme. This paper proposes a stochastic hierarchical generation-transmission expansion planning methodology based on a three-step procedure, as follows: 1. In this step, an integrated expansion planning problem of generation and interregional interconnections is solved; 2. Taking t"
+    },
+    {
+     "id": "1904.05965",
+     "title": "Derivation and Generation of Path-Based Valid Inequalities for Transmission Expansion Planning",
+     "year": 2019,
+     "abstract": "This paper seeks to solve the long-term transmission expansion planning problem more effectively by reducing the solution search space and the computational effort. The proposed methodology finds and adds cutting planes based on structural insights about bus angle-differences along paths. Several theorems are proposed which show the validity of these cutting planes onto the underlying mathematical formulations. The path-based bus angle-difference constraints, which tighten the relaxed feasible region, are used in combination with branch-and-bound to find lower bounds on the optimal investment "
+    },
+    {
+     "id": "1909.11024",
+     "title": "Evaluating the Impacts of Transmission Expansion on Sub-Synchronous Resonance Risk",
+     "year": 2019,
+     "abstract": "While transmission expansions are planned to have positive impact on reliability of power grids, they could increase the risk and severity of some of the detrimental incidents in power grid mainly by virtue of changing system configuration, consequently electrical distance. This paper aims to evaluate and quantify the impact of transmission expansion projects on Sub-Synchronous Resonance (SSR) risk through a two-step approach utilizing outage count index and Sub-synchronous damping index. A graph-theory based SSR screening tool is introduced to quantify the outage count associated with all gri"
+    }
+   ],
+   "terms": [
+    "transmission expansion",
+    "transmission planning",
+    "permitting",
+    "interconnection queue"
+   ]
+  },
+  {
+   "id": "c_finance",
+   "parent": "coord",
+   "title": "Finance for the Global South",
+   "summary": "Capital costs in developing countries are two to three times higher, so cheap solar is still expensive to build there.",
+   "unblock": "Risk-sharing finance that lowers the cost of capital.",
+   "query": "abs:\"cost of capital\" AND abs:renewable",
+   "papers": [
+    {
+     "id": "1903.04768",
+     "title": "How regional differences in cost of capital influence the optimal design of power systems",
+     "year": 2019,
+     "abstract": "In order to reduce greenhouse gas emissions of the power sector, high shares of renewable power sources need to be integrated into existing systems. This will require vast amounts of investments. Cost of the capital needed for these investments are unevenly distributed among European regions. They show a clear North-South and West-East divide, which has not exhibited significant signs of narrowing in recent years. Power system studies investigating a continent-wide European power system, however, usually assume homogeneous cost of capital. The objective of this paper is to investigate how regi"
+    }
+   ],
+   "terms": [
+    "cost of capital",
+    "financ",
+    "developing countr",
+    "investment risk"
+   ]
+  },
+  {
+   "id": "c_tools",
+   "parent": "coord",
+   "title": "Tools for collective decisions",
+   "summary": "There is no proven way for millions of people to deliberate and commit to a shared plan.",
+   "unblock": "Platforms that turn large-scale input into decisions people trust.",
+   "query": "abs:\"collective intelligence\" AND abs:deliberation",
+   "papers": [
+    {
+     "id": "2605.26940",
+     "title": "Accountable Human-AI Deliberation with LLMs: Scaling Collective Intelligence through Symbiotic Scaffolding",
+     "year": 2026,
+     "abstract": "Large language models (LLMs) can support democratic deliberation at scales previously constrained by turn-taking and facilitation bandwidth. Recent work shows that LLM-generated group statements are often preferred over human-mediated outputs, while theoretical analyses argue that LLMs relax the simultaneity constraints limiting collective intelligence. Yet pure LLM mediation risks collapsing pluralism, over-optimizing for agreement, and undermining legitimacy when participants cannot contest how they are represented. We propose a symbiotic human-AI framework organized into three layers: obser"
+    },
+    {
+     "id": "2610.10816",
+     "title": "Improving social media for democratic discourse",
+     "year": 2026,
+     "abstract": "Social media have expanded opportunities for communication and political participation, but today's dominant platforms are optimized primarily for engagement and advertising revenue, contributing to concerns about polarization, misinformation, social isolation, and loss of civility. We explore how social media might instead be deliberately designed to support democratic discourse, collective deliberation, and collective intelligence. Drawing on literature across computer science, psychology, political science, and related fields, we present a modular collection of mechanisms that could be impl"
+    },
+    {
+     "id": "2606.27929",
+     "title": "When Multi-Robot Systems Meet Agentic AI:Towards Embodied Collective Intelligence",
+     "year": 2026,
+     "abstract": "Embodied AI is increasingly becoming agentic, shifting robots from perception--control pipelines towards closed-loop systems that can retrieve context, deliberate during execution, monitor feedback, and refine future behavior. In parallel, robotics research has also moved from single-robot autonomy towards multi-robot systems, driven by the need for wider sensing, distributed action, heterogeneous capabilities, and fault tolerance. As AI agents move from single-agent use towards multi-agent collaboration, robotics faces a parallel challenge: robot teams must move beyond sharing maps, task assi"
+    },
+    {
+     "id": "2608.24545",
+     "title": "Discovering Adaptive Transmission Programs for Collective Innovation",
+     "year": 2026,
+     "abstract": "Human collective intelligence depends on transmission processes: who shares what with whom, how, and when. While these processes emerge from individual cognition, they can also be directed by deliberate top-down protocols. Prior work has studied how transmission shapes collective outcomes primarily through the lens of network structure, varying who shares with whom and when. But networks are state-agnostic: they cannot condition transmission on what agents know or on the state of the collective. Here, we formalize transmission protocols as state-aware programs that route information and resour"
+    },
+    {
+     "id": "2610.37862",
+     "title": "Improving Group Deliberation through AI-Guided Self-Reflection",
+     "year": 2026,
+     "abstract": "As AI systems increasingly mediate human communication, identifying conditions under which they augment collective sense-making is a critical challenge. Through a randomized experiment (N=1,173 U.S. participants across 391 small-group deliberations), we investigate whether AI-guided self-reflection improves subsequent deliberative discourse. We show that engaging with a non-directive AI chatbot instructed to structure self-reflection prior to group deliberation yields significantly higher deliberation quality (measured by the Discourse Quality Index, DQI) compared to a baseline of no self-refl"
+    },
+    {
+     "id": "2309.03220",
+     "title": "Conversational Swarm Intelligence, a Pilot Study",
+     "year": 2023,
+     "abstract": "Conversational Swarm Intelligence (CSI) is a new method for enabling large human groups to hold real-time networked conversations using a technique modeled on the dynamics of biological swarms. Through the novel use of conversational agents powered by Large Language Models (LLMs), the CSI structure simultaneously enables local dialog among small deliberative groups and global propagation of conversational content across a larger population. In this way, CSI combines the benefits of small-group deliberative reasoning and large-scale collective intelligence. In this pilot study, participants del"
+    }
+   ],
+   "terms": [
+    "collective intelligence",
+    "deliberat",
+    "consensus",
+    "swarm intelligence"
+   ]
+  },
+  {
+   "id": "growth",
+   "parent": null,
+   "title": "Energy growth is too slow",
+   "summary": "At 1.7% a year, Type I is about 370 years away.",
+   "k": 0.76
+  },
+  {
+   "id": "g_pv",
+   "parent": "growth",
+   "title": "Cheaper, better solar cells",
+   "summary": "Silicon cells are near their limit; perovskite tandems promise more but don't yet last long enough.",
+   "unblock": "Tandem cells that keep 90% output for 25 years.",
+   "query": "abs:perovskite AND abs:tandem AND abs:stability",
+   "papers": [
+    {
+     "id": "2611.01797",
+     "title": "AgBiS2 near-infrared absorbers for thin film tandem photovoltaics",
+     "year": 2026,
+     "abstract": "AgBiS2 has rapidly risen in efficiency as single-junction photovoltaics (PVs), but its potential for tandem PVs is unexplored. Herein, we perform optical modeling based on the experimental absorption spectrum of AgBiS2, revealing that, as the NIR sub-cell, efficiencies exceeding 47.5% are achievable in triple-junction tandems, superseding tandems using Pb/Sn perovskite NIR cells (44.2%). However, fulfilling this potential requires overcoming the limited transport properties of AgBiS2 nanocrystal films, which constrains film thicknesses to only 30-50 nm, severely restricting NIR response. A sol"
+    },
+    {
+     "id": "2502.05465",
+     "title": "Prospects for market-specific design of Perovskite-Silicon tandem solar cells",
+     "year": 2025,
+     "abstract": "The quest for optimal perovskite for tandem cell configurations is challenging as it involves several factors ranging from device level performance under field conditions to degradation rates and cost. Here, we first highlight the limitations of traditional detailed balance or Shockley-Queisser (SQ) analysis towards the design of Perovskite/Silicon tandem solar cells. Through well-calibrated numerical simulations, we evaluate geographic location-specific annual energy yield (EY) and quantify the influence of temperature-dependent material and transport parameters. Our results indicate that the"
+    },
+    {
+     "id": "2510.08330",
+     "title": "A Simultaneous Synergistic Protection Mechanism in Hybrid Perovskite-Organic Multi-junctions Enables Long-Term Stable and Efficient Tandem Solar Cells",
+     "year": 2025,
+     "abstract": "Perovskite-organic tandem solar cells (P-O TSCs) hold great promise for next-generation thin-film photovoltaics, with steadily improving power conversion efficiency (PCE). However, the development of optimal interconnecting layers (ICLs) remains one major challenge for further efficiency gains, and progress in understanding the improved long-term stability of P-O tandem configuration has been lagging. In this study, we experimentally investigate the enhanced stability of p-i-n P-O TSCs employing a simplified C60/atomic-layer-deposition (ALD) SnOx/PEDOT: PSS ICL without an additional charge rec"
+    },
+    {
+     "id": "2306.14172",
+     "title": "Molecular dynamics simulations of nucleation of hexagonal($\u03b4$) and cubic($\u03b1$)-FAPbI$_3$ perovskites from solution",
+     "year": 2023,
+     "abstract": "Solar to power conversion certified efficiencies of formamidinium lead iodide based single-junction perovskite solar cell is now 26%, all perovskite-perovskite tandem $\\sim$28%, and the perovskite-silicon tandem solar cell is $\\sim$34% going beyond gallium arsenide solar cells. Therefore, it is now one of the most promising materials for generating cheaper sunlight-based electricity. This material has two commonly known polymorphs; one is a thermodynamically stable yellow hexagonal phase. The other one is a metastable black perovskite phase: a powerful photo-active material. Thousands of exper"
+    },
+    {
+     "id": "2207.09863",
+     "title": "Understanding and Minimizing $V_{OC}$ Losses in All-Perovskite Tandem Photovoltaics",
+     "year": 2022,
+     "abstract": "All-perovskite tandem solar cells promise high photovoltaic performance at low cost. So far however, their efficiencies cannot compete with traditional inorganic multi-junction solar cells and they generally underperform in comparison to what is expected from the isolated single junction devices. Understanding performance losses in all-perovskite tandem solar cells is a crucial aspect that will accelerate advancement. Here, we perform extensive selective characterization of the individual sub-cells to disentangle the different losses and limiting factors in these tandem devices. We find that n"
+    },
+    {
+     "id": "2001.05330",
+     "title": "Thermodynamic stabilization of mixed-halide perovskites against phase segregation",
+     "year": 2020,
+     "abstract": "Mixing iodide and bromide in halide perovskite semiconductors is an effective strategy to tune their bandgap, therefore mixed-halide perovskites hold great promise for color-tunable LEDs and tandem solar cells. However, the bandgap of mixed-halide perovskites is unstable under (sun-)light, since the halides segregate into domains of different bandgaps. Using pressure-dependent ultrafast transient absorption spectroscopy, we show that high external pressure increases the range of thermodynamically stable halide mixing ratios. Chemical pressure, by inserting a smaller cation, has the same effect"
+    }
+   ],
+   "terms": [
+    "perovskite",
+    "tandem",
+    "solar cell",
+    "photovoltaic"
+   ]
+  },
+  {
+   "id": "g_storage",
+   "parent": "growth",
+   "title": "Long-duration storage",
+   "summary": "Batteries cover hours; a solar-heavy world needs days to seasons of storage.",
+   "unblock": "Storage under $20 per kWh that lasts days.",
+   "query": "abs:\"long-duration energy storage\"",
+   "papers": [
+    {
+     "id": "2605.18582",
+     "title": "Comparing Contract-Based Support Mechanisms for Long-Duration Energy Storage",
+     "year": 2026,
+     "abstract": "Long-duration energy storage (LDES) faces significant revenue volatility that impedes investment. This paper evaluates four contract-based support mechanisms using an equilibrium model with risk-averse investors and incomplete risk markets. Applied to a stylized 2035 Great Britain case, we find that all mechanisms can achieve the targeted LDES capacity but differ substantially in cost-effectiveness and risk-aversion sensitivity. Contracts that eliminate revenue volatility achieve the lowest costs but may weaken operational incentives, while contracts that preserve market exposure maintain ince"
+    },
+    {
+     "id": "2608.25175",
+     "title": "Optimization of Closed-Loop Pumped-Storage Hydropower Siting",
+     "year": 2026,
+     "abstract": "Accelerating variable renewable energy integration introduces substantial operational challenges to modern power grids. Frequent curtailment of surplus renewable generation highlights the pressing need for long-duration energy storage capable of shifting generation to high-demand periods while providing essential ancillary services and grid inertia. Socio-environmental constraints increasingly limit conventional hydropower development; however, closed-loop pumped-storage hydropower (PSH) presents a viable alternative because its off-river reservoirs avoid natural watercourses. This paper intro"
+    },
+    {
+     "id": "2607.13744",
+     "title": "Contracting for Long-Duration Energy Storage in Incomplete Risk Markets",
+     "year": 2026,
+     "abstract": "Long-duration energy storage (LDES) is increasingly regarded as essential for reliability in decarbonized power systems. To encourage investment, policymakers introduce contracts, such as cap-and-floor schemes. So far, these schemes have only been evaluated using exogenous revenue or price distributions. This paper develops a two-stage stochastic equilibrium model to evaluate how LDES cap-and-floor design affects investment and market outcomes. This model endogenously captures the interactions among contract design, investment capacity, and cost of capital. Results for a stylized Great Britain"
+    },
+    {
+     "id": "2511.03463",
+     "title": "Cost Reducing Adiabatic Compressed Air Energy Storage for Long Duration Energy Storage Applications",
+     "year": 2025,
+     "abstract": "Long-duration energy storage (LDES) is vital for decarbonizing the energy system but faces economic challenges, including high upfront costs, low trading frequency, and limited revenue in current electricity markets. Compressed Air Energy Storage (CAES) is a promising LDES solution, though its economic viability, especially for long storage durations beyond lithium-ion battery capabilities, remains unclear. To address this, here we compiled and analyzed a global emerging adiabatic CAES cost database, showing a continuous cost reduction with an experience rate of 15% as capacities scaled from 1"
+    },
+    {
+     "id": "2505.07624",
+     "title": "State-wise Economic Viability of Long-Duration Energy Storage Systems in the United States",
+     "year": 2025,
+     "abstract": "Long-duration energy storage (LDES) assets can be fundamental resources for the next-generation power systems. However, LDES technologies are still immature and their future technology costs remain highly uncertain. In this context, we perform in this paper an extensive study to estimate the maximum LDES technology costs (which we define as viability costs) under which LDES systems would be economically viable in each state of the contiguous U.S. according to their characteristics. Our results indicate that only 4 states (out of 48) would be able to remove firm conventional generation supporte"
+    },
+    {
+     "id": "2508.20913",
+     "title": "Missing Money and Market-Based Adequacy in Deeply Decarbonized Power Systems with Long-Duration Energy Storage",
+     "year": 2025,
+     "abstract": "The ability of deeply decarbonised power systems to ensure adequacy may increasingly depend on long-duration energy storage (LDES). A central challenge is whether capacity markets (CMs), originally designed around thermal generation, can provide efficient investment signals when storage becomes a central participant. While recent studies have advanced methods for accrediting variable renewables and short-duration storage, the effectiveness of these methods in CMs with substantial LDES penetration remains largely unexplored. To address this gap, we extend a two-stage stochastic equilibrium inve"
+    }
+   ],
+   "terms": [
+    "long-duration",
+    "energy storage",
+    "pumped",
+    "storage"
+   ]
+  },
+  {
+   "id": "g_fusion",
+   "parent": "growth",
+   "title": "Fusion power plants",
+   "summary": "Experiments have reached gain, but no plant yet makes net electricity for the grid.",
+   "unblock": "A plant that runs continuously and sells power.",
+   "query": "abs:fusion AND abs:\"power plant\"",
+   "papers": [
+    {
+     "id": "2606.26536",
+     "title": "Too cheap to meter? A stochastic analysis of projected future fusion costs",
+     "year": 2026,
+     "abstract": "In recent years, technological developments and activities by private actors have led a reemerged discussion of the potential of nuclear fusion to meet growing global energy demands. So far, however, fusion technologies remain at comparatively low development levels and their deployment in commercial power plants is probably still decades away. Regardless, over the last decades, many cost studies have been conducted that estimate the future cost of potential fusion power plants. But to date, there is no systematic and harmonized assessment of these projections. Therefore, this study conducts a"
+    },
+    {
+     "id": "2607.09346",
+     "title": "The fixed boundary plasma equilibrium basis for a one Gigawatt electric stellarator power plant",
+     "year": 2026,
+     "abstract": "A fixed boundary stellarator equilibrium capable of producing 3 GW of fusion power (1 GW-electric) is presented as the design basis for the GIGA fusion power plant being developed by Gauss Fusion GmbH. The stellarator concept provides a steady-state, transient free, low recirculating power approach to a fusion power plant, which builds on 50 years of progress in plasma physics. A set of requirements for a fixed boundary equilibrium were determined through application of 0.5 D modeling. Optimization of a modified Wendelstein 7-X (W7-X) equilibrium was performed to achieve these requirements inc"
+    },
+    {
+     "id": "2604.07367",
+     "title": "Criteria for the economic viability of fusion power plants",
+     "year": 2026,
+     "abstract": "Commercial fusion energy requires frameworks to assess both the scientific and economic viability of a wide variety of fusion concepts. Inspired by the Lawson criterion's ability to universally describe fusion energy gain, a generalized framework is developed to determine the economic gain of fusion power plants. The model exploits temporal equilibrium, and engineering and cost parameters normalized to the energy capture surface. The derived criteria for economic gain are therefore independent of the power plant's absolute power, impartial to the particulars of its fusion technology, and can b"
+    },
+    {
+     "id": "2502.15941",
+     "title": "Electric Power Enhancement using Spin-Polarized Fuel in Fusion Power Plants",
+     "year": 2025,
+     "abstract": "Using a range of fusion power plant (FPP) concepts, we demonstrate that spin-polarized fuel (SPF) can significantly enhance net electric power output, often by many multiples. Notably, the electric power gain from SPF generally exceeds the corresponding increase in thermal fusion power. Plants close to engineering breakeven stand to benefit most, where even modest boosts in fusion power produce disproportionately larger gains in net electricity. As a representative example, a 25% increase in fusion power via SPF could allow an ITER-like device (with an added turbine to recover thermal fusion p"
+    },
+    {
+     "id": "2409.13554",
+     "title": "Mechanical Model for a Full Fusion Tokamak Enabled by Supercomputing",
+     "year": 2024,
+     "abstract": "Determining stress and strain in a component of a fusion power plant involves defining boundary conditions for the mechanical equilibrium equations, implying the availability of a full reactor model for defining those conditions. To address this fundamental challenge of reactor design, a finite element method (FEM) model for the Mega-Ampere Spherical Tokamak Upgrade (MAST-U) fusion tokamak, operating at the Culham Campus of UKAEA, has been developed and applied to assess mechanical deformations, strain, and stress in the full tokamak structure, taken as a proxy for a fusion power plant. The mo"
+    },
+    {
+     "id": "2311.12187",
+     "title": "Long-Term Research & Design Strategies for Fusion Energy Materials",
+     "year": 2023,
+     "abstract": "Fusion energy is at an important inflection point in its development: multiple government agencies and private companies are now planning fusion pilot plants to deliver electricity to the grid in the next decade. However, realizing fusion as a technically and economically viable energy source depends on developing and qualifying materials that can withstand the extreme environment inside a fusion power plant. This Perspective seeks to engage the broader materials science community in this long-term effort. We first outline the principal materials challenges and research opportunities for fusio"
+    }
+   ],
+   "terms": [
+    "fusion"
+   ]
+  },
+  {
+   "id": "g_fission",
+   "parent": "growth",
+   "title": "Advanced fission",
+   "summary": "Small modular reactors could build faster, but first units are late and over budget.",
+   "unblock": "A design built repeatedly at falling cost.",
+   "query": "abs:\"small modular reactor\"",
+   "papers": [
+    {
+     "id": "2506.15749",
+     "title": "Decarbonizing Mongolia's Energy Sector: A Techno-Economic Analysis of Hybrid Energy Solutions",
+     "year": 2025,
+     "abstract": "To achieve carbon neutrality and enhance energy security, Mongolia is exploring a transition toward hybrid energy solutions integrating small modular reactors (SMRs) and renewable energy sources. This study assesses the feasibility of a grid-connected hybrid energy system that combines coal, solar photovoltaic (PV), wind turbines, battery energy storage systems (BESS), and SMRs to reduce greenhouse gas emissions and improve energy reliability."
+    },
+    {
+     "id": "2504.02599",
+     "title": "Technical Overview of Recent Developments in Small Modular Reactors in the United States",
+     "year": 2025,
+     "abstract": "Small modular reactors (SMRs) are a class of advanced nuclear fission reactors characterized by their compact core size (typically <300 MWe) and passive safety systems. Their modular design enables on-site assembly, making them suitable for deployment in locations inaccessible to conventional large-scale reactors. With rising global energy demand, particularly driven by the growth of AI, SMRs have recently gained attention as a potential solution for powering data centers. This technical review aims to provide the public and relevant stakeholders with a foundational understanding of SMR techno"
+    },
+    {
+     "id": "2407.06557",
+     "title": "Comparison of Optimizers for Fault Isolation and Diagnostics of Control Rod Drives",
+     "year": 2024,
+     "abstract": "This paper explores the optimization of fault detection and diagnostics (FDD) in the Control Rod Drive System (CRDS) of GE-Hitachi's BWRX-300 small modular reactor (SMR), focusing on the electrically powered fine motion control rod drive (FMCRD) servomotors. Leveraging the coordinated motion of multiple FMCRDs for control rod adjustments, the study proposes a deep learning approach, utilizing one-dimensional convolutional neural network (1D CNN)-based autoencoders for anomaly detection and encoder-decoder structured 1D CNN classifiers for fault classification. Simulink models simulate normal a"
+    },
+    {
+     "id": "2307.12989",
+     "title": "Physics-Driven Cost Optimization and Advanced Research & Development (R&D) Strategies for Small Modular Reactors (SMRs) in Leading Nuclear Energy Nations",
+     "year": 2023,
+     "abstract": "Small Modular Reactors (SMRs) are compact nuclear power plants that offer various advantages for energy generation in a sustainable way. With their smaller and simplified designs, SMRs provide increased flexibility, lower capital costs, and enhanced safety features compared to traditional large-scale reactors by reducing the area accommodation drastically. This paper explores the development and potential of SMRs in leading nuclear energy nations, including the United States, India, Canada, China, and Russia. Along with the physics behind it, cost optimization and advanced research & developme"
+    },
+    {
+     "id": "2209.12146",
+     "title": "Machine Learning and Artificial Intelligence-Driven Multi-Scale Modeling for High Burnup Accident-Tolerant Fuels for Light Water-Based SMR Applications",
+     "year": 2022,
+     "abstract": "The concept of small modular reactor has changed the outlook for tackling future energy crises. This new reactor technology is very promising considering its lower investment requirements, modularity, design simplicity, and enhanced safety features. The application of artificial intelligence-driven multi-scale modeling (neutronics, thermal hydraulics, fuel performance, etc.) incorporating Digital Twin and associated uncertainties in the research of small modular reactors is a recent concept. In this work, a comprehensive study is conducted on the multiscale modeling of accident-tolerant fuels."
+    }
+   ],
+   "terms": [
+    "small modular reactor",
+    "smr",
+    "nuclear reactor",
+    "fission"
+   ]
+  },
+  {
+   "id": "g_geo",
+   "parent": "growth",
+   "title": "Enhanced geothermal",
+   "summary": "Hot rock exists everywhere deep down; drilling cost decides if it pays.",
+   "unblock": "Drilling to 6+ km at oil-and-gas prices.",
+   "query": "abs:\"enhanced geothermal\"",
+   "papers": [
+    {
+     "id": "2606.13231",
+     "title": "Historical Seismic Monitoring of EGS and Conventional Geothermal Fields: LBNL Efforts and Lessons Learned",
+     "year": 2026,
+     "abstract": "Enhanced Geothermal Systems (EGS) deployment across diverse geological settings requires a better understanding and management of induced seismicity. Lawrence Berkeley National Laboratory (LBNL) has established seismic monitoring systems at numerous geothermal sites, including the Geysers, Desert Peak, Brady Hot Springs, Raft River, Newberry, Patua, Don A. Campbell, Jersey Valley, Utah FORGE, and Cape Modern. These multi-site deployments provide valuable observations of induced seismicity and reservoir evolution, supporting studies of thermo-hydrological-mechanical-chemical (THMC) processes, r"
+    },
+    {
+     "id": "2501.06600",
+     "title": "Market Integration Pathways for Enhanced Geothermal Systems in Europe",
+     "year": 2025,
+     "abstract": "Enhanced Geothermal Systems (EGS) can provide constant, reliable electricity and heat with minimal emissions, but high drilling costs and uncertain cost reductions leave their future unclear. We explore scenarios for the future adoption of EGS in a carbon-neutral, multi-sector European energy system. We find that in a net-zero system, heat (co-)generating EGS at current cost can support 20--30 GWth of capacity in Europe, primarily driven by district heating demands. When drilling costs decrease by approximately 60%, EGS becomes competitive in electricity markets, expanding its market opportuni"
+    },
+    {
+     "id": "2411.00504",
+     "title": "Machine Learning-Accelerated Multi-Objective Design of Fractured Geothermal Systems",
+     "year": 2024,
+     "abstract": "Multi-objective optimization has burgeoned as a potent methodology for informed decision-making in enhanced geothermal systems, aiming to concurrently maximize economic yield, ensure enduring geothermal energy provision, and curtail carbon emissions. However, addressing a multitude of design parameters inherent in computationally intensive physics-driven simulations constitutes a formidable impediment for geothermal design optimization, as well as across a broad range of scientific and engineering domains. Here we report an Active Learning enhanced Evolutionary Multi-objective Optimization alg"
+    },
+    {
+     "id": "2212.07666",
+     "title": "Surrogate-assisted level-based learning evolutionary search for heat extraction optimization of enhanced geothermal system",
+     "year": 2022,
+     "abstract": "An enhanced geothermal system is essential to provide sustainable and long-term geothermal energy supplies and reduce carbon emissions. Optimal well-control scheme for effective heat extraction and improved heat sweep efficiency plays a significant role in geothermal development. However, the optimization performance of most existing optimization algorithms deteriorates as dimension increases. To solve this issue, a novel surrogate-assisted level-based learning evolutionary search algorithm (SLLES) is proposed for heat extraction optimization of enhanced geothermal system. SLLES consists of cl"
+    }
+   ],
+   "terms": [
+    "geothermal"
+   ]
+  },
+  {
+   "id": "g_minerals",
+   "parent": "growth",
+   "title": "Critical minerals",
+   "summary": "Lithium, copper and rare earths may run short as build-out speeds up.",
+   "unblock": "New supply, recycling, and chemistries that avoid scarce metals.",
+   "query": "abs:\"critical minerals\" AND abs:energy",
+   "papers": [
+    {
+     "id": "2607.27485",
+     "title": "Energy Market and Carbon Emission Spillovers in Critical Minerals Investment: A Dynamic Connectedness Approach",
+     "year": 2026,
+     "abstract": "Design/methodology/approach A time-varying parameter vector autoregression (TVP-VAR) model is employed to quantify dynamic connectedness and directional volatility spillovers using daily data from May 1, 2013, to May 2, 2023. The study isolates the impact of extreme events by splitting the data into pre- and post-COVID-19 samples based on the February 2020 stock market crash. Purpose This paper examines the daily financial risk spillovers associated with investing in critical minerals. It examines the dynamic interconnectedness between seven critical mineral Exchange-Traded Fund (ETF) portfoli"
+    },
+    {
+     "id": "2502.05690",
+     "title": "Managing Geological Uncertainty in Critical Mineral Supply Chains: A POMDP Approach with Application to U.S. Lithium Resources",
+     "year": 2025,
+     "abstract": "The world is entering an unprecedented period of critical mineral demand, driven by the global transition to renewable energy technologies and electric vehicles. This transition presents unique challenges in mineral resource development, particularly due to geological uncertainty-a key characteristic that traditional supply chain optimization approaches do not adequately address. To tackle this challenge, we propose a novel application of Partially Observable Markov Decision Processes (POMDPs) that optimizes critical mineral sourcing decisions while explicitly accounting for the dynamic nature"
+    },
+    {
+     "id": "2506.22569",
+     "title": "Toward Sustainable Rare Earth Element Production: Key Challenges in Techno-Economic, Life Cycle, and Social Impact Assessment",
+     "year": 2025,
+     "abstract": "Rare earth elements (REEs) are 17 critical minerals used in many clean energy technologies like wind turbines and electric vehicles. Conventionally, we produce REEs from mining in few, geopolitically restricted regions. Developing systems that utilize new technologies and unconventional feedstocks provides an opportunity to meet increasing demand while improving sustainability. Techno-economic analysis (TEA), life cycle assessment (LCA), and social LCA (sLCA) are commonly used tools to assess the sustainability performance of these systems. However, analyses of REE systems encounter challenges"
+    },
+    {
+     "id": "2403.13759",
+     "title": "How quickly can sodium-ion learn? Assessing scenarios for techno-economic competitiveness against lithium-ion batteries",
+     "year": 2024,
+     "abstract": "Sodium-ion batteries have garnered significant attention as a potentially low-cost alternative to lithium-ion batteries, which have experienced supply shortages and pricing volatility of key minerals. Here we assess their techno-economic competitiveness against incumbent lithium-ion batteries using a modeling framework incorporating componential learning curves constrained by minerals prices and engineering design floors. We compare projected sodium-ion and lithium-ion price trends across over 6,000 scenarios while varying Na-ion technology development roadmaps, supply chain scenarios, market "
+    },
+    {
+     "id": "2405.03515",
+     "title": "Linear correlations of Gibbs free energy for rare earth element oxide, hydroxide, chloride, fluoride, carbonate, and ferrite minerals and crystalline solids",
+     "year": 2024,
+     "abstract": "Rare Earth Elements (REE) are critical minerals (metals) for the transition from fossil fuels to renewable and clean energy. Accurate thermodynamic properties of REE minerals and other crystalline solids are crucial for geochemical modeling of the solubility, speciation, and transport of REE in ore formation, extraction, chemical processing, and recycling processes. However, the Gibbs free energies of formation (DGof, REEX) for these solids from different sources vary by 10s kJ/mol. We applied the Sverjensky linear free energy relationship (LFER) to evaluate their internal consistency and pred"
+    }
+   ],
+   "terms": [
+    "critical mineral",
+    "lithium",
+    "rare earth",
+    "copper",
+    "supply chain"
+   ]
+  },
+  {
+   "id": "grid",
+   "parent": null,
+   "title": "Planetary supergrid",
+   "summary": "Moving power from where the sun shines to where it's night.",
+   "k": 0.8
+  },
+  {
+   "id": "p_hvdc",
+   "parent": "grid",
+   "title": "Long-distance HVDC lines",
+   "summary": "Ultra-high-voltage DC can move power thousands of km with low loss, but few intercontinental links exist.",
+   "unblock": "Cheaper converters and subsea cables.",
+   "query": "abs:HVDC AND abs:\"long distance\"",
+   "papers": [
+    {
+     "id": "2603.11943",
+     "title": "Emergency-Aware and Frequency-Constrained HVDC Planning for A Multi-Area Asynchronously Interconnected Grid",
+     "year": 2026,
+     "abstract": "High-voltage direct current (HVDC) technology has played a crucial role for long-distance transmission of renewable power generation. However, the integration of large-capacity HVDC lines introduces significant frequency security challenges during HVDC fault emergencies. This paper proposes an emergency-aware and frequency-constrained HVDC planning method to optimize the capacity of inter-area HVDC tie-lines in a multi-area asynchronously interconnected grid. Firstly, a coordinated emergency frequency control scheme is proposed to allocate the emergency control resources during HVDC faults. Th"
+    },
+    {
+     "id": "2607.22274",
+     "title": "Fast Frequency Services from HVDC-Connected Offshore Wind Power Plants: A Review in the European Context",
+     "year": 2026,
+     "abstract": "The rapid expansion of offshore wind energy is central to the European Union's climate-neutrality targets, with High Voltage Direct Current-connected offshore wind power plants (HVDC-OWPPs) becoming increasingly important for integrating gigawatt-scale renewable generation over long distances. Simultaneously, the phase-out of conventional synchronous generators, together with the gradual withdrawal of renewable-energy subsidies, are creating growing demand for ancillary service provision from HVDC-OWPPs as alternatives. This paper presents a comprehensive review of fast frequency services from"
+    },
+    {
+     "id": "2606.13358",
+     "title": "Sizing of a grid-forming power converter to improve the small-signal stability of an LCC-HVDC system connected to a weak grid",
+     "year": 2026,
+     "abstract": "Line-commutated converter high-voltage direct current (LCC-HVDC) has proven to be a reliable technology for bulk power transmission over long distances. However, the growing penetration of converter interfaced generation (CIG) is resulting in weaker AC grids, rendering the operation of LCC-HVDC systems vulnerable and posing a serious challenge to their stability. Grid-forming (GFM) controlled voltage source converter (VSC) have been shown to provide stabilizing impact in weak grid conditions. However, the impact of GFM controlled VSCs (GFM-VSC) on stability of LCC-HVDC in weak grid conditions "
+    },
+    {
+     "id": "2511.09235",
+     "title": "Investigation of resonance between HVDC-MMC link and AC network",
+     "year": 2025,
+     "abstract": "HVDC networks offer several advantages over traditional HVAC systems, particularly for long-distance power transmission and integration of renewable energy sources, such as reduced losses and enhanced stability and control, but also increase the risk of oscillations. This study investigates electrical resonant phenomena associated with HVDC stations through numerical EMT simulations. The findings indicate that electrical resonance is primarily pronounced in weak networks with long cables, as confirmed by the Nyquist criterion applied to frequency responses. Two real cases were successfully sim"
+    },
+    {
+     "id": "2204.10727",
+     "title": "Revealing interactions between HVDC cross-area flows and frequency stability with explainable AI",
+     "year": 2022,
+     "abstract": "The energy transition introduces more volatile energy sources into the power grids. In this context, power transfer between different synchronous areas through High Voltage Direct Current (HVDC) links becomes increasingly important. Such links can balance volatile generation by enabling long-distance transport or by leveraging their fast control behavior. Here, we investigate the interaction of power imbalances - represented through the power grid frequency - and power flows on HVDC links between synchronous areas in Europe. We use explainable machine learning to identify key dependencies and "
+    },
+    {
+     "id": "1512.03838",
+     "title": "Dynamical Decentralized Voltage Control of Multi-Terminal HVDC Grids",
+     "year": 2015,
+     "abstract": "High-voltage direct current (HVDC) is a commonly used technology for long-distance electric power transmission, mainly due to its low resistive losses. When connecting multiple HVDC lines into a multi-terminal HVDC (MTDC) system, several challenges arise. To ensure safe and efficient operation of MTDC systems, the voltage of all terminals need to be steered to within an operational range. In this paper we study the commonly used decentralized voltage droop controller, and show that it in general does not steer the voltages to within the operational range. We propose a decentralized PI controll"
+    }
+   ],
+   "terms": [
+    "hvdc",
+    "high-voltage direct"
+   ]
+  },
+  {
+   "id": "p_model",
+   "parent": "grid",
+   "title": "Open models of a global grid",
+   "summary": "Planners need open models showing how a world grid would run hour by hour.",
+   "unblock": "Open global models trusted by governments.",
+   "query": "abs:\"energy system model\" AND abs:global AND abs:open",
+   "papers": [
+    {
+     "id": "2607.01471",
+     "title": "Near-Term Emission Targets Need Immediate Attention in the USA",
+     "year": 2026,
+     "abstract": "Given recent changes in federal climate policy, the United States is unlikely to meet its original 2030 Paris Agreement emission target of a 50-52% reduction from 2005 levels. However, rapid near-term abatement remains achievable through targeted multi-sector energy transitions. Extending the open-source energy system model, PyPSA-USA, to perform multi-sector analysis, we evaluate the primary drivers of USA energy costs and emissions though applying global sensitivity analysis. Our results suggest that fossil fuel price volatility is the dominant driver of marginal electricity and energy costs"
+    },
+    {
+     "id": "2408.17178",
+     "title": "Modelling the High-Voltage Grid Using Open Data for Europe and Beyond",
+     "year": 2024,
+     "abstract": "This paper provides the background, methodology and validation for constructing a representation of the European high-voltage grid, including and above 200 kV, based on public data provided by OpenStreetMap. The model-independent grid dataset is published under the Open Data Commons Open Database (ODbL 1.0) licence and can be used for large-scale electricity as well as energy system modelling. The dataset and workflow are provided as part of PyPSA-Eur -- an open-source, sector-coupled optimisation model of the European energy system. By integrating with the codebase for initiatives such as PyP"
+    },
+    {
+     "id": "2404.03927",
+     "title": "Energy Imports and Infrastructure in a Carbon-Neutral European Energy System",
+     "year": 2024,
+     "abstract": "Importing renewable energy to Europe offers many potential benefits, including reduced energy costs, lower pressure on infrastructure development, and less land-use within Europe. However, there remain many open questions: on the achievable cost reductions, how much should be imported, whether the energy vector should be electricity, hydrogen or hydrogen derivatives like ammonia or steel, and their impact on Europe's domestic energy infrastructure needs. This study integrates the TRACE global energy supply chain model with the sector-coupled energy system model for Europe PyPSA-Eur to explore "
+    },
+    {
+     "id": "2209.04663",
+     "title": "PyPSA-Earth. A New Global Open Energy System Optimization Model Demonstrated in Africa",
+     "year": 2022,
+     "abstract": "Macro-energy system modelling is used by decision-makers to steer the global energy transition toward an affordable, sustainable and reliable future. Closed-source models are the current standard for most policy and industry decisions. However, open models have proven to be competitive alternatives that promote science, robust technical analysis, collaboration and transparent policy decision-making. Yet, two issues slow the adoption: open models are often designed with limited geographic scope, hindering synergies from collaboration, or are based on low spatially resolved data, limiting their "
+    },
+    {
+     "id": "2003.01233",
+     "title": "An autopilot for energy models -- automatic generation of renewable supply curves, hourly capacity factors and hourly synthetic electricity demand for arbitrary world regions",
+     "year": 2020,
+     "abstract": "Energy system models are increasingly being used to explore scenarios with large shares of variable renewables. This requires input data of high spatial and temporal resolution and places a considerable preprocessing burden on the modeling team. Here we present a new code set with an open source license for automatic generation of input data for large-scale energy system models for arbitrary regions of the world, including sub-national regions, along with an associated generic capacity expansion model of the electricity system. We use ECMWF ERA5 global reanalysis data along with other public g"
+    }
+   ],
+   "terms": [
+    "energy system model",
+    "pypsa",
+    "open data",
+    "grid model"
+   ]
+  },
+  {
+   "id": "p_resil",
+   "parent": "grid",
+   "title": "Grid stability with mostly solar and wind",
+   "summary": "Grids lose natural inertia as spinning generators retire, raising blackout risk.",
+   "unblock": "Grid-forming inverters standard everywhere.",
+   "query": "abs:\"grid-forming\" AND abs:inverter",
+   "papers": [
+    {
+     "id": "2608.26851",
+     "title": "Comparative Assessment of Frequency Scans using EMT and RMS Models",
+     "year": 2026,
+     "abstract": "Frequency scans of inverter and grid impedances are crucial for assessing small-signal stability and system strength in inverter-dominated power systems. This paper compares frequency-scan results for several generating units, including a synchronous generator, grid-following, and grid-forming inverters, using fully dq electromagnetic transient and root-mean-square (RMS) models in Simulink. The scans are performed for the same device rating and operating point. Frequency scans and time-domain simulations show that the RMS models are valid only at low frequencies. We find that the current-contr"
+    },
+    {
+     "id": "2504.20367",
+     "title": "Theoretical Grid-Forming Extreme of Inverters",
+     "year": 2025,
+     "abstract": "What are the theoretical and physical limits of a grid-forming inverter? This letter proposes that the extreme grid-forming ability of inverters is limited by their dc-side, ac-side, circuit topology dynamics, but not control. While many papers focus on how to improve grid-forming inverters stability, power sharing, inertia emulation, fault response, few, if any, formally define the fundamental theoretical limits or extremes of grid-forming behavior. It seems that the grid-forming can be improved endlessly. No physical system can support a grid indefinitely without limitations, especially unde"
+    },
+    {
+     "id": "2412.15446",
+     "title": "Unified Control Scheme for Optimal Allocation of GFM and GFL Inverters in Power Networks",
+     "year": 2024,
+     "abstract": "With the rapid adoption of emerging inverter-based resources, it is crucial to understand their dynamic interactions across the network and ensure stability. This paper proposes a systematic and efficient method to determine the optimal allocation of grid-forming and grid-following inverters in power networks. The approach leverages a novel unified grid-forming/following inverter control and formulates an optimization problem to ensure stability and maximal energy dissipation during transient periods. An iterative algorithm is developed to solve the optimization problem. The resulting optimal "
+    },
+    {
+     "id": "2404.13376",
+     "title": "Cross-Forming Control and Fault Current Limiting for Grid-Forming Inverters",
+     "year": 2024,
+     "abstract": "This article proposes a \"cross-forming\" control concept for grid-forming inverters operating against grid faults. Cross-forming refers to voltage angle forming and current magnitude forming. It differs from classical grid-forming and grid-following paradigms that feature voltage magnitude-and-angle forming and voltage magnitude-and-angle following (or current magnitude-and-angle forming), respectively. The cross-forming concept addresses the need for inverters to remain grid-forming (particularly voltage angle forming, as required by grid codes) while managing fault current limitation. Simple "
+    },
+    {
+     "id": "2305.00804",
+     "title": "Developing Optimization-Based Inverter Models for Short Circuit Studies",
+     "year": 2023,
+     "abstract": "As inverter-based generation becomes more common in distribution networks, it is important to create models for use in optimization-based problems that accurately represent their non-linear behavior when saturated. This work presents models for grid-following and grid-forming inverters, and demonstrates their use in optimization-based fault studies. The developed models are shown to provide results in line with experimental tests from literature; however, grid-forming inverter models fail to provide feasible solutions for certain fault types even when currents, voltages, and powers from the mo"
+    },
+    {
+     "id": "2207.02818",
+     "title": "mu-synthesis-based Generalized Robust Framework for Grid-following and Grid-forming Inverters",
+     "year": 2022,
+     "abstract": "Grid-following and grid-forming inverters are integral components of microgrids and for integration of renewable energy sources with the grid. For grid following inverters, which need to emulate controllable current sources, a significant challenge is to address the large uncertainty of the grid impedance. For grid forming inverters, which need to emulate a controllable voltage source, large uncertainty due to varying loads has to be addressed. In this article, a mu-synthesis-based robust control design methodology, where performance under quantified uncertainty is guaranteed, is developed und"
+    }
+   ],
+   "terms": [
+    "grid-forming",
+    "inertia",
+    "frequency stability",
+    "inverter"
+   ]
+  },
+  {
+   "id": "maint",
+   "parent": null,
+   "title": "Maintenance forever",
+   "summary": "Solar and wind fleets must be rebuilt every 25 to 30 years.",
+   "k": 0.85
+  },
+  {
+   "id": "m_cycles",
+   "parent": "maint",
+   "title": "Renewal cycles",
+   "summary": "Fast build-out now means huge replacement waves later; factory output may swing 15 to 60%.",
+   "unblock": "Planning production for the renewal phase, not just growth.",
+   "query": "abs:photovoltaic AND abs:lifetime AND abs:replacement",
+   "papers": [
+    {
+     "id": "1807.10783",
+     "title": "Influence of Perfluorinated Ionomer in PEDOT:PSS on the Rectification and Degradation of Organic Photovoltaic Cells",
+     "year": 2018,
+     "abstract": "Poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate) (PEDOT:PSS) is widely used to build optoelectronic devices. However, as a hygroscopic water-based acidic material, it brings major concerns for stability and degradation, resulting in an intense effort to replace it in organic photovoltaic (OPV) devices. In this work, we focus on the perfluorinated ionomer (PFI) polymeric additive to PEDOT:PSS. We demonstrate that it can reduce the relative amplitude of OPV device burn-in, and find two distinct regimes of influence. At low concentrations there is a subtle effect on wetting and work functi"
+    }
+   ],
+   "terms": [
+    "lifetime",
+    "end-of-life",
+    "replacement",
+    "degradation",
+    "renewal"
+   ]
+  },
+  {
+   "id": "m_recycle",
+   "parent": "maint",
+   "title": "Recycling panels, turbines and batteries",
+   "summary": "Millions of tonnes of panels and blades will retire each year by the 2040s.",
+   "unblock": "Recycling that recovers silver, silicon and lithium at a profit.",
+   "query": "abs:recycling AND (abs:photovoltaic OR abs:battery)",
+   "papers": [
+    {
+     "id": "2603.18520",
+     "title": "Robotic Agentic Platform for Intelligent Electric Vehicle Disassembly",
+     "year": 2026,
+     "abstract": "Electric vehicles (EV) create an urgent need for scalable battery recycling, yet disassembly of EV battery packs remains largely manual due to high design variability. We present our Robotic Agentic Platform for Intelligent Disassembly (RAPID), designed to investigate perception-driven manipulation, flexible automation, and AI-assisted robot programming in realistic recycling scenarios. The system integrates a gantry-mounted industrial manipulator, RGB-D perception, and an automated nut-running tool for fastener removal on a full-scale EV battery pack. An open-vocabulary object detection pipel"
+    },
+    {
+     "id": "2512.05599",
+     "title": "An Integrated System for WEEE Sorting Employing X-ray Imaging, AI-based Object Detection and Segmentation, and Delta Robot Manipulation",
+     "year": 2025,
+     "abstract": "Battery recycling is becoming increasingly critical due to the rapid growth in battery usage and the limited availability of natural resources. Moreover, as battery energy densities continue to rise, improper handling during recycling poses significant safety hazards, including potential fires at recycling facilities. Numerous systems have been proposed for battery detection and removal from WEEE recycling lines, including X-ray and RGB-based visual inspection methods, typically driven by AI-powered object detection models (e.g., Mask R-CNN, YOLO, ResNets). Despite advances in optimizing detec"
+    },
+    {
+     "id": "2412.20687",
+     "title": "Powering the Future: Innovations in Electric Vehicle Battery Recycling",
+     "year": 2024,
+     "abstract": "The global shift towards electric vehicles (EVs) as a sustainable alternative to traditional gasoline-powered cars has triggered a significant rise in the demand for lithium-ion batteries. However, as the adoption of EVs grows, the issue of battery disposal and recycling has emerged as a critical challenge. The recycling of EV batteries is essential not only for reducing the environmental impact of battery waste but also for ensuring the sustainable supply of critical raw materials such as lithium, cobalt, and nickel. This paper explores recent innovations in the field of electric vehicle batt"
+    },
+    {
+     "id": "2407.00864",
+     "title": "BattOpt: Optimal Facility Planning for Electric Vehicle Battery Recycling",
+     "year": 2024,
+     "abstract": "The electric vehicle (EV) battery supply chain will face challenges in sourcing scarce and expensive minerals required for manufacturing and in disposing of hazardous retired batteries. Integrating recycling technology into the supply chain has the potential to alleviate these issues; however, players in the battery market must design investment plans for recycling facilities. In this paper, we propose a multistage stochastic optimization model for computing minimum cost recycling capacity decisions, in which retired batteries are recycled and recovered materials are used to manufacture new ba"
+    },
+    {
+     "id": "2406.00276",
+     "title": "Machine Learning-Assisted Sustainable Remanufacturing, Reusing and Recycling for Lithium-ion Batteries",
+     "year": 2024,
+     "abstract": "The sustainable utilization of lithium-ion batteries (LIBs) is crucial to the global energy transition and carbon neutrality, yet data scarcity and heterogeneity remain major barriers across remanufacturing, reusing, and recycling. This dissertation develops a machine learning assisted framework to address these challenges throughout the battery lifecycle. A physics informed quality control model predicts long-term degradation from limited early-cycle data, while a generative learning based residual value assessment method enables rapid and accurate evaluation of retired batteries under random"
+    },
+    {
+     "id": "2303.07617",
+     "title": "ABatRe-Sim: A Comprehensive Framework for Automated Battery Recycling Simulation",
+     "year": 2023,
+     "abstract": "With the rapid surge in the number of on-road Electric Vehicles (EVs), the amount of spent lithium-ion (Li-ion) batteries is also expected to explosively grow. The spent battery packs contain valuable metal and materials that should be recovered, recycled, and reused. However, only less than 5% of the Li-ion batteries are currently recycled, due to a multitude of challenges in technology, logistics and regulation. Existing battery recycling is performed manually, which can pose a series of risks to the human operator as a consequence of remaining high voltage and chemical hazards. Therefore, t"
+    }
+   ],
+   "terms": [
+    "recycl"
+   ]
+  },
+  {
+   "id": "m_robots",
+   "parent": "maint",
+   "title": "Robots to build and repair",
+   "summary": "Installing and fixing terawatts of hardware needs more labour than exists.",
+   "unblock": "Autonomous robots for solar farms and lines.",
+   "query": "abs:robot AND (abs:photovoltaic OR abs:\"wind turbine\") AND abs:maintenance",
+   "papers": [
+    {
+     "id": "2310.14030",
+     "title": "Visual Tracking Nonlinear Model Predictive Control Method for Autonomous Wind Turbine Inspection",
+     "year": 2023,
+     "abstract": "Automated visual inspection of on-and offshore wind turbines using aerial robots provides several benefits, namely, a safe working environment by circumventing the need for workers to be suspended high above the ground, reduced inspection time, preventive maintenance, and access to hard-to-reach areas. A novel nonlinear model predictive control (NMPC) framework alongside a global wind turbine path planner is proposed to achieve distance-optimal coverage for wind turbine inspection. Unlike traditional MPC formulations, visual tracking NMPC (VT-NMPC) is designed to track an inspection surface, i"
+    },
+    {
+     "id": "2112.06620",
+     "title": "A Review: Challenges and Opportunities for Artificial Intelligence and Robotics in the Offshore Wind Sector",
+     "year": 2021,
+     "abstract": "A global trend in increasing wind turbine size and distances from shore is emerging within the rapidly growing offshore wind farm market. In the UK, the offshore wind sector produced its highest amount of electricity in the UK in 2019, a 19.6% increase on the year before. Currently, the UK is set to increase production further, targeting a 74.7% increase of installed turbine capacity as reflected in recent Crown Estate leasing rounds. With such tremendous growth, the sector is now looking to Robotics and Artificial Intelligence (RAI) in order to tackle lifecycle service barriers as to support "
+    }
+   ],
+   "terms": [
+    "robot",
+    "autonomous"
+   ]
+  },
+  {
+   "id": "heat",
+   "parent": null,
+   "title": "The heat ceiling",
+   "summary": "Around 1,000 TW, waste heat alone warms the planet as much as today's CO2.",
+   "k": 0.9
+  },
+  {
+   "id": "h_flux",
+   "parent": "heat",
+   "title": "Waste heat from energy use",
+   "summary": "All energy used ends as heat; past a point it changes climate whatever the source.",
+   "unblock": "Accurate limits for how much heat Earth's surface can take.",
+   "query": "abs:\"waste heat\" AND abs:climate",
+   "papers": [
+    {
+     "id": "2605.13114",
+     "title": "Recasting AI Data Centers as Engines for Carbon Removal",
+     "year": 2026,
+     "abstract": "AI data centers (AIDCs) are rapidly increasing electricity demand and associated CO2 emissions, yet they also generate continuous low-grade waste heat. Here, we assess whether this heat can be upgraded by heat pumps to drive direct air capture (DAC) and reduce the climate impact of AI infrastructure. We develop a thermodynamically integrated DAC-AIDC system and conduct a region-resolved assessment across the United States, accounting for AIDC capacity, server composition, local climate, electricity prices, and grid carbon intensity. We find that AIDC waste heat can substantially improve net CO"
+    },
+    {
+     "id": "2505.23213",
+     "title": "Transparent and heat-insulation bionic hydrogel-based smart window system for long-term cooling and waste heat collection",
+     "year": 2025,
+     "abstract": "With the energy crisis and climate warming, the position of a new generation of smart windows is becoming increasingly important, and materials or systems that can have high blocking of near-infrared (NIR) and ultraviolet (UV) and high transmittance of visible light (VIS) are needed. Currently, it is difficult for smart heat-insulation materials to achieve high transmittance of VIS, good UV isolation, outstanding cooling and thermal insulation, and excellent waste heat collection. Here, we design a novel composite hydrogel to achieve an average 92% VIS transmittance, efficient UV absorption , "
+    },
+    {
+     "id": "2307.01585",
+     "title": "Packed bed thermal energy storage for waste heat recovery in the iron and steel industry: An experimental study on powder hold-up and pressure drop",
+     "year": 2023,
+     "abstract": "Waste heat recovery in the energy intensive industry is one of the most important measures for the mitigation of climate change. The utilization of just a fraction of the theoretically available waste heat potential would lead to a significant reduction of the primary energy consumption and hence a reduction of greenhouse gas emissions. The present study examines the integration of a packed bed thermal energy storage for waste heat recovery in the iron and steel industry. Along with the highly fluctuating availability of excess heat the main difficulty of waste heat recovery in industrial proc"
+    },
+    {
+     "id": "2301.01071",
+     "title": "Standby efficiency and thermocline degradation of a packed bed thermal energy storage: An experimental study",
+     "year": 2023,
+     "abstract": "The waste heat potential from industrial processes is huge and if it can be utilized it may contribute significantly to the mitigation of climate change. A packed bed thermal energy storage system is a low-cost storage technology that can be employed to enable the utilization of waste heat from industrial processes. This system can be used to store excess heat and release this energy when it is needed at a later time. To ensure the efficient operation of a packed bed thermal energy storage its characteristics in standby mode need to be studied in great detail. In the present study, the standby"
+    },
+    {
+     "id": "1912.06558",
+     "title": "The role of low temperature waste heat recovery in achieving 2050 goals: a policy positioning paper",
+     "year": 2019,
+     "abstract": "Urban waste heat recovery, in which low temperature heat from urban sources is recovered for use in a district heat network, has a great deal of potential in helping to achieve 2050 climate goals. For example, heat from data centres, metro systems, public sector buildings and waste water treatment plants could be used to supply ten percent of Europe's heat demand. Despite this, at present, urban waste heat recovery is not widespread and is an immature technology. To help achieve greater uptake, three policy recommendations are made. First, policy raising awareness of waste heat recovery and cr"
+    }
+   ],
+   "terms": [
+    "waste heat",
+    "anthropogenic heat",
+    "heat flux"
+   ]
+  },
+  {
+   "id": "h_cool",
+   "parent": "heat",
+   "title": "Sending heat to space",
+   "summary": "Radiative cooling can dump heat straight to space through the atmosphere's window.",
+   "unblock": "Large-scale radiative cooling surfaces.",
+   "query": "abs:\"radiative cooling\" AND abs:daytime",
+   "papers": [
+    {
+     "id": "2310.09304",
+     "title": "Daytime radiative cooling under extreme weather conditions",
+     "year": 2023,
+     "abstract": "Radiative cooling, taking advantage of the coldness of the sky, has a potential to be a sustainable alternative to meet cooling needs. The performance of a radiative cooling device is fundamentally limited by the emissivity of the sky, therefore depends heavily on the regional weather conditions. Although the sky emissivity is known to increase with the dew point temperature, this interdependence relates only to clear skies and does not cover extreme weather conditions. Therefore, the feasibility of radiative cooling remains elusive in the equatorial tropical climate. A case study of Singapore"
+    },
+    {
+     "id": "2008.03372",
+     "title": "Full Daytime Sub-ambient Radiative Cooling with High Figure of Merit in Commercial-like Paints",
+     "year": 2020,
+     "abstract": "Radiative cooling is a passive cooling technology by reflecting sunlight and emitting radiation in the atmospheric sky window. Although highly desired, full daytime sub-ambient radiative cooling in commercial-like single-layer particle-matrix paints is yet to be achieved. In this work, we have demonstrated full daytime sub-ambient radiative cooling in CaCO3-acrylic paint by adopting large bandgap fillers, a high particle concentration and a broad size distribution. Our paint shows the highest solar reflectance of 95.5% among paints and a high sky-window emissivity of 0.94. Field tests show coo"
+    },
+    {
+     "id": "2011.01161",
+     "title": "Remarkable Daytime Sub-ambient Radiative Cooling in BaSO4 Nanoparticle Films and Paints",
+     "year": 2020,
+     "abstract": "Radiative cooling is a passive cooling technology that offers great promises to reduce space cooling cost, combat the urban island effect and alleviate the global warming. To achieve passive daytime radiative cooling, current state-of-the-art solutions often utilize complicated multilayer structures or a reflective metal layer, limiting their applications in many fields. Attempts have been made to achieve passive daytime radiative cooling with single-layer paints, but they often require a thick coating or show partial daytime cooling. In this work, we experimentally demonstrate remarkable full"
+    },
+    {
+     "id": "2006.09498",
+     "title": "Mechanical Deformation Induced Continuously Variable Emission for Radiative Cooling",
+     "year": 2020,
+     "abstract": "Passive radiative cooling drawing the heat energy of objects to the cold outer space through the atmospheric transparent window (8 um - 13 um) is significant for reducing the energy consumption of buildings. Daytime and nighttime radiative cooling have been extensively investigated in the past. However, radiative cooling which can continuously regulate its cooling temperature, like a valve, according to human need is rarely reported. In this study, we present a concept of reconfigurable photonic structure for the adaptive radiative cooling by continuously varying the emission spectra in the at"
+    },
+    {
+     "id": "1912.12154",
+     "title": "Passive radiative cooling impact on commercial crystalline silicon-based photovoltaics",
+     "year": 2019,
+     "abstract": "The radiative cooling of objects during daytime under direct sunlight has recently been shown to be significantly enhanced by utilizing nanophotonic coatings. Multilayer thin film stacks, 2D photonic crystals, etc. as coating structures improved the thermal emission rate of a device in the infrared atmospheric transparency window reducing considerably devices' temperature. Due to the increased heating in photovoltaic (PV) devices, that has significant adverse consequences on both their efficiency and life-time, and inspired by the recent advances in daytime radiative cooling, we developed a co"
+    },
+    {
+     "id": "1910.11661",
+     "title": "Opals as Colorful Radiative Coolers",
+     "year": 2019,
+     "abstract": "Radiative cooling has proven to be a powerful strategy for sustainable thermal management. Nanophotonic structures enabling broadband reflection lead to minimization of sunlight absorption, which has brought nighttime-limited radiative cooling into daytime applications. However, this broadband reflection strategy in turn restricts the accessible colorization of radiative coolers to white or neutral, consequently hindering their practical applications, particularly for aesthetic purposes. With a few exceptions, selective absorption at a specific visible wavelength has been the most prevalent pa"
+    }
+   ],
+   "terms": [
+    "radiative cooling"
+   ]
+  },
+  {
+   "id": "h_compute",
+   "parent": "heat",
+   "title": "Moving computing off-planet",
+   "summary": "Computing is the fastest-growing energy use; doing it in orbit keeps the heat away.",
+   "unblock": "Data centres in orbit that pay for themselves.",
+   "query": "abs:\"data center\" AND abs:space AND abs:orbit",
+   "papers": [
+    {
+     "id": "2607.14172",
+     "title": "The Cost and Network Limits of Space-Based AI Compute",
+     "year": 2026,
+     "abstract": "This paper evaluates whether large-scale AI data centers deployed in low-Earth orbit (LEO) could become a cost-effective alternative to terrestrial facilities. The analysis compares orbital and ground-based systems across launch cost, power generation, cooling, radiation exposure, and atmospheric reentry, as well as compute-network performance. A key distinction is the shift from terrestrial Clos networks to space-based mesh networks using laser inter-satellite links. Using bisection bandwidth, bisection intensity, and roofline-style models, we show that while LEO-based inference may be feasib"
+    },
+    {
+     "id": "2605.12681",
+     "title": "Toward Communication-Efficient Space Data Centers: Bottlenecks, Architectures, and New Paradigms",
+     "year": 2026,
+     "abstract": "The rapid growth of foundation model training and large-scale AI services has driven ground data centers toward unprecedented power densities, intensifying challenges in energy supply, cooling, and spatial scalability. Space Data Centers (SDCs) have emerged as a promising paradigm for hosting energy-intensive computing infrastructures in orbit, leveraging continuous solar energy and radiative cooling advantages. However, unlike ground facilities primarily constrained by power and site availability, SDCs are fundamentally limited by communication capability. The gap between petabit-scale intern"
+    },
+    {
+     "id": "2606.02967",
+     "title": "Glass Box at Orbit: A Constitutional AI Verification Framework for Trustworthy Autonomous CubeSat Intelligence",
+     "year": 2026,
+     "abstract": "The space industry is quietly building toward something nobody has fully reckoned with: orbital data centers running thousands of autonomous AI workloads with no human in the loop, 550 km above the Earth. Microsoft, AWS, and a growing list of orbital computing ventures are moving cloud-scale processing off the ground and into orbit. What none of them have answered yet is the governance question -- when autonomous AI systems at orbital data center scale make wrong decisions in space, what stops those decisions before they become irreversible? We introduce Glass Box: a runtime constitutional AI "
+    },
+    {
+     "id": "2611.00909",
+     "title": "Clockwork: Scheduling Compound AI Systems in Space Data Centers",
+     "year": 2026,
+     "abstract": "Space data centers built on LEO constellations create an opportunity to serve Compound AI workflows close to where observations are captured. Serving such a workflow for an area of interest (AoI) requires deciding which orbital planes to provision and where to place each workflow component, while orbital motion continuously changes which satellites can serve the AoI. Provisioning must therefore be planned as a sequence of decisions over time, and these decisions are coupled because changing component placements or activating new planes incurs costs. To address this, we present Clockwork, a fra"
+    },
+    {
+     "id": "2603.20317",
+     "title": "Which Workloads Belong in Orbit? A Workload-First Framework for Orbital Data Centers Using Semantic Abstraction",
+     "year": 2026,
+     "abstract": "Space-based compute is becoming plausible as launch costs fall and data-intensive AI workloads grow. This paper proposes a workload-centric framework for deciding which tasks belong in orbit versus terrestrial cloud, along with a phased adoption model tied to orbital data center maturity. We ground the framework with in-orbit semantic-reduction prototypes. An Earth-observation pipeline on Sentinel-2 imagery from Seattle and Bengaluru (formerly Bangalore) achieves 99.7-99.99% payload reduction by converting raw imagery to compact semantic artifacts. A multi-pass stereo reconstruction prototype "
+    },
+    {
+     "id": "2512.09044",
+     "title": "Tether-Based Architecture for Solar-Powered Orbital AI Data Centers",
+     "year": 2025,
+     "abstract": "We propose a tether-based structural architecture for orbital data centers operating in Dawn-Dusk Sun-Synchronous (DDSS) orbits under continuous sunlight. These space-based data centers, powered solely by solar energy, could provide multi-megawatt computing for artificial intelligence (AI) inference with minimal latency to Earth. The proposed design uses a tethered chain of computing nodes with photovoltaic panels to achieve uninterrupted 2-20 MW of computing power, and employs radiative cooling and integrated shielding to manage heat and radiation. We detail the system architecture, including"
+    }
+   ],
+   "terms": [
+    "data center",
+    "data centre",
+    "compute",
+    "orbital"
+   ]
+  },
+  {
+   "id": "space",
+   "parent": null,
+   "title": "Getting to orbit cheaply",
+   "summary": "Orbital power and industry need launch costs far below today's.",
+   "k": 0.95
+  },
+  {
+   "id": "s_launch",
+   "parent": "space",
+   "title": "Launch cost",
+   "summary": "Reusable rockets cut costs about tenfold; orbital industry needs another tenfold.",
+   "unblock": "Fully reusable heavy launch flying daily.",
+   "query": "abs:\"launch vehicle\" AND abs:reusable",
+   "papers": [
+    {
+     "id": "2611.08121",
+     "title": "Overcoming Fundamental Control Limitations in Powered Descent Flight through Robust Incremental Nonlinear Dynamic Inversion",
+     "year": 2026,
+     "abstract": "This work identifies a fundamental, controller-independent limitation in reusable launch vehicle powered descent: a sudden $180^\\circ$ phase transition in the open-loop transfer functions from the control inputs to the lateral drift and drift rate. The transition occurs inside the flight envelope, reverses the effective control direction, and can destabilize the closed loop system under uncertainty. An analytical condition governing this transition is derived, its physical mechanism is established, and its dependence on vehicle mass, aerodynamic properties, and geometry is characterized. An In"
+    },
+    {
+     "id": "2504.15291",
+     "title": "Greenhouse Gas (GHG) Emissions Poised to Rocket: Modeling the Environmental Impact of LEO Satellite Constellations",
+     "year": 2025,
+     "abstract": "The proliferation of satellite megaconstellations in low Earth orbit (LEO) represents a significant advancement in global broadband connectivity. However, we urgently need to understand the potential environmental impacts, particularly greenhouse gas (GHG) emissions associated with these constellations. This study addresses a critical gap in modeling current and future GHG emissions by developing a comprehensive open-source life cycle assessment (LCA) methodology, applied to 10 launch vehicles and 15 megaconstellations. Our analysis reveals that the production of launch vehicles and propellant"
+    },
+    {
+     "id": "2406.04185",
+     "title": "Numerical Optimization Study of a Constrained Hypersonic Reentry Vehicle",
+     "year": 2024,
+     "abstract": "The trajectory optimization of the atmospheric entry of a reusable launch vehicle is studied. The objective is to maximize the crossrange of the vehicle subject to two control-inequality path constraints, two state-inequality path constraints, and one mixed state-and-control inequality path constraint. In order to determine the complex switching structure in the activity of the path constraints, a recently developed method for solving state-path constrained optimal control problems is used. This recently developed method is designed to algorithmically locate the points of activation and deacti"
+    },
+    {
+     "id": "2405.01264",
+     "title": "Model Predictive Guidance for Fuel-Optimal Landing of Reusable Launch Vehicles",
+     "year": 2024,
+     "abstract": "This paper introduces a landing guidance strategy for reusable launch vehicles (RLVs) using a model predictive approach based on sequential convex programming (SCP). The proposed approach devises two distinct optimal control problems (OCPs): planning a fuel-optimal landing trajectory that accommodates practical path constraints specific to RLVs, and determining real-time optimal tracking commands. This dual optimization strategy allows for reduced computational load through adjustable prediction horizon lengths in the tracking task, achieving near closed-loop performance. Enhancements in model"
+    },
+    {
+     "id": "2009.01664",
+     "title": "Multidisciplinary Design Optimization of Reusable Launch Vehicles for Different Propellants and Objectives",
+     "year": 2020,
+     "abstract": "Identifying the optimal design of a new launch vehicle is most important since design decisions made in the early development phase limit the vehicles' later performance and determines the associated costs. Reusing the first stage via retro-propulsive landing increases the complexity even more. Therefore, we develop an optimization framework for partially reusable launch vehicles, which enables multidisciplinary design studies. The framework contains suitable mass estimates of all essential subsystems and a routine to calculate the needed propellant for the ascent and landing maneuvers. For de"
+    }
+   ],
+   "terms": [
+    "launch vehicle",
+    "reusable",
+    "launch cost"
+   ]
+  },
+  {
+   "id": "s_ssp",
+   "parent": "space",
+   "title": "Space-based solar power",
+   "summary": "Collectors in orbit see sunlight 24 hours a day and beam power down.",
+   "unblock": "A demo that beams useful power at competitive cost.",
+   "query": "abs:\"space-based solar power\"",
+   "papers": [
+    {
+     "id": "2610.16960",
+     "title": "Wireless Energy Transfer for Space Applications: A Review of Technologies, Mission Architectures, Energy Routing, and System Integration",
+     "year": 2026,
+     "abstract": "Wireless energy transfer (WET) decouples energy generation from energy use, offering strategic advantages for distributed spacecraft, lunar surface networks, mobile assets, and high-power remote loads. This review organizes the field along four axes: physical mechanism, energy reference plane, mission architecture, and evidence maturity. It examines near field inductive and resonant transfer, microwave and millimeter wave power beaming, optical and laser-based transfer, space-based solar power, lunar and cislunar energy delivery, inter-spacecraft power sharing, intraspacecraft contactless inte"
+    },
+    {
+     "id": "2606.18416",
+     "title": "Constellation-Level Power Allocation for LEO Space-Based Solar Power",
+     "year": 2026,
+     "abstract": "Space-based solar power (SBSP) has recently gained renewed attention as an appealing technological advancement for providing continuous clean energy using space-based infrastructure. However, the potential of low-Earth orbit (LEO) satellite constellations for SBSP remains largely unexplored and lacks detailed simulation-based studies. In this paper, we introduce a novel LEO SBSP system model and conduct a 24-hour system-level simulation of a Walker 4x5 LEO SBSP constellation at an altitude of 450 km, beaming 2.45 GHz microwave power to eight ground stations (GSs) under a greedy allocation poli"
+    },
+    {
+     "id": "2504.05052",
+     "title": "Assess Space-Based Solar Power in European-Scale Power System Decarbonization",
+     "year": 2025,
+     "abstract": "Meeting net-zero targets remains formidable as terrestrial renewables grapple with intermittency and regional variability. Here, we integrate space-based solar power (SBSP) -- a potential near-constant, orbital solar technology -- into a high-resolution, Europe-wide capacity-expansion and dispatch model to quantify its contribution under net-zero constraints. We examine two advanced SBSP designs: (1) a near-baseload, low Technology Readiness Level (TRL) concept (heliostat-based Representative Design RD1) and (2) a partially intermittent, higher-TRL concept (planar-based RD2), both drawing on N"
+    },
+    {
+     "id": "2206.08373",
+     "title": "A Lightweight Space-based Solar Power Generation and Transmission Satellite",
+     "year": 2022,
+     "abstract": "We propose a novel design for a lightweight, high-performance space-based solar power array combined with power beaming capability for operation in geosynchronous orbit and transmission of power to Earth. We use a modular configuration of small, repeatable unit cells, called tiles, that each individually perform power collection, conversion, and transmission. Sunlight is collected via lightweight parabolic concentrators and converted to DC electric power with high efficiency III-V photovoltaics. Several CMOS integrated circuits within each tile generates and controls the phase of multiple inde"
+    }
+   ],
+   "terms": [
+    "space-based solar",
+    "space solar",
+    "wireless power",
+    "power beaming",
+    "wireless energy"
+   ]
+  },
+  {
+   "id": "s_debris",
+   "parent": "space",
+   "title": "Space debris",
+   "summary": "More satellites raise collision risk that could close orbits for decades.",
+   "unblock": "Active debris removal and enforced traffic rules.",
+   "query": "abs:\"space debris\" AND abs:removal",
+   "papers": [
+    {
+     "id": "2509.02862",
+     "title": "On Space Debris Removal by Lasers: Can Spatially and Temporally Shaped Laser Pulses Be Advantageous for Propulsion?",
+     "year": 2025,
+     "abstract": "For exploration of space, in particular in attempts to find new extra-terrestrial resources, human society has encountered the problem of space pollution with human-made debris, which represents high risks for space missions. This prompted extensive activities for cleaning the space using various techniques, which are briefly overviewed here. But the main focus of this paper is on using lasers for space debris removal. The attention is drawn to laser beam shaping techniques, which are discussed as potential technologies for deorbiting space debris, providing more energetically favorable laser "
+    },
+    {
+     "id": "2408.01035",
+     "title": "Structure from Motion-based Motion Estimation and 3D Reconstruction of Unknown Shaped Space Debris",
+     "year": 2024,
+     "abstract": "With the boost in the number of spacecraft launches in the current decades, the space debris problem is daily becoming significantly crucial. For sustainable space utilization, the continuous removal of space debris is the most severe problem for humanity. To maximize the reliability of the debris capture mission in orbit, accurate motion estimation of the target is essential. Space debris has lost its attitude and orbit control capabilities, and its shape is unknown due to the break. This paper proposes the Structure from Motion-based algorithm to perform unknown shaped space debris motion es"
+    },
+    {
+     "id": "2304.05709",
+     "title": "Dynamics of space debris removal: A review",
+     "year": 2023,
+     "abstract": "Space debris, also known as \"space junk,\" presents a significant challenge for all space exploration activities, including those involving human-onboard spacecraft such as SpaceX's Crew Dragon and the International Space Station. The amount of debris in space is rapidly increasing and poses a significant environmental concern. Various studies and research have been conducted on space debris capture mechanisms, including contact and contact-less capturing methods, in Earth's orbits. While advancements in technology, such as telecommunications, weather forecasting, high-speed internet, and GPS, "
+    },
+    {
+     "id": "2012.12549",
+     "title": "Space Debris -- Optical Measurements",
+     "year": 2020,
+     "abstract": "Space debris is a major threat to the satellite infrastructure. A collision with even small particle, e.g. 1 cm of size, can cause a catastrophic event when the parent body, spacecraft or upper stage, will break up into hundreds of trackable fragments. Space debris research helps to discover, monitor and characterize these objects, identify their origin and support their active removal. Surveys with optical telescopes aim to discover new objects for cataloguing and to increase the accuracy of space debris population models. The follow-up observations are performed to improve their orbits or to"
+    },
+    {
+     "id": "1711.07046",
+     "title": "Defunct Satellites in Nearly Polar Orbits: Long-term Evolution of Attitude Motion",
+     "year": 2017,
+     "abstract": "Low Earth orbits (LEO) are known as a region of high space activity and, consequently, space debris highest density. Launcher upper stages and defunct satellites are the largest space debris objects, whose collisions can result in still greater pollution, rendering further space missions in LEO impossible. Thus, space debris mitigation is necessary, and LEO region is a primary target of active debris removal (ADR) projects. However, ADR planning requires at least an approximate idea of the candidate objects' attitude dynamics, which is one of the incentives for our study. This paper is mainly "
+    },
+    {
+     "id": "1712.08596",
+     "title": "Long-term Attitude Dynamics of Space Debris in Sun-synchronous Orbits: Cassini Cycles and Chaotic Stabilization",
+     "year": 2017,
+     "abstract": "Comprehensive analysis of space debris rotational dynamics is vital for active debris removal missions that require physical capture or de-tumbling of a target. We study the attitude motion of used rocket bodies acknowledgedly belonging to one of the categories of large space debris objects that pose an immediate danger to space operations in low Earth orbits. Particularly, we focus on Sun-synchronous orbits (SSO) with altitudes in the interval 600-800 km, where the density of space debris is maximal. Our mathematical model takes into account the gravity gradient torque and the torque due to e"
+    }
+   ],
+   "terms": [
+    "debris"
+   ]
+  },
+  {
+   "id": "risk",
+   "parent": null,
+   "title": "Surviving ourselves",
+   "summary": "AI, bio and nuclear risks could end the journey early: the possible Great Filter.",
+   "k": 0.7286
+  },
+  {
+   "id": "r_ai",
+   "parent": "risk",
+   "title": "AI alignment and control",
+   "summary": "More capable AI raises the stakes of systems that pursue the wrong goals.",
+   "unblock": "Reliable ways to verify what AI systems will do.",
+   "query": "abs:\"AI alignment\"",
+   "papers": [
+    {
+     "id": "2606.14315",
+     "title": "'AI Alignment' Encompasses Competing Technical Priorities",
+     "year": 2026,
+     "abstract": "The ML literature contains many distinct concepts falling under the heading of 'AI alignment'. After noting three concepts of AI alignment in the context of their corresponding research programs, we claim that realistic interventions may promote 'AI alignment' under one conception while being actively counterproductive from the perspective of others. We suggest that tensions between alignment ideals emerge due to differences in background threat-models, alongside differences in normative orientations. In light of our analysis, researchers aiming to further the goal of 'AI alignment' should do "
+    },
+    {
+     "id": "2602.08246",
+     "title": "Structural transparency of societal AI alignment through Institutional Logics",
+     "year": 2026,
+     "abstract": "The field of AI alignment is increasingly concerned with the questions of how values are integrated into the design of generative AI systems and how their integration shapes the social consequences of AI. However, existing transparency frameworks focus on the informational aspects of AI models, data, and procedures, while the institutional and organizational forces that shape alignment decisions and their downstream effects remain underexamined in both research and practice. To address this gap, we develop a framework of \\emph{structural transparency} for analyzing organizational and instituti"
+    },
+    {
+     "id": "2405.20806",
+     "title": "The AI Alignment Paradox",
+     "year": 2024,
+     "abstract": "The field of AI alignment aims to steer AI systems toward human goals, preferences, and ethical principles. Its contributions have been instrumental for improving the output quality, safety, and trustworthiness of today's AI models. This perspective article draws attention to a fundamental challenge we see in all AI alignment endeavors, which we term the \"AI alignment paradox\": The better we align AI models with our values, the easier we may make it for adversaries to misalign the models. We illustrate the paradox by sketching three concrete example incarnations for the case of language models"
+    },
+    {
+     "id": "2405.03699",
+     "title": "HCC Is All You Need: Alignment-The Sensible Kind Anyway-Is Just Human-Centered Computing",
+     "year": 2024,
+     "abstract": "This article argues that AI Alignment is a type of Human-Centered Computing."
+    },
+    {
+     "id": "2301.06421",
+     "title": "AI Alignment Dialogues: An Interactive Approach to AI Alignment in Support Agents",
+     "year": 2023,
+     "abstract": "AI alignment is about ensuring AI systems only pursue goals and activities that are beneficial to humans. Most of the current approach to AI alignment is to learn what humans value from their behavioural data. This paper proposes a different way of looking at the notion of alignment, namely by introducing AI Alignment Dialogues: dialogues with which users and agents try to achieve and maintain alignment via interaction. We argue that alignment dialogues have a number of advantages in comparison to data-driven approaches, especially for behaviour support agents, which aim to support users in ac"
+    },
+    {
+     "id": "2004.04644",
+     "title": "On the Ethics of Building AI in a Responsible Manner",
+     "year": 2020,
+     "abstract": "The AI-alignment problem arises when there is a discrepancy between the goals that a human designer specifies to an AI learner and a potential catastrophic outcome that does not reflect what the human designer really wants. We argue that a formalism of AI alignment that does not distinguish between strategic and agnostic misalignments is not useful, as it deems all technology as un-safe. We propose a definition of a strategic-AI-alignment and prove that most machine learning algorithms that are being used in practice today do not suffer from the strategic-AI-alignment problem. However, without"
+    }
+   ],
+   "terms": [
+    "alignment",
+    "ai safety",
+    "misalign"
+   ]
+  },
+  {
+   "id": "r_bio",
+   "parent": "risk",
+   "title": "Biosecurity",
+   "summary": "Cheaper biotech makes engineered pandemics easier to create.",
+   "unblock": "Early detection and fast vaccines for any new pathogen.",
+   "query": "abs:biosecurity OR abs:\"pandemic preparedness\"",
+   "papers": [
+    {
+     "id": "2508.01142",
+     "title": "Generative AI-Driven Decision-Making for Disease Control and Pandemic Preparedness Model 4.0 in Rural Communities of Bangladesh: Management Informatics Approach",
+     "year": 2025,
+     "abstract": "Rural Bangladesh is confronted with substantial healthcare obstacles, such as inadequate infrastructure, inadequate information systems, and restricted access to medical personnel. These obstacles impede effective disease control and pandemic preparedness. This investigation employs a structured methodology to develop and analyze numerous plausible scenarios systematically. A purposive sampling strategy was implemented, which involved the administration of a questionnaire survey to 264 rural residents in the Rangamati district of Bangladesh and the completion of a distinct questionnaire by 103"
+    },
+    {
+     "id": "2504.09208",
+     "title": "Enhancing U.S. swine farm preparedness for infectious foreign animal diseases with rapid access to biosecurity information",
+     "year": 2025,
+     "abstract": "The U.S. launched the Secure Pork Supply (SPS) Plan for Continuity of Business, a voluntary program providing foreign animal disease (FAD) guidance and setting biosecurity standards to maintain business continuity amid FAD outbreaks. The role of biosecurity in disease prevention is well recognized, yet the U.S. swine industry lacks knowledge of individual farm biosecurity plans and the efficacy of existing measures. We describe a multi-sector initiative that formed the Rapid Access Biosecurity (RAB) app consortium with the swine industry, government, and academia. We (i) summarized 7,625 farms"
+    },
+    {
+     "id": "2106.06506",
+     "title": "Interpretable machine learning applied to on-farm biosecurity and porcine reproductive and respiratory syndrome virus",
+     "year": 2021,
+     "abstract": "Effective biosecurity practices in swine production are key in preventing the introduction and dissemination of infectious pathogens. Ideally, biosecurity practices should be chosen by their impact on bio-containment and bio-exclusion, however quantitative supporting evidence is often unavailable. Therefore, the development of methodologies capable of quantifying and ranking biosecurity practices according to their efficacy in reducing risk have the potential to facilitate better informed choices. Using survey data on biosecurity practices, farm demographics, and previous outbreaks from 139 he"
+    },
+    {
+     "id": "2109.13730",
+     "title": "Interoperability of statistical models in pandemic preparedness: principles and reality",
+     "year": 2021,
+     "abstract": "We present \"interoperability\" as a guiding framework for statistical modelling to assist policy makers asking multiple questions using diverse datasets in the face of an evolving pandemic response. Interoperability provides an important set of principles for future pandemic preparedness, through the joint design and deployment of adaptable systems of statistical models for disease surveillance using probabilistic reasoning. We illustrate this through case studies for inferring spatial-temporal coronavirus disease 2019 (COVID-19) prevalence and reproduction numbers in England."
+    },
+    {
+     "id": "1910.12978",
+     "title": "Effects of Social Cues on Biosecurity Compliance in Livestock Facilities: Evidence from Experimental Simulations",
+     "year": 2019,
+     "abstract": "Disease outbreaks in U.S. animal livestock industries have economic impacts measured in hundreds of millions of dollars per year. Biosecurity, or procedures intended to protect animals against disease, is known to be effective at reducing infection risk at facilities. Yet to the detriment of animal health, humans do not always follow biosecurity protocols. Human behavioral factors have been shown to influence willingness to follow biosecurity protocols. Here we show how social cues may affect cooperation with a biosecurity practice. Participants were immersed in a simulated swine production fa"
+    },
+    {
+     "id": "1811.01081",
+     "title": "Decision-making in Livestock Biosecurity Practices amidst Environmental and Social Uncertainty: Evidence from an Experimental Game",
+     "year": 2018,
+     "abstract": "Livestock industries are vulnerable to disease threats, which can cost billions of dollars and have substantial negative social ramifications. Losses are mitigated through increased use of disease-related biosecurity practices, making increased biosecurity an industry goal. Currently, there is no industry-wide standard for sharing information about disease incidence or on-site biosecurity strategies, resulting in uncertainty regarding disease prevalence and biosecurity strategies employed by industry stakeholders. Using an experimental simulation game, we examined human participant's willingne"
+    }
+   ],
+   "terms": [
+    "biosecurity",
+    "pandemic",
+    "pathogen",
+    "biological"
+   ]
+  },
+  {
+   "id": "r_nuke",
+   "parent": "risk",
+   "title": "Nuclear war",
+   "summary": "A large exchange could collapse food systems through nuclear winter.",
+   "unblock": "Lower arsenals and resilient food supply.",
+   "query": "abs:\"nuclear winter\"",
+   "papers": [
+    {
+     "id": "1505.00246",
+     "title": "Nuclear War from a Cosmic Perspective",
+     "year": 2015,
+     "abstract": "I discuss the impact of computer progress on nuclear war policy, both by enabling more accurate nuclear winter simulations and by affecting the probability of war starting accidentally. I argue that from a cosmic perspective, humanity's track record of risk mitigation is inexcusably pathetic, jeopardizing the potential for life to flourish for billions of years."
+    }
+   ],
+   "terms": [
+    "nuclear war",
+    "nuclear winter"
+   ]
+  },
+  {
+   "id": "r_tip",
+   "parent": "risk",
+   "title": "Climate tipping points",
+   "summary": "Ice sheets, the Atlantic circulation and forests may flip past thresholds.",
+   "unblock": "Early warning and fast decarbonisation.",
+   "query": "abs:\"tipping point\" AND abs:climate",
+   "papers": [
+    {
+     "id": "2501.14096",
+     "title": "Social dynamics can delay or prevent climate tipping points by speeding the adoption of climate change mitigation",
+     "year": 2025,
+     "abstract": "Social behaviour models are increasingly integrated into climate change studies, and the significance of climate tipping points for `runaway' climate change is well recognised. However, there has been insufficient focus on tipping points in social-climate dynamics. We developed a coupled social-climate model consisting of an Earth system model and a social behaviour model, both with tipping elements. The social model explores opinion formation by analysing social learning rates, the net cost of mitigation, and the strength of social norms. Our results indicate that the net cost of mitigation a"
+    },
+    {
+     "id": "2504.19151",
+     "title": "Optimal dividends for a NatCat insurer in the presence of a climate tipping point",
+     "year": 2025,
+     "abstract": "We study optimal dividend strategies for an insurance company facing natural catastrophe claims, anticipating the arrival of a climate tipping point after which the claim intensity and/or the claim size distribution of the underlying risks deteriorates irreversibly. Extending earlier literature based on a shot-noise Cox process assumption for claim arrivals, we show that the non-stationary feature of such a tipping point can, in fact, be an advantage for shareholders seeking to maximize expected discounted dividends over the lifetime of the portfolio. Assuming the tipping point arrives accordi"
+    },
+    {
+     "id": "2302.10274",
+     "title": "A Generative Adversarial Network for Climate Tipping Point Discovery (TIP-GAN)",
+     "year": 2023,
+     "abstract": "We propose a new Tipping Point Generative Adversarial Network (TIP-GAN) for better characterizing potential climate tipping points in Earth system models. We describe an adversarial game to explore the parameter space of these models, detect upcoming tipping points, and discover the drivers of tipping points. In this setup, a set of generators learn to construct model configurations that will invoke a climate tipping point. The discriminator learns to identify which generators are generating each model configuration and whether a given configuration will lead to a tipping point. The discrimina"
+    },
+    {
+     "id": "2204.11619",
+     "title": "How far can we trust climate change predictions?",
+     "year": 2022,
+     "abstract": "Current techniques for predicting climate change are mainly based on \"massive\" deterministic numerical modeling. However, the ocean-atmosphere system is a so-called \"complex system\", made up of a large number of interacting elements. We show that, in such systems, owing to the particularly large sensitivity to initial conditions, the approach of a possible tipping over a critical point cannot be evidenced \"by construction\" using numerical modeling, due to the divergence of computation time in the vicinity of the tipping point. On the other hand, the increasing amplitudes of observed climatic i"
+    },
+    {
+     "id": "2111.15566",
+     "title": "Partial tipping in a spatially heterogeneous world",
+     "year": 2021,
+     "abstract": "Many climate subsystems are thought to be susceptible to tipping - and some might be close to a tipping point. The general belief and intuition, based on simple conceptual models of tipping elements, is that tipping leads to reorganization of the full (sub)system. Here, we explore tipping in conceptual, but spatially extended and spatially heterogenous models. These are extensions of conceptual models taken from all sorts of climate system components on multiple spatial scales. By analysis of the bifurcation structure of such systems, special stable equilibrium states are revealed: coexistence"
+    },
+    {
+     "id": "2012.01613",
+     "title": "Investigating climate tipping points under various emission reduction and carbon capture scenarios with a stochastic climate model",
+     "year": 2020,
+     "abstract": "We study the mitigation of climate tipping point transitions using an energy balance model. The evolution of the global mean surface temperature is coupled with the CO2 concentration through the green house effect. We model the CO2 concentration with a stochastic delay differential equation (SDDE), accounting for various carbon emission and capture scenarios. The resulting coupled system of SDDEs exhibits a tipping point phenomena: if CO2 concentration exceeds a critical threshold (around 478ppm), the temperature experiences an abrupt increase of about six degrees Celsius. We show that the CO2"
+    }
+   ],
+   "terms": [
+    "tipping"
+   ]
+  },
+  {
+   "id": "know",
+   "parent": null,
+   "title": "Scattered knowledge",
+   "summary": "Research sits in silos; nobody holds a live map of what blocks what.",
+   "k": 0.7286
+  },
+  {
+   "id": "k_synth",
+   "parent": "know",
+   "title": "Reading the literature at scale",
+   "summary": "Tens of thousands of papers a month; no human can follow even one field.",
+   "unblock": "AI that reads everything and flags what changed, with sources.",
+   "query": "abs:\"literature review\" AND abs:\"large language model\"",
+   "papers": [
+    {
+     "id": "2602.04938",
+     "title": "Large Language Models in Software Documentation and Modeling: A Literature Review and Findings",
+     "year": 2026,
+     "abstract": "Generative artificial intelligence attracts significant attention, especially with the introduction of large language models. Its capabilities are being exploited to solve various software engineering tasks. Thanks to their ability to understand natural language and generate natural language responses, large language models are great for processing various software documentation artifacts. At the same time, large language models excel at understanding structured languages, having the potential for working with software programs and models. We conduct a literature review on the usage of large l"
+    },
+    {
+     "id": "2603.13338",
+     "title": "OpenExtract: Automated Data Extraction for Systematic Reviews in Health",
+     "year": 2026,
+     "abstract": "This study presents OpenExtract, an open-source pipeline for automated data extraction in large-scale systematic literature reviews. The pipeline queries large language models (LLMs) to predict data entries based on relevant sections of scientific articles. To test the efficacy of OpenExtract, we apply it to a systematic literature review in digital health and compare its outputs with those of human researchers. OpenExtract achieves precision and recall scores of > 0.8 in this task, indicating that it can be effective at extracting data automatically and efficiently. OpenExtract: https://githu"
+    },
+    {
+     "id": "2605.16475",
+     "title": "Generative Artificial Intelligence for Literature Reviews",
+     "year": 2026,
+     "abstract": "Generative artificial intelligence (GenAI), based on large-language models (LLMs), such as ChatGPT, has taken organizations, academia, and the public by storm. In particular, impressive GenAI capabilities such as summarization of large text corpora, question-answering, data extraction, and translation, carry profound implications for the conduct of literature reviews. This impacts science, organizations and the general public, as all can benefit from GenAI-supported literature reviews. Building on the technical foundations of GenAI and grounded in established methodological discourse, this wor"
+    },
+    {
+     "id": "2411.18583",
+     "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+     "year": 2024,
+     "abstract": "This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-augmented generation (RAG) with a Large Language Model (LLM). The ever-increasing number of research articles provides a huge challenge for manual literature review. It has resulted in an increased demand for automation. Developing a system capable of automatically generating the literature reviews from only the PDF files as input is the primary objective of this research work. The effectiveness of several Natural Lang"
+    },
+    {
+     "id": "2412.13612",
+     "title": "Large Language Models for Automated Literature Review: An Evaluation of Reference Generation, Abstract Writing, and Review Composition",
+     "year": 2024,
+     "abstract": "Large language models (LLMs) have emerged as a potential solution to automate the complex processes involved in writing literature reviews, such as literature collection, organization, and summarization. However, it is yet unclear how good LLMs are at automating comprehensive and reliable literature reviews. This study introduces a framework to automatically evaluate the performance of LLMs in three key tasks of literature writing: reference generation, literature summary, and literature review composition. We introduce multidimensional evaluation metrics that assess the hallucination rates in"
+    },
+    {
+     "id": "2411.06159",
+     "title": "Mixture of Knowledge Minigraph Agents for Literature Review Generation",
+     "year": 2024,
+     "abstract": "Literature reviews play a crucial role in scientific research for understanding the current state of research, identifying gaps, and guiding future studies on specific topics. However, the process of conducting a comprehensive literature review is yet time-consuming. This paper proposes a novel framework, collaborative knowledge minigraph agents (CKMAs), to automate scholarly literature reviews. A novel prompt-based algorithm, the knowledge minigraph construction agent (KMCA), is designed to identify relations between concepts from academic literature and automatically constructs knowledge min"
+    }
+   ],
+   "terms": [
+    "literature review",
+    "literature",
+    "survey generation"
+   ]
+  },
+  {
+   "id": "k_ai4sci",
+   "parent": "know",
+   "title": "AI that does science",
+   "summary": "AI is starting to propose hypotheses and run experiments.",
+   "unblock": "Agents that produce results experts verify.",
+   "query": "abs:\"AI scientist\" OR abs:\"automated scientific discovery\"",
+   "papers": [
+    {
+     "id": "2608.25770",
+     "title": "HypoForge: A Self-Improving Multi-Agent Framework for Automated Hypothesis Generation and Testing via Scientific Skill Learning",
+     "year": 2026,
+     "abstract": "Large language models (LLMs) have enabled AI scientist systems to automate scientific discovery, yet existing approaches most rely on static prompting or fixed workflows and fail to accumulate experience for continual improvement. We propose HypoForge, an experience-guided multi-agent framework that learns reusable scientific skills for automated hypothesis generation and hypothesis testing. HypoForge is built on the observation that these two stages involve different supervision signals. For hypothesis generation, where explicit feedback is unavailable, HypoForge adopts an adversarial generat"
+    },
+    {
+     "id": "2606.22859",
+     "title": "AI Scientists as Engines of Discovery: A Case for Development within Reformed Institutions",
+     "year": 2026,
+     "abstract": "Agentic artificial intelligence (AI) systems are beginning to assist, accelerate, and partially automate scientific discovery, performing tasks that span literature synthesis, code generation, data analysis, hypothesis proposal, and model criticism. We argue that this transition is qualitative rather than incremental, and that suitably designed multi-agent systems may evolve from passive computational tools into ``AI scientists'' that can expand the hypothesis-generating and verification capacity of science. Such systems must be developed and deployed within a scientific ecosystem fit for purp"
+    },
+    {
+     "id": "2605.20025",
+     "title": "AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration",
+     "year": 2026,
+     "abstract": "Automating scientific discovery requires more than generating papers from ideas. Real research is iterative: hypotheses are challenged from multiple perspectives, experiments fail and inform the next attempt, and lessons accumulate across cycles. Existing autonomous research systems often model this process as a linear pipeline: they rely on single-agent reasoning, stop when execution fails, and do not carry experience across runs. We present AutoResearchClaw, a multi-agent autonomous research pipeline built on five mechanisms: structured multi-agent debate for hypothesis generation and result"
+    },
+    {
+     "id": "2507.23276",
+     "title": "How Far Are AI Scientists from Changing the World?",
+     "year": 2025,
+     "abstract": "The emergence of large language models (LLMs) is propelling automated scientific discovery to the next level, with LLM-based Artificial Intelligence (AI) Scientist systems now taking the lead in scientific research. Several influential works have already appeared in the field of AI Scientist systems, with AI-generated research papers having been accepted at the ICLR 2025 workshop, suggesting that a human-level AI Scientist capable of uncovering phenomena previously unknown to humans, may soon become a reality. In this survey, we focus on the central question: How far are AI scientists from cha"
+    },
+    {
+     "id": "2506.01372",
+     "title": "AI Scientists Fail Without Strong Implementation Capability",
+     "year": 2025,
+     "abstract": "The emergence of Artificial Intelligence (AI) Scientist represents a paradigm shift in scientific discovery, with large language models (LLMs) taking the lead as the primary executor in the entire scientific workflow from idea generation to experiment implementation. Recent AI Scientist studies demonstrate sufficient capabilities for independent scientific discovery, with the generated research reports gaining acceptance at the ICLR 2025 workshop and ACL 2025, arguing that a human-level AI Scientist, capable of uncovering phenomena previously unknown to humans, may be imminent. Despite this su"
+    },
+    {
+     "id": "2511.04583",
+     "title": "Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper",
+     "year": 2025,
+     "abstract": "Understanding the current capabilities and risks of AI Scientist systems (autoresearch) is essential for ensuring trustworthy and sustainable AI-driven scientific progress while preserving the integrity of the academic ecosystem. To this end, we develop Jr. AI Scientist, a state-of-the-art autonomous AI scientist system that mimics the core research workflow of a novice student researcher: Given the baseline paper from the human mentor, it analyzes its limitations, formulates novel hypotheses for improvement, iteratively experiments until improvements are achieved, and writes a paper with the "
+    }
+   ],
+   "terms": [
+    "ai scientist",
+    "scientific discovery",
+    "hypothesis"
+   ]
+  },
+  {
+   "id": "k_repro",
+   "parent": "know",
+   "title": "Reproducibility",
+   "summary": "Many findings don't replicate, so progress built on them stalls.",
+   "unblock": "Shared data, code and automatic replication.",
+   "query": "abs:reproducibility AND abs:research",
+   "papers": [
+    {
+     "id": "2602.03863",
+     "title": "Overcoming Barriers to Computational Reproducibility",
+     "year": 2026,
+     "abstract": "Computational reproducibility, the possibility for independent researchers to exactly reproduce published empirical results, is fundamental to science. Despite its importance, the proportion of research articles aiming for reproducibility remains low and uneven across disciplines. Barriers include a perceived lack of incentives for researchers and journals, practical challenges in preparing reproducible materials, and the absence of harmonised standards of reproducibility processes and requirements by journals. Existing guidance is often highly technical, reaching mainly those already engaged "
+    },
+    {
+     "id": "2307.10320",
+     "title": "Reproducibility in Machine Learning-Driven Research",
+     "year": 2023,
+     "abstract": "Research is facing a reproducibility crisis, in which the results and findings of many studies are difficult or even impossible to reproduce. This is also the case in machine learning (ML) and artificial intelligence (AI) research. Often, this is the case due to unpublished data and/or source-code, and due to sensitivity to ML training conditions. Although different solutions to address this issue are discussed in the research community such as using ML platforms, the level of reproducibility in ML-driven research is not increasing substantially. Therefore, in this mini survey, we review the l"
+    },
+    {
+     "id": "2305.14478",
+     "title": "Reproducibility and Transparency versus Privacy and Confidentiality: Reflections from a Data Editor",
+     "year": 2023,
+     "abstract": "Transparency and reproducibility are often seen in opposition to privacy and confidentiality. Data that need to be kept confidential are seen as an impediment to reproducibility, and privacy would seem to inhibit transparency. I bring a more nuanced view to the discussion, and show, using examples from over 1,000 reproducibility assessments, that confidential data can very well be used in reproducible and transparent research. The key insight is that access to most confidential data, while tedious, is open to hundreds if not thousands of researchers. In cases where few researchers can consider"
+    },
+    {
+     "id": "2209.05097",
+     "title": "Reproducibility in machine learning for medical imaging",
+     "year": 2022,
+     "abstract": "Reproducibility is a cornerstone of science, as the replication of findings is the process through which they become knowledge. It is widely considered that many fields of science are undergoing a reproducibility crisis. This has led to the publications of various guidelines in order to improve research reproducibility. This didactic chapter intends at being an introduction to reproducibility for researchers in the field of machine learning for medical imaging. We first distinguish between different types of reproducibility. For each of them, we aim at defining it, at describing the requiremen"
+    },
+    {
+     "id": "2108.12383",
+     "title": "A Guide to Computational Reproducibility in Signal Processing and Machine Learning",
+     "year": 2021,
+     "abstract": "Computational reproducibility is a growing problem that has been extensively studied among computational researchers and within the signal processing and machine learning research community. However, with the changing landscape of signal processing and machine learning research come new obstacles and unseen challenges in creating reproducible experiments. Due to these new challenges most computational experiments have become difficult, if not impossible, to be reproduced by an independent researcher. In 2016 a survey conducted by the journal Nature found that 50% of researchers were unable to "
+    },
+    {
+     "id": "2105.06743",
+     "title": "Reasons, Challenges and Some Tools for Doing Reproducible Research in Transportation Research",
+     "year": 2021,
+     "abstract": "This paper introduces reproducible research, and explains its importance, benefits and challenges. Some important tools for conducting reproducible research in Transportation Research are also introduced. Moreover, the source code for generating this paper has been designed in a way so that it can be used as a template for researchers to write their future journal papers as dynamic and reproducible documents."
+    }
+   ],
+   "terms": [
+    "reproducib",
+    "replicat"
+   ]
+  },
+  {
+   "id": "attn",
+   "parent": null,
+   "title": "Wasted attention",
+   "summary": "Billions of hours a day go to feeds that move no barrier.",
+   "k": 0.7286
+  },
+  {
+   "id": "t_social",
+   "parent": "attn",
+   "title": "The cost of the attention economy",
+   "summary": "Average users spend over two hours a day on social media.",
+   "unblock": "Products as engaging as feeds but pointed at real work.",
+   "query": "abs:\"social media\" AND abs:\"time spent\"",
+   "papers": [
+    {
+     "id": "2601.16040",
+     "title": "Can Platform Design Encourage Curiosity? Evidence from an Independent Social Media Experiment",
+     "year": 2026,
+     "abstract": "Social media platforms are often criticized for fostering antisocial behavior rather than prosocial behavior. Yet, testing interventions to encourage prosocial dispositions, such as open-mindedness, has been hindered by researchers' limited ability to manipulate platform features and isolate causal effects in commercial environments. We address this challenge through a randomized controlled trial with 2,282 U.S. adults conducted on a new research platform we developed that uses AI bots to replicate live social media dynamics while enabling controlled experimentation. Participants engaged in 15"
+    },
+    {
+     "id": "2204.01351",
+     "title": "Detection of Dangerous Events on Social Media: A Perspective Review",
+     "year": 2022,
+     "abstract": "Social media is an essential gateway of information and communication for people worldwide. The amount of time spent and reliance of people on social media makes it a vital resource for detecting events happening in real life. Thousands of significant events are posted by users every hour in the form of multimedia. Some individuals and groups target the audience to promote their agenda among these users. Their cause can threaten other groups and individuals who do not share the same views or have specific differences. Any group with a definitive cause cannot survive without the support which a"
+    },
+    {
+     "id": "2206.13742",
+     "title": "The COVID-19 Pandemic on the Turkish Twittersphere",
+     "year": 2022,
+     "abstract": "With the increase in the time spent at home, social media platforms' role has become an integral part of the public discussion in the COVID-19 period. Individuals use social media platforms to express their emotions, interact, and engage in public debate. Therefore, it is essential to analyze social media platforms for those wanting to understand public opinion during the pandemic. This thesis is the first study that examines the Turkish Twitter-sphere to understand the change in public opinion during the COVID-19 outbreak. For that purpose, starting from 12 February 2020 (one month before the"
+    },
+    {
+     "id": "2001.08435",
+     "title": "The Pushshift Reddit Dataset",
+     "year": 2020,
+     "abstract": "Social media data has become crucial to the advancement of scientific understanding. However, even though it has become ubiquitous, just collecting large-scale social media data involves a high degree of engineering skill set and computational resources. In fact, research is often times gated by data engineering problems that must be overcome before analysis can proceed. This has resulted recognition of datasets as meaningful research contributions in and of themselves. Reddit, the so called \"front page of the Internet,\" in particular has been the subject of numerous scientific studies. Althou"
+    }
+   ],
+   "terms": [
+    "social media",
+    "attention",
+    "screen time"
+   ]
+  },
+  {
+   "id": "t_citizen",
+   "parent": "attn",
+   "title": "Citizen science",
+   "summary": "Volunteers have classified galaxies, folded proteins and found planets.",
+   "unblock": "On-ramps that match people to real tasks in minutes.",
+   "query": "abs:\"citizen science\"",
+   "papers": [
+    {
+     "id": "2503.07840",
+     "title": "Entangled responsibility: an analysis of citizen science communication and scientific citizenship",
+     "year": 2025,
+     "abstract": "The notion of citizen science is often referred to as the means of engaging public members in scientific research activities that can advance the reach and impact of technoscience. Despite this, few studies have addressed how human-machine collaborations in a citizen science context enable and constrain scientific citizenship and citizens' epistemic agencies and reconfigure science-citizen relations, including the process of citizens' engagement in scientific knowledge production. The following will address this gap by analysing the human and nonhuman material and discursive engagements in the"
+    },
+    {
+     "id": "2502.09169",
+     "title": "Citizen Science Games on the Timeline of Quantum Games",
+     "year": 2025,
+     "abstract": "This article provides an overview of existing quantum physics-related games, referred to as \\textit{quantum games}, that serve citizen science research in quantum physics. Additionally, we explore the connection between citizen science and \\textit{quantum computer games}, games played on quantum computers. The information presented is derived from academic references and supplemented by diverse sources, including social media publications, conference presentations, and blog posts from research groups and developers associated with the presented games. We observe that the current landscape of q"
+    },
+    {
+     "id": "2405.14323",
+     "title": "SmartCS: Enabling the Creation of ML-Powered Computer Vision Mobile Apps for Citizen Science Applications without Coding",
+     "year": 2024,
+     "abstract": "It is undeniable that citizen science contributes to the advancement of various fields of study. There are now software tools that facilitate the development of citizen science apps. However, apps developed with these tools rely on individual human skills to correctly collect useful data. Machine learning (ML)-aided apps provide on-field guidance to citizen scientists on data collection tasks. However, these apps rely on server-side ML support, and therefore need a reliable internet connection. Furthermore, the development of citizen science apps with ML support requires a significant investme"
+    },
+    {
+     "id": "2310.10693",
+     "title": "Network Analysis of the iNaturalist Citizen Science Community",
+     "year": 2023,
+     "abstract": "In recent years, citizen science has become a larger and larger part of the scientific community. Its ability to crowd source data and expertise from thousands of citizen scientists makes it invaluable. Despite the field's growing popularity, the interactions and structure of citizen science projects are still poorly understood and under analyzed. We use the iNaturalist citizen science platform as a case study to analyze the structure of citizen science projects. We frame the data from iNaturalist as a bipartite network and use visualizations as well as established network science techniques t"
+    },
+    {
+     "id": "2101.02695",
+     "title": "Gender Imbalance and Spatiotemporal Patterns of Contributions to Citizen Science Projects: the case of Zooniverse",
+     "year": 2021,
+     "abstract": "Citizen Science is research undertaken by professional scientists and members of the public collaboratively. Despite numerous benefits of citizen science for both the advancement of science and the community of the citizen scientists, there is still no comprehensive knowledge of patterns of contributions, and the demography of contributors to citizen science projects. In this paper we provide a first overview of spatiotemporal and gender distribution of citizen science workforce by analyzing 54 million classifications contributed by more than 340 thousand citizen science volunteers from 198 co"
+    },
+    {
+     "id": "1905.08289",
+     "title": "Citizen Science: An Information Quality Research Frontier",
+     "year": 2019,
+     "abstract": "The rapid proliferation of online content producing and sharing technologies resulted in an explosion of user-generated content (UGC), which now extends to scientific data. Citizen science, in which ordinary people contribute information for scientific research, epitomizes UGC. Citizen science projects are typically open to everyone, engage diverse audiences, and challenge ordinary people to produce data of highest quality to be usable in science. This also makes citizen science a very exciting area to study both traditional and innovative approaches to information quality management. With thi"
+    }
+   ],
+   "terms": [
+    "citizen science",
+    "volunteer",
+    "crowdsourc"
+   ]
+  },
+  {
+   "id": "t_compute",
+   "parent": "attn",
+   "title": "Compute and cognition access",
+   "summary": "Even today's energy could support far more thinking than we use; access decides who benefits.",
+   "unblock": "Cheap AI research tools for anyone working on hard problems.",
+   "query": "abs:\"energy efficiency\" AND abs:computing AND abs:AI",
+   "papers": [
+    {
+     "id": "2509.02250",
+     "title": "TREE:Token-Responsive Energy Efficiency Framework For Green AI-Integrated 6G Networks",
+     "year": 2025,
+     "abstract": "As wireless networks evolve toward AI-integrated intelligence, conventional energy-efficiency metrics fail to capture the value of AI tasks. In this paper, we propose a novel EE metric called Token-Responsive Energy Efficiency (TREE), which incorporates the token throughput of large models as network utility carriers into the system utility. Based on this metric, we analyze the design principles of AI-integrated 6G networks from the perspective of three critical AI elements, namely computing power, model and data. Case studies validate TREE's unique capability to expose energy-service asymmetr"
+    },
+    {
+     "id": "2406.01151",
+     "title": "A 0.96pJ/SOP, 30.23K-neuron/mm^2 Heterogeneous Neuromorphic Chip With Fullerene-like Interconnection Topology for Edge-AI Computing",
+     "year": 2024,
+     "abstract": "Edge-AI computing requires high energy efficiency, low power consumption, and relatively high flexibility and compact area, challenging the AI-chip design. This work presents a 0.96 pJ/SOP heterogeneous neuromorphic system-on-chip (SoC) with fullerene-like interconnection topology for edge-AI computing. The neuromorphic core integrates different technologies to augment computing energy efficiency, including sparse computing, partial membrane potential updates, and non-uniform weight quantization. Multiple neuromorphic cores and multi-mode routers form a fullerene-like network-on-chip (NoC). Th"
+    }
+   ],
+   "terms": [
+    "energy efficien",
+    "energy consumption",
+    "power consumption"
+   ]
+  }
+ ],
+ "moves": [],
+ "missions": [
+  {
+   "id": "m1",
+   "node": "t_social",
+   "title": "Explain Type I to one friend",
+   "time": "10 min",
+   "who": "Anyone",
+   "steps": [
+    "Send a friend the Earth at Type I globe.",
+    "Ask them what confused them and what surprised them.",
+    "Write down their answer in two lines."
+   ],
+   "why": "If the idea can't spread, nothing else happens."
+  },
+  {
+   "id": "m2",
+   "node": "k_synth",
+   "title": "Check a claim",
+   "time": "15 min",
+   "who": "Anyone",
+   "steps": [
+    "Open any sub-problem below.",
+    "Read its summary, then open its newest paper.",
+    "Say whether the summary matches what the paper says."
+   ],
+   "why": "Every claim here should be checked by a human."
+  },
+  {
+   "id": "m3",
+   "node": "k_synth",
+   "title": "Find a paper we missed",
+   "time": "20 min",
+   "who": "Anyone with AI",
+   "steps": [
+    "Pick a sub-problem.",
+    "Ask your AI assistant for the most important recent paper on it.",
+    "Check the paper exists, then send its link and one line on why it matters."
+   ],
+   "why": "The map is only as good as what it has read."
+  },
+  {
+   "id": "m4",
+   "node": "c_policy",
+   "title": "Report your country's clean power share",
+   "time": "10 min",
+   "who": "Anyone",
+   "steps": [
+    "Look up your country on Ember's data site (ember-energy.org).",
+    "Note the share of electricity from wind and solar in 2025.",
+    "Send the number and the link."
+   ],
+   "why": "Builds a picture of who is moving fastest."
+  },
+  {
+   "id": "m5",
+   "node": "c_permit",
+   "title": "Time a local permit",
+   "time": "1 hour",
+   "who": "Anyone",
+   "steps": [
+    "Find out how long it takes to approve a solar farm or power line where you live.",
+    "Use news articles, a local official or an installer.",
+    "Send the number of months and your source."
+   ],
+   "why": "Permitting delays are one of the biggest hidden brakes."
+  },
+  {
+   "id": "m6",
+   "node": "c_finance",
+   "title": "Price rooftop solar near you",
+   "time": "30 min",
+   "who": "Anyone",
+   "steps": [
+    "Get one quote or published price for home solar in your city.",
+    "Convert it to cost per kilowatt.",
+    "Send the price, the city and the date."
+   ],
+   "why": "Shows where clean power is still too expensive."
+  },
+  {
+   "id": "m7",
+   "node": "t_social",
+   "title": "Audit your own screen time",
+   "time": "1 week",
+   "who": "Anyone",
+   "steps": [
+    "Turn on your phone's screen-time report.",
+    "After a week, note hours on social media.",
+    "Pick one hour a week to give to a mission here instead."
+   ],
+   "why": "The attention we need already exists; it's just pointed elsewhere."
+  },
+  {
+   "id": "m8",
+   "node": "t_citizen",
+   "title": "Interview someone who builds energy",
+   "time": "1 hour",
+   "who": "Anyone",
+   "steps": [
+    "Talk to an electrician, engineer, installer or researcher.",
+    "Ask: what slows your work down most?",
+    "Write five short bullet notes."
+   ],
+   "why": "Real blockers often never make it into papers."
+  },
+  {
+   "id": "m9",
+   "node": "k_synth",
+   "title": "Improve the paper filter",
+   "time": "A weekend",
+   "who": "Developers",
+   "steps": [
+    "Each sub-problem has a search query and keywords.",
+    "Improve one so it finds more relevant arXiv papers and fewer off-topic ones.",
+    "Share your query and a before-and-after list."
+   ],
+   "why": "Better filters mean the daily agent reads the right things."
+  },
+  {
+   "id": "m10",
+   "node": "p_hvdc",
+   "title": "Draw one bottleneck",
+   "time": "A few hours",
+   "who": "Designers",
+   "steps": [
+    "Pick a sub-problem.",
+    "Make one diagram a non-expert understands in ten seconds.",
+    "Share it as an image."
+   ],
+   "why": "Clear pictures move more people than papers do."
+  }
+ ]
+}
