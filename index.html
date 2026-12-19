@@ -134,6 +134,54 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.how{grid-template-columns:minmax(0,1fr)}.how div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:24px}.foot{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.mark{display:none}.road{height:90px}}
 
+
+/* simple + playful */
+.card.ico{align-items:flex-start;gap:8px;padding:22px}
+.card.ico .em{font-size:34px;line-height:1;filter:drop-shadow(0 4px 12px rgba(143,211,255,.25));transition:transform .3s}
+.card.ico:hover .em{transform:scale(1.15) rotate(-6deg)}
+.card.ico b{margin-top:4px}
+.card.ico small{color:var(--faint)}
+.card.ico .tap{color:var(--sky);font-size:13px;opacity:0;transition:opacity .2s}
+.card.ico:hover .tap,.card.ico.on .tap{opacity:1}
+.hud{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px 22px;align-items:center;margin:28px 0 22px;padding:20px 22px;border:1px solid var(--line2);border-radius:22px;background:linear-gradient(120deg,rgba(143,211,255,.08),rgba(255,196,107,.06));position:relative;overflow:hidden}
+.hud .lv{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:radial-gradient(circle at 35% 30%,#fff3,transparent 60%),linear-gradient(135deg,var(--gold),var(--pink));box-shadow:0 0 30px rgba(255,196,107,.35)}
+.hud .nm{font-size:13px;color:var(--faint);font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.hud .nm b{display:block;font:600 22px/1.2 "Hanken Grotesk",sans-serif;color:var(--ink);letter-spacing:0;text-transform:none}
+.hud .bar{height:10px;border-radius:999px;background:#16224a;overflow:hidden;margin-top:10px}
+.hud .bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--sky),#b9a4ff,var(--gold));transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.hud .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--dim);margin-top:8px}
+.hud .pts{font:600 28px/1 "Hanken Grotesk",sans-serif;color:var(--gold);text-align:end}
+.hud .pts small{display:block;font-size:12px;color:var(--faint);font-weight:400;margin-top:4px}
+.badges{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.badge{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border-radius:999px;border:1px solid var(--line2);font-size:13px;color:var(--faint);background:rgba(5,8,20,.4)}
+.badge i{font-style:normal;font-size:18px;filter:grayscale(1);opacity:.45}
+.badge.got{color:var(--ink);border-color:rgba(255,196,107,.5);background:rgba(255,196,107,.08)}
+.badge.got i{filter:none;opacity:1}
+@media(max-width:600px){.hud{grid-template-columns:auto minmax(0,1fr)}.hud .pts{grid-column:1/-1;text-align:start}}
+.quiz{margin:0 0 30px;padding:20px 22px;border:1px dashed var(--line2);border-radius:22px;background:rgba(255,255,255,.02)}
+.quiz h3{margin:0;font-size:19px}.quiz .qs{color:var(--dim);font-size:14px;margin:4px 0 12px}
+.quiz .opts{display:grid;gap:8px;margin:12px 0}
+.quiz .opts button{all:unset;cursor:pointer;padding:12px 14px;border-radius:14px;border:1px solid var(--line2);background:var(--card);transition:border-color .2s,background .2s,transform .15s}
+.quiz .opts button:hover{border-color:var(--sky);transform:translateX(3px)}
+.quiz .opts button:focus-visible{outline:2px solid var(--sky)}
+.quiz .opts button.ok{border-color:#3ddc97;background:rgba(61,220,151,.12)}
+.quiz .opts button.no{border-color:var(--pink);background:rgba(255,92,138,.1)}
+.quiz .fb{min-height:1.4em;color:var(--dim);font-size:14px}
+.quiz .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.m .mhead{display:flex;gap:14px;align-items:flex-start}
+.m .mem{font-size:30px;line-height:1;flex:none;width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:rgba(143,211,255,.08)}
+.m h4{margin:0 0 8px}
+.pill.xp{background:rgba(185,164,255,.14);color:#cfc2ff;font-weight:600}
+.mplay{all:unset;cursor:pointer;margin-top:16px;align-self:flex-start;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;background:var(--sky);color:#04101f}
+.mplay:focus-visible{outline:2px solid #fff}
+.m.did{border-color:rgba(61,220,151,.45)}
+.m.did .mplay{background:#3ddc97}
+.m.open .mplay{background:transparent;color:var(--dim);border:1px solid var(--line2)}
+.m .mbody{margin-top:16px}
+.btn.did{border-color:#3ddc97;color:#3ddc97}
+.toast{position:fixed;left:50%;bottom:90px;z-index:80;transform:translateX(-50%);padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--pink));color:#1a0b12;font-weight:700;box-shadow:0 20px 40px -10px rgba(255,92,138,.5);animation:toast 2.6s ease forwards;pointer-events:none}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,20px) scale(.9)}12%{opacity:1;transform:translate(-50%,0) scale(1.05)}20%{transform:translate(-50%,0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-10px)}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:79}
 /* live hero */
 header.hero-band{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:center;padding-bottom:clamp(40px,6vw,72px);isolation:isolate}
 header.hero-band>.wrap{position:relative;z-index:2;width:100%}
@@ -170,8 +218,8 @@ header.hero-band::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 <header class="band hero-band"><div id="space" aria-hidden="true"></div><div class="wrap"><div class="hero"><div>
  <p class="eyebrow" data-i18n="home.eyebrow">Ascent · a free, open project</p>
  <h1 data-i18n="home.lede">Cheap, clean energy for everyone. What's stopping us, and how you can help in 10 minutes.</h1>
- <p class="what" data-i18n="home.what">Almost everything you care about runs on energy: your food, your phone, your health care, your rent. If energy became clean and almost free, life would get easier for everyone. Scientists call a world that uses all the sunlight reaching Earth a "Type I civilization". Today we use about one five-hundredth of that. Getting there isn't blocked by physics. It's blocked by things people can fix: slow paperwork, disagreements between countries, and attention spent on endless scrolling. This site shows each problem in plain words, and small tasks anyone can do.</p>
- <div class="cta"><a class="btn main" href="#missions" data-i18n="home.cta.mission">Start with a 10-minute mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See the future Earth in 3D</a><a class="btn" href="/essay/" data-i18n="home.cta.essay">Read the 5-minute story</a></div>
+ <p class="what" data-i18n="home.short">Energy runs your whole life. Making it clean and almost free is possible. Here's what's in the way, and a game where you help fix it.</p>
+ <div class="cta"><a class="btn main" href="#missions" data-i18n="cta.play">Play: start a mission</a><a class="btn" href="/globe/" data-i18n="home.cta.globe">See the future Earth in 3D</a></div>
  </div><figure class="scale panel"><div class="dots" id="dots" role="img" data-i18n-attr="aria-label:home.dots.aria" aria-label="520 squares, one lit: all the energy we use today is one of 520 squares of what Earth receives"></div><figcaption data-i18n="home.scale"><b>1 lit square</b> = all the energy humanity uses today. <b>All 520 squares</b> = what a Type I world would use.</figcaption></figure></div>
  <div class="stats"><div class="stat"><b id="st-p">9</b><span data-i18n="stat.problems">big problems, explained simply</span></div><div class="stat"><b id="st-m">16</b><span data-i18n="stat.missions">missions anyone can do</span></div><div class="stat"><b>10</b><span data-i18n="stat.langs">languages</span></div><div class="stat"><b data-i18n="stat.daily.v">Daily</b><span data-i18n="stat.daily">new research read by AI</span></div></div>
 </div><a class="scrollcue" href="#map" aria-label="Scroll"></a></header>
@@ -196,10 +244,10 @@ header.hero-band::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 
 <section class="band" id="missions"><div class="wrap">
  <p class="eyebrow" data-i18n="sec.missions">Get involved</p>
- <h2 data-i18n="how.h">From curious to useful in 10 minutes</h2>
- <div class="how"><div><span class="no">01</span><b data-i18n="how.1.t">Pick a mission</b><p data-i18n="how.1.d">Most take 10 to 30 minutes and need no science background.</p></div><div><span class="no">02</span><b data-i18n="how.2.t">Do it with any AI</b><p data-i18n="how.2.d">Copy a ready-made prompt into ChatGPT, Gemini, Claude or any assistant. It guides you step by step.</p></div><div><span class="no">03</span><b data-i18n="how.3.t">Send your result</b><p data-i18n="how.3.d">An AI checks it against its sources, then it shows up on the public leaderboard with your name.</p></div></div>
- <h2 style="margin-top:clamp(56px,7vw,96px)" data-i18n="missions.h">Missions: small things you can do</h2>
- <p class="sub" data-i18n="missions.sub">Pick one. Most need no science, just curiosity, and many take 10 minutes. Stuck? "Copy AI prompt" gives you a ready message to paste into ChatGPT, Gemini, Claude or any AI, and it walks you through. When you're done, press "Send your result": it opens a short public form on GitHub (free account needed). Your result shows up on the <a href="/missions/">completed missions and leaderboard</a>. You can write in any language.</p>
+ <h2 data-i18n="game.h">Play: level up the planet</h2>
+ <p class="sub" data-i18n="game.sub">Every mission earns points. Level up from Spark to Type I. Your progress is saved on this device.</p>
+ <div class="hud" id="hud"></div>
+ <div class="quiz" id="quiz"></div>
  <div class="filters" id="filters" role="group"></div>
  <div class="ms" id="ms"></div>
 </div></section>
@@ -210,6 +258,56 @@ header.hero-band::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
  <div><h5 data-i18n="foot.open">Open data</h5><ul><li><a href="https://github.com/jordymuela/ascent">GitHub</a></li><li><a href="/weekly/" data-i18n="weekly.title">What moved</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/embed/" data-i18n="embed.title">Embed the live Kardashev counter</a></li></ul></div>
 </div></footer>
 
+
+<script>
+// Ascent game: points, levels and badges, saved on this device only.
+window.GAME=(function(){
+ const KEY="ascent.game",t=k=>i18n.t(k),T=(k,v)=>i18n.t(k,v),num=n=>i18n.num(n);
+ const XP={m11:50,m1:50,m12:50,m4:50,m2:75,m15:75,m3:100,m6:100,m14:100,m5:150,m8:150,m7:200,m13:250,m10:250,m16:300,m9:300};
+ const LV=[0,100,300,700,1500,3000],LI=["✨","🔥","🕯️","⭐","☀️","🌍"];
+ const MAKER=["m13","m10","m14","m16","m9"];
+ let S;try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(_){S={}}
+ S.done=S.done||{};S.seen=S.seen||{};S.quiz=S.quiz||0;
+ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}};
+ const xp=id=>XP[id]||50;
+ const total=()=>Object.keys(S.done).reduce((a,id)=>a+xp(id),0)+S.quiz*10;
+ const level=p=>{let i=0;LV.forEach((v,j)=>{if(p>=v)i=j});return i;};
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ function confetti(){if(reduce)return;let c=document.getElementById("confetti");if(!c){c=document.createElement("canvas");c.id="confetti";document.body.appendChild(c);}
+  const W=c.width=innerWidth,H=c.height=innerHeight,g=c.getContext("2d"),cols=["#8fd3ff","#ffc46b","#ff5c8a","#b9a4ff","#3ddc97"];
+  const P=Array.from({length:140},()=>({x:W/2+(Math.random()-.5)*80,y:H*.62,vx:(Math.random()-.5)*14,vy:-8-Math.random()*12,r:4+Math.random()*5,c:cols[Math.random()*5|0],a:Math.random()*6,s:(Math.random()-.5)*.3}));
+  let f=0;(function d(){g.clearRect(0,0,W,H);P.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.a+=p.s;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);g.restore();});if(++f<150)requestAnimationFrame(d);else g.clearRect(0,0,W,H);})();}
+ function toast(msg){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=msg;document.body.appendChild(d);setTimeout(()=>d.remove(),2700);}
+ function badges(){const n=Object.keys(S.done).length;return[
+  ["first","👣",n>=1],["curious","🔭",Object.keys(S.seen).length>=3],["quiz","🏆",S.quiz>=5],["team","🤝",n>=3],["maker","🛠️",MAKER.some(id=>S.done[id])]];}
+ function hud(){const el=document.getElementById("hud");if(!el)return;const p=total(),L=level(p),nx=LV[L+1],nm=t("lvl."+(L+1));
+  const pct=nx?((p-LV[L])/(nx-LV[L]))*100:100,n=Object.keys(S.done).length,all=Object.keys(XP).length;
+  el.innerHTML=`<div class="lv" aria-hidden="true">${LI[L]}</div><div><div class="nm">${esc(T("game.level",{n:num(L+1)}))}<b>${esc(nm)}</b></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:0"></i></div><div class="meta"><span>${esc(nx?T("game.next",{n:num(nx-p),name:t("lvl."+(L+2))}):t("game.max"))}</span><span>${esc(T("game.done",{a:num(n),b:num(all)}))}</span></div></div><div class="pts">${num(p)}<small>XP</small></div><div class="badges" aria-label="${esc(t("game.badges"))}">${badges().map(([k,i,g])=>`<span class="badge${g?" got":""}" title="${esc(t("badge."+k+".d"))}"><i aria-hidden="true">${i}</i>${esc(t("badge."+k+".t"))}</span>`).join("")}</div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const b=el.querySelector(".bar i");if(b)b.style.width=pct+"%";}));}
+ function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+ function award(before){const L0=level(before),L1=level(total());if(L1>L0){setTimeout(()=>toast(T("game.levelup",{name:t("lvl."+(L1+1))})),900);confetti();}}
+ function toggle(id,btn){const before=total(),a=document.getElementById(id);
+  if(S.done[id]){delete S.done[id];btn.textContent=T("game.did",{n:num(xp(id))});a&&a.classList.remove("did");}
+  else{S.done[id]=Date.now();btn.textContent=t("game.undo");a&&a.classList.add("did");confetti();toast(T("game.toast",{n:num(xp(id))}));award(before);}
+  save();hud();}
+ function seen(id){if(!S.seen[id]){const before=total();S.seen[id]=1;save();if(Object.keys(S.seen).length===3){toast("🔭 "+t("badge.curious.t"));}hud();award(before);}}
+ // quiz
+ let qi=-1,score=0,order=[];
+ function quiz(){const el=document.getElementById("quiz");if(!el)return;
+  if(qi<0){el.innerHTML=`<div class="row" style="justify-content:space-between"><div><h3>🧠 ${esc(t("quiz.h"))}</h3><p class="qs" style="margin:4px 0 0">${esc(t("quiz.sub"))}</p></div><button class="btn small main" type="button" id="qgo">${esc(S.quiz?t("quiz.again"):t("quiz.start"))}</button></div>`;
+   el.querySelector("#qgo").onclick=()=>{qi=0;score=0;order=[1,2,3,4,5];quiz();};return;}
+  if(qi>=order.length){const before=total();if(score>S.quiz){S.quiz=score;save();}
+   el.innerHTML=`<div class="row" style="justify-content:space-between"><h3>${score===5?"🏆":"🎉"} ${esc(T("quiz.end",{a:num(score),b:num(order.length)}))}</h3><button class="btn small" type="button" id="qgo">${esc(t("quiz.again"))}</button></div>`;
+   el.querySelector("#qgo").onclick=()=>{qi=0;score=0;quiz();};if(score>=4)confetti();award(before);hud();return;}
+  const [q,a,b,c,ex]=t("quiz."+order[qi]).split("|"),opts=[[a,1],[b,0],[c,0]].sort(()=>Math.random()-.5);
+  el.innerHTML=`<p class="qs">${esc(T("quiz.q",{a:num(qi+1),b:num(order.length)}))}</p><h3>${esc(q)}</h3><div class="opts">${opts.map(([o,k])=>`<button type="button" data-k="${k}">${esc(o)}</button>`).join("")}</div><div class="row"><p class="fb" aria-live="polite"></p></div>`;
+  el.querySelectorAll(".opts button").forEach(bt=>bt.onclick=()=>{if(el.dataset.lock)return;el.dataset.lock=1;const ok=bt.dataset.k==="1";if(ok)score++;
+   el.querySelectorAll(".opts button").forEach(x=>x.classList.add(x.dataset.k==="1"?"ok":x===bt?"no":"x"));
+   el.querySelector(".fb").textContent=(ok?t("quiz.right"):t("quiz.wrong"))+" "+ex;
+   const n=document.createElement("button");n.className="btn small main";n.type="button";n.textContent=t("quiz.next");n.onclick=()=>{delete el.dataset.lock;qi++;quiz();};el.querySelector(".row").appendChild(n);n.focus();});}
+ return {xp,has:id=>!!S.done[id],toggle,hud,quiz,seen};
+})();
+</script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -222,6 +320,8 @@ let G=null;
 const kf=k=>num(k,{minimumFractionDigits:2,maximumFractionDigits:2});
 const mult=k=>num(Math.round(Math.pow(10,(k-0.7286)*10)));
 function pos(k){return ((k-K0)/(1-K0))*100;}
+const ICON={coord:"🤝",risk:"🛡️",know:"📚",attn:"📱",growth:"📈",grid:"🌍",maint:"🔧",heat:"🔥",space:"🚀"};
+const MICON={m11:"💬",m1:"🗣️",m12:"🤔",m15:"🌐",m2:"✅",m3:"🔎",m4:"⚡",m5:"⏱️",m6:"☀️",m7:"📵",m8:"🎙️",m13:"🎨",m14:"✍️",m10:"🖍️",m16:"🛠️",m9:"🧪"};
 function render(){
   $("dots").innerHTML="<i></i>".repeat(520);
   const bars=G.nodes.filter(n=>!n.parent).sort((a,b)=>a.k-b.k);
@@ -230,19 +330,21 @@ function render(){
   $("road").insertAdjacentHTML("beforeend",ks.map(k=>{const bs=bars.filter(b=>b.k===k);const p=Math.min(97,Math.max(3,pos(k)));
     return `<div class="stop" style="left:${p}%"><button data-id="${esc(bs[0].id)}" aria-label="${esc(bs.map(b=>b.title).join(", "))}"></button></div><div class="mark" style="left:${p}%">${k<0.73?esc(t("road.today")):esc(t("road.later",{x:mult(k)}))}</div>`}).join(""));
   $("cards").innerHTML=bars.map((b,i)=>{const n=kids(b.id),pc=n.reduce((s,x)=>s+(x.papers||[]).length,0),now=b.k<0.73;
-    return `<button class="card" data-id="${esc(b.id)}"><span class="no">${String(i+1).padStart(2,"0")}</span><b>${esc(b.title)}</b><span>${esc(b.summary)}</span><small>${esc(t("card.subs",{n:num(n.length)}))} · ${esc(t("card.papers",{n:num(pc)}))}</small><em class="chip${now?" now":""}" style="font-style:normal">${esc(now?t("card.today"):t("card.bites",{x:mult(b.k)}))}</em></button>`}).join("");
+    return `<button class="card ico" data-id="${esc(b.id)}"><span class="em" aria-hidden="true">${ICON[b.id]||"⚡"}</span><b>${esc(b.title)}</b><small>${esc(now?t("card.today"):t("card.bites",{x:mult(b.k)}))}</small><span class="tap">${esc(t("card.tap"))} →</span></button>`}).join("");
   $("st-p").textContent=num(bars.length);$("st-m").textContent=num(G.missions.length);
   $("upd").textContent=t("moved.last",{d:date(G.updated,{day:"numeric",month:"long",year:"numeric"})});
-  $("moves").innerHTML=moves.length?moves.slice(0,8).map(m=>{const n=G.nodes.find(x=>x.id===m.node);
+  $("moves").innerHTML=moves.length?moves.slice(0,3).map(m=>{const n=G.nodes.find(x=>x.id===m.node);
     return `<div class="mv"><b>${esc(m.headline)}</b><span>${esc(date(m.date,{day:"numeric",month:"short",year:"numeric"}))} · ${esc(n?n.title:"")} · ${/^https:\/\//.test(m.url)?`<a href="${esc(m.url)}">${esc(t("moved.paper"))}</a>`:""}</span></div>`}).join(""):`<p class="sub">${esc(t("moved.none"))}</p>`;
   const CAT={m13:"design",m10:"design",m14:"write",m16:"build",m9:"build"},cat=m=>CAT[m.id]||"anyone";
   $("filters").innerHTML=["all","anyone","design","write","build"].map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-who="${i?c:""}">${esc(t("filter."+c))}</button>`).join("");
-  $("ms").innerHTML=G.missions.map((m,i)=>{const n=G.nodes.find(x=>x.id===m.node);const en=m.title_en||m.title;
+  $("ms").innerHTML=G.missions.map((m,i)=>{const en=m.title_en||m.title;
     const c=DONE[m.id]||0, u=`https://github.com/${REPO}/issues/new?template=mission.yml&title=${encodeURIComponent("["+m.id+"] "+en)}&mission=${encodeURIComponent(m.id+" · "+en)}`;
-    return `<article class="m${i===0?" first":""}" id="${esc(m.id)}" data-who="${cat(m)}"><div class="mtop"><span class="pill time">${esc(m.time)}</span><span class="pill">${esc(m.who)}</span></div><h4>${esc(m.title)}</h4><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small${i===0?" main":""}" data-prompt="${esc(m.id)}">${esc(t("m.copy"))}</button><a class="btn small" href="${u}" target="_blank" rel="noopener">${esc(t("m.send"))}</a><a class="done" href="/missions/#${esc(m.id)}">${esc(c?t("m.done",{n:num(c)}):t("m.first"))}</a></div></article>`}).join("");
+    const xp=GAME.xp(m.id), did=GAME.has(m.id);
+    return `<article class="m${i===0?" first":""}${did?" did":""}" id="${esc(m.id)}" data-who="${cat(m)}"><div class="mhead"><span class="mem" aria-hidden="true">${MICON[m.id]||"✨"}</span><div><h4>${esc(m.title)}</h4><div class="mtop"><span class="pill time">${esc(m.time)}</span><span class="pill xp">+${num(xp)} XP</span></div></div></div><button class="mplay" type="button" aria-expanded="false" data-play="${esc(m.id)}">${esc(did?t("game.didok"):t("game.play"))}</button><div class="mbody" hidden><ol>${m.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><p>${esc(m.why)}</p><div class="mact"><button class="btn small main" data-prompt="${esc(m.id)}">${esc(t("m.copy"))}</button><button class="btn small did" type="button" data-did="${esc(m.id)}">${esc(did?t("game.undo"):t("game.did",{n:num(xp)}))}</button><a class="btn small" href="${u}" target="_blank" rel="noopener">${esc(t("m.send"))}</a><a class="done" href="/missions/#${esc(m.id)}">${esc(c?t("m.done",{n:num(c)}):t("m.first"))}</a></div></div></article>`}).join("");
+  GAME.hud();GAME.quiz();
   open(location.hash.slice(1)||null,false);
 }
-function open(id,scroll){
+function open(id,scroll){if(id&&window.GAME)GAME.seen(id);
   const b=G.nodes.find(n=>n.id===id&&!n.parent);
   document.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",c.dataset.id===id));
   if(!b){$("detail").innerHTML="";return;}
@@ -252,7 +354,9 @@ function open(id,scroll){
 }
 function promptFor(m){const n=G.nodes.find(x=>x.id===m.node)||{},b=G.nodes.find(x=>x.id===n.parent)||n;
   return t("prompt",{site:location.origin,title:m.title,id:m.id,time:m.time,barrier:b.title||"",sub:n.title||"",summary:n.summary||"",unblock:n.unblock||"",steps:m.steps.map((s,i)=>(i+1)+". "+s).join("\n"),why:m.why,language:i18n.name});}
-document.addEventListener("click",async e=>{const f=e.target.closest("#filters button");if(f){document.querySelectorAll("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===f));document.querySelectorAll(".m").forEach(m=>m.hidden=!!f.dataset.who&&m.dataset.who!==f.dataset.who);return;}
+document.addEventListener("click",async e=>{const pl=e.target.closest("[data-play]");if(pl){const a=pl.closest(".m"),bd=a.querySelector(".mbody"),o=bd.hidden;bd.hidden=!o;pl.setAttribute("aria-expanded",String(o));a.classList.toggle("open",o);if(o)pl.textContent=t("game.hide");else pl.textContent=GAME.has(a.id)?t("game.didok"):t("game.play");return;}
+  const dd=e.target.closest("[data-did]");if(dd){GAME.toggle(dd.dataset.did,dd);return;}
+  const f=e.target.closest("#filters button");if(f){document.querySelectorAll("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===f));document.querySelectorAll(".m").forEach(m=>m.hidden=!!f.dataset.who&&m.dataset.who!==f.dataset.who);return;}
   const p=e.target.closest("[data-prompt]");if(p){const m=G.missions.find(x=>x.id===p.dataset.prompt);const tx=promptFor(m);try{await navigator.clipboard.writeText(tx);p.textContent=t("m.copied");}catch(_){prompt(t("m.copy"),tx);}setTimeout(()=>p.textContent=t("m.copy"),4000);return;}
   const b=e.target.closest("[data-id]");if(!b)return;history.replaceState(null,"","#"+b.dataset.id);open(b.dataset.id,true);});
 addEventListener("hashchange",()=>open(location.hash.slice(1),true));
