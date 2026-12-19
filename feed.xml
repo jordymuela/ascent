@@ -6,6 +6,29 @@
   <description>Research that shifted the picture on the barriers between humanity and a Type I civilization.</description>
   <language>en</language>
   <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
-
+  <item>
+   <title>Researchers report an AI system that ran 40 wireless-network studies on its own, with every result traceable and reproducible by rerunning its code.</title>
+   <link>https://arxiv.org/abs/2612.23943</link>
+   <guid isPermaLink="false">2026-12-19:https://arxiv.org/abs/2612.23943</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Knowledge is scattered · AI that does research</category>
+   <description>Knowledge is scattered · AI that does research. Researchers report an AI system that ran 40 wireless-network studies on its own, with every result traceable and reproducible by rerunning its code.</description>
+  </item>
+  <item>
+   <title>A study suggests a brain-inspired, much smaller image-and-text AI could keep up to 92.5% of its reasoning while using 84.3% less energy.</title>
+   <link>https://arxiv.org/abs/2612.28168</link>
+   <guid isPermaLink="false">2026-12-19:https://arxiv.org/abs/2612.28168</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Wasted attention · Who gets to use AI</category>
+   <description>Wasted attention · Who gets to use AI. A study suggests a brain-inspired, much smaller image-and-text AI could keep up to 92.5% of its reasoning while using 84.3% less energy.</description>
+  </item>
+  <item>
+   <title>Researchers propose an add-on that, in computer simulations, stopped a solar, wind or battery plant from shaking the grid without changing its own controls.</title>
+   <link>https://arxiv.org/abs/2612.25657</link>
+   <guid isPermaLink="false">2026-12-19:https://arxiv.org/abs/2612.25657</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+   <category>A power grid for the whole planet · Keeping the lights on with sun and wind</category>
+   <description>A power grid for the whole planet · Keeping the lights on with sun and wind. Researchers propose an add-on that, in computer simulations, stopped a solar, wind or battery plant from shaking the grid without changing its own controls.</description>
+  </item>
  </channel>
 </rss>
