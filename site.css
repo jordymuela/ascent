@@ -18,3 +18,15 @@ nav.top a.navcta:hover{color:#04101f;background:#b3e2ff}
 @media(max-width:720px){nav.top{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:16px}nav.top::-webkit-scrollbar{display:none}nav.top a,nav.top select{flex:none}}
 @media(max-width:720px){nav.top .brand{order:-2}nav.top select.lang{order:-1;min-height:32px}}
 [dir=rtl] .eyebrow,[dir=rtl] .ends,[dir=rtl] .mark,[dir=rtl] .foot h5,:lang(hi) .eyebrow,:lang(bn) .eyebrow,:lang(hi) .ends,:lang(bn) .ends{letter-spacing:0;font-family:inherit}
+
+/* shared footer for inner pages */
+footer.sitefoot{margin-top:72px;border-top:1px solid #1a2645;background:#0a1124;padding:48px max(5vw,20px) 56px;font:15px/1.6 "Hanken Grotesk",system-ui,sans-serif;color:#9fb1cb}
+footer.sitefoot .sf-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,.6fr));gap:32px}
+footer.sitefoot a{color:#8fd3ff}
+footer.sitefoot .brandline{display:flex;align-items:center;gap:10px;color:#eef4ff;font-weight:600;font-size:18px;margin-bottom:12px}
+footer.sitefoot h5{font:500 12px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#6f82a3;margin:6px 0 14px}
+footer.sitefoot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer.sitefoot ul a{color:#9fb1cb;text-decoration:none}
+footer.sitefoot ul a:hover{color:#eef4ff}
+@media(max-width:720px){footer.sitefoot .sf-in{grid-template-columns:minmax(0,1fr)}}
+[dir=rtl] footer.sitefoot h5,:lang(hi) footer.sitefoot h5,:lang(bn) footer.sitefoot h5{letter-spacing:0;font-family:inherit}
