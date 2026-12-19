@@ -88,7 +88,7 @@
     const w = bubble("a w", T("ask.wait"));
     let reply = "", cls = "a";
     try {
-      const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: hist.slice(-8), lang: window.i18n ? i18n.lang : "", page: location.pathname }) });
+      const r = await fetch("/api/chat/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: hist.slice(-8), lang: window.i18n ? i18n.lang : "", page: location.pathname }) });
       const j = await r.json().catch(() => ({}));
       if (r.ok && j.reply) reply = j.reply;
       else if (r.ok && j.refused) { reply = T("ask.refused"); cls = "e"; }
@@ -105,7 +105,7 @@
     fill(); render();
   }
   (window.i18n ? i18n.ready : Promise.resolve()).then(fill);
-  if (/^https?:$/.test(location.protocol)) fetch("/api/chat").then(r => r.ok ? r.json() : null).then(j => { if (j && j.enabled) setChat(true); }).catch(() => {});
+  if (/^https?:$/.test(location.protocol)) fetch("/api/chat/").then(r => r.ok ? r.json() : null).then(j => { if (j && j.enabled) setChat(true); }).catch(() => {});
   send.addEventListener("click", ask);
   ta.addEventListener("keydown", e => { if (chat && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); } });
   box.querySelector(".new").addEventListener("click", () => { hist = []; save(); render(); ta.focus(); });
