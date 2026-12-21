@@ -5,7 +5,15 @@
   <link>https://ascent-type1.vercel.app/weekly/</link>
   <description>Research that shifted the picture on the barriers between humanity and a Type I civilization.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <item>
+   <title>A study using Norwegian market data suggests reusing old electric-car batteries as grid storage beats recycling only for packs still in very good health.</title>
+   <link>https://arxiv.org/abs/2612.30327</link>
+   <guid isPermaLink="false">2026-12-21:https://arxiv.org/abs/2612.30327</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Fixing it forever · Recycling panels, turbines and batteries</category>
+   <description>Fixing it forever · Recycling panels, turbines and batteries. A study using Norwegian market data suggests reusing old electric-car batteries as grid storage beats recycling only for packs still in very good health.</description>
+  </item>
   <item>
    <title>Researchers report an AI system that ran 40 wireless-network studies on its own, with every result traceable and reproducible by rerunning its code.</title>
    <link>https://arxiv.org/abs/2612.23943</link>
