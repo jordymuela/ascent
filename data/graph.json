@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "nodes": [
   {
    "id": "coord",
@@ -727,6 +727,12 @@
    "unblock": "Recycling that recovers silver, silicon and lithium and still makes money.",
    "query": "abs:recycling AND (abs:photovoltaic OR abs:battery)",
    "papers": [
+    {
+     "id": "2612.30327",
+     "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+     "year": 2026,
+     "abstract": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity market revenue and new storage pack prices in 2025. Counting only battery costs and a conservative second life, a lithium iron phosphate (LFP) pack at a state of health of 0.80 needs 28.4 euros per kWh of usable capacity and year. Day-ahead arbitrage falls short in every bidding zone, while frequency cont"
+    },
     {
      "id": "2603.18520",
      "title": "Robotic Agentic Platform for Intelligent Electric Vehicle Disassembly",
@@ -1577,6 +1583,12 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-21",
+   "node": "m_recycle",
+   "headline": "A study using Norwegian market data suggests reusing old electric-car batteries as grid storage beats recycling only for packs still in very good health.",
+   "url": "https://arxiv.org/abs/2612.30327"
+  },
   {
    "date": "2026-12-19",
    "node": "k_ai4sci",
