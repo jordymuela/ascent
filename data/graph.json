@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "nodes": [
   {
    "id": "coord",
@@ -594,6 +594,12 @@
    "query": "abs:\"energy system model\" AND abs:global AND abs:open",
    "papers": [
     {
+     "id": "2612.32256",
+     "title": "European gas infrastructure data for energy system modeling",
+     "year": 2026,
+     "abstract": "This paper presents OpenGasGrid, an open dataset of the European gas infrastructure for energy system modeling. The dataset builds on a detailed representation of the gas transmission network, created through heads-up digitization and georeferencing of the ENTSOG/GIE System Capacity Map. This network is enriched with pipeline data from open sources, including Global Energy Monitor and OpenStreetMap, assigned through graph-based route matching, while missing pipeline diameters and operating pressure limits are approximated using machine learning and rule-based methods. Compressor stations, gas "
+    },
+    {
      "id": "2607.01471",
      "title": "Near-Term Emission Targets Need Immediate Attention in the USA",
      "year": 2026,
@@ -1111,6 +1117,12 @@
    "query": "abs:\"AI alignment\"",
    "papers": [
     {
+     "id": "2612.31995",
+     "title": "AI Alignment: Incomplete Communication and Guardrail Design",
+     "year": 2026,
+     "abstract": "We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences differ from hers. She can state her preferences on a limited number of dimensions, perfectly aligning the AI with her on those dimensions, and can impose guardrails on its actions. Without guardrails, no instruction hurts, the values of instructions are additive, and she should c"
+    },
+    {
      "id": "2606.14315",
      "title": "'AI Alignment' Encompasses Competing Technical Priorities",
      "year": 2026,
@@ -1583,6 +1595,12 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-22",
+   "node": "p_model",
+   "headline": "Researchers released a free dataset of Europe's gas network, reporting 68.3% of official pipeline length covered, versus 59.6% in the fullest earlier one.",
+   "url": "https://arxiv.org/abs/2612.32256"
+  },
   {
    "date": "2026-12-21",
    "node": "m_recycle",
