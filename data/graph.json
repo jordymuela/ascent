@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "nodes": [
   {
    "id": "coord",
@@ -1353,6 +1353,18 @@
    "query": "abs:\"AI scientist\" OR abs:\"automated scientific discovery\"",
    "papers": [
     {
+     "id": "2612.37602",
+     "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+     "year": 2026,
+     "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments a"
+    },
+    {
+     "id": "2612.35038",
+     "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+     "year": 2026,
+     "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding a"
+    },
+    {
      "id": "2612.23943",
      "title": "An AI scientist for verifiable wireless communications research",
      "year": 2026,
@@ -1381,12 +1393,6 @@
      "title": "How Far Are AI Scientists from Changing the World?",
      "year": 2025,
      "abstract": "The emergence of large language models (LLMs) is propelling automated scientific discovery to the next level, with LLM-based Artificial Intelligence (AI) Scientist systems now taking the lead in scientific research. Several influential works have already appeared in the field of AI Scientist systems, with AI-generated research papers having been accepted at the ICLR 2025 workshop, suggesting that a human-level AI Scientist capable of uncovering phenomena previously unknown to humans, may soon become a reality. In this survey, we focus on the central question: How far are AI scientists from cha"
-    },
-    {
-     "id": "2506.01372",
-     "title": "AI Scientists Fail Without Strong Implementation Capability",
-     "year": 2025,
-     "abstract": "The emergence of Artificial Intelligence (AI) Scientist represents a paradigm shift in scientific discovery, with large language models (LLMs) taking the lead as the primary executor in the entire scientific workflow from idea generation to experiment implementation. Recent AI Scientist studies demonstrate sufficient capabilities for independent scientific discovery, with the generated research reports gaining acceptance at the ICLR 2025 workshop and ACL 2025, arguing that a human-level AI Scientist, capable of uncovering phenomena previously unknown to humans, may be imminent. Despite this su"
     },
     {
      "id": "2511.04583",
@@ -1595,6 +1601,18 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-23",
+   "node": "k_ai4sci",
+   "headline": "A study reports the best AI tested worked out made-up laws of nature in 80.2% of simulated lab tests; the best open model, 14.7%.",
+   "url": "https://arxiv.org/abs/2612.37602"
+  },
+  {
+   "date": "2026-12-23",
+   "node": "k_ai4sci",
+   "headline": "A study reports the best of eight AI agents completed 26 of 45 simulated lab experiments, with some well-executed runs missing required observations.",
+   "url": "https://arxiv.org/abs/2612.35038"
+  },
   {
    "date": "2026-12-22",
    "node": "p_model",
