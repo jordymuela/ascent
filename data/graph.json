@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "nodes": [
   {
    "id": "coord",
@@ -1174,6 +1174,12 @@
    "query": "abs:biosecurity OR abs:\"pandemic preparedness\"",
    "papers": [
     {
+     "id": "2612.38435",
+     "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+     "year": 2026,
+     "abstract": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ense"
+    },
+    {
      "id": "2508.01142",
      "title": "Generative AI-Driven Decision-Making for Disease Control and Pandemic Preparedness Model 4.0 in Rural Communities of Bangladesh: Management Informatics Approach",
      "year": 2025,
@@ -1416,6 +1422,18 @@
    "query": "abs:reproducibility AND abs:research",
    "papers": [
     {
+     "id": "2612.38564",
+     "title": "Reproducibility in Machine-Learning research in engineering: Practices, Barriers, and policy preferences",
+     "year": 2026,
+     "abstract": "Although reproducibility has received increasing attention in Machine Learning (ML) research, little is known about how researchers perceive reproducibility practices, barriers, and institutional policies. We surveyed 588 researchers who had published ML research in engineering-related fields to examine their experiences with reproducing published research, sharing and reusing computational artifacts and datasets, perceived barriers, and support for stronger reproducibility requirements. Two-thirds of respondents reported having attempted to reproduce results from another study. Insufficient d"
+    },
+    {
+     "id": "2612.38107",
+     "title": "Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research",
+     "year": 2026,
+     "abstract": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability. Yet we still see few instances of replication within visualization literature and lack consensus on actionable guidelines for employing these ideas to enhance scientific integrity. This paper presents interviews with 28 experienced visualization researchers, focusing on reproducibility, replicability, and their role in promoting rigorous empirical foundations in visualization research. Although experts agree on the "
+    },
+    {
      "id": "2612.26571",
      "title": "RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification",
      "year": 2026,
@@ -1450,18 +1468,6 @@
      "title": "Reproducibility in machine learning for medical imaging",
      "year": 2022,
      "abstract": "Reproducibility is a cornerstone of science, as the replication of findings is the process through which they become knowledge. It is widely considered that many fields of science are undergoing a reproducibility crisis. This has led to the publications of various guidelines in order to improve research reproducibility. This didactic chapter intends at being an introduction to reproducibility for researchers in the field of machine learning for medical imaging. We first distinguish between different types of reproducibility. For each of them, we aim at defining it, at describing the requiremen"
-    },
-    {
-     "id": "2108.12383",
-     "title": "A Guide to Computational Reproducibility in Signal Processing and Machine Learning",
-     "year": 2021,
-     "abstract": "Computational reproducibility is a growing problem that has been extensively studied among computational researchers and within the signal processing and machine learning research community. However, with the changing landscape of signal processing and machine learning research come new obstacles and unseen challenges in creating reproducible experiments. Due to these new challenges most computational experiments have become difficult, if not impossible, to be reproduced by an independent researcher. In 2016 a survey conducted by the journal Nature found that 50% of researchers were unable to "
-    },
-    {
-     "id": "2105.06743",
-     "title": "Reasons, Challenges and Some Tools for Doing Reproducible Research in Transportation Research",
-     "year": 2021,
-     "abstract": "This paper introduces reproducible research, and explains its importance, benefits and challenges. Some important tools for conducting reproducible research in Transportation Research are also introduced. Moreover, the source code for generating this paper has been designed in a way so that it can be used as a template for researchers to write their future journal papers as dynamic and reproducible documents."
     }
    ],
    "terms": [
@@ -1601,6 +1607,18 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-24",
+   "node": "r_bio",
+   "headline": "A study suggests software can spot many proteins designed by the AI tools it tested, from their sequence alone, which could support biosecurity screening.",
+   "url": "https://arxiv.org/abs/2612.38435"
+  },
+  {
+   "date": "2026-12-24",
+   "node": "k_repro",
+   "headline": "In a survey of 588 researchers publishing machine-learning work in engineering fields, more than 70% supported stronger requirements for reproducible results.",
+   "url": "https://arxiv.org/abs/2612.38564"
+  },
   {
    "date": "2026-12-23",
    "node": "k_ai4sci",
