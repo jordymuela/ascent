@@ -5,7 +5,23 @@
   <link>https://ascent-type1.vercel.app/weekly/</link>
   <description>Research that shifted the picture on the barriers between humanity and a Type I civilization.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <item>
+   <title>A study suggests software can spot many proteins designed by the AI tools it tested, from their sequence alone, which could support biosecurity screening.</title>
+   <link>https://arxiv.org/abs/2612.38435</link>
+   <guid isPermaLink="false">2026-12-24:https://arxiv.org/abs/2612.38435</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Not destroying ourselves · Preventing man-made pandemics</category>
+   <description>Not destroying ourselves · Preventing man-made pandemics. A study suggests software can spot many proteins designed by the AI tools it tested, from their sequence alone, which could support biosecurity screening.</description>
+  </item>
+  <item>
+   <title>In a survey of 588 researchers publishing machine-learning work in engineering fields, more than 70% supported stronger requirements for reproducible results.</title>
+   <link>https://arxiv.org/abs/2612.38564</link>
+   <guid isPermaLink="false">2026-12-24:https://arxiv.org/abs/2612.38564</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Knowledge is scattered · Results that don&apos;t hold up</category>
+   <description>Knowledge is scattered · Results that don&apos;t hold up. In a survey of 588 researchers publishing machine-learning work in engineering fields, more than 70% supported stronger requirements for reproducible results.</description>
+  </item>
   <item>
    <title>A study reports the best AI tested worked out made-up laws of nature in 80.2% of simulated lab tests; the best open model, 14.7%.</title>
    <link>https://arxiv.org/abs/2612.37602</link>
