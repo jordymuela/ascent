@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "nodes": [
   {
    "id": "coord",
@@ -1359,6 +1359,12 @@
    "query": "abs:\"AI scientist\" OR abs:\"automated scientific discovery\"",
    "papers": [
     {
+     "id": "2612.40791",
+     "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
+     "year": 2026,
+     "abstract": "One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves this inverse problem using an experience database to optimize measurement conditions, optical models and inversion tools, guided by a four-dimensional oracle in digital-twin space. The oracle evaluates every option against ground truth, rarely available experimentally. A 186-dimensional vector derived from sample analysis retrieves analog"
+    },
+    {
      "id": "2612.37602",
      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
      "year": 2026,
@@ -1399,12 +1405,6 @@
      "title": "How Far Are AI Scientists from Changing the World?",
      "year": 2025,
      "abstract": "The emergence of large language models (LLMs) is propelling automated scientific discovery to the next level, with LLM-based Artificial Intelligence (AI) Scientist systems now taking the lead in scientific research. Several influential works have already appeared in the field of AI Scientist systems, with AI-generated research papers having been accepted at the ICLR 2025 workshop, suggesting that a human-level AI Scientist capable of uncovering phenomena previously unknown to humans, may soon become a reality. In this survey, we focus on the central question: How far are AI scientists from cha"
-    },
-    {
-     "id": "2511.04583",
-     "title": "Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper",
-     "year": 2025,
-     "abstract": "Understanding the current capabilities and risks of AI Scientist systems (autoresearch) is essential for ensuring trustworthy and sustainable AI-driven scientific progress while preserving the integrity of the academic ecosystem. To this end, we develop Jr. AI Scientist, a state-of-the-art autonomous AI scientist system that mimics the core research workflow of a novice student researcher: Given the baseline paper from the human mentor, it analyzes its limitations, formulates novel hypotheses for improvement, iteratively experiments until improvements are achieved, and writes a paper with the "
     }
    ],
    "terms": [
@@ -1607,6 +1607,12 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-25",
+   "node": "k_ai4sci",
+   "headline": "A study reports an AI system reached expert-level pass rates analysing light measurements of 118 real samples, without prior information about them.",
+   "url": "https://arxiv.org/abs/2612.40791"
+  },
   {
    "date": "2026-12-24",
    "node": "r_bio",
