@@ -5,7 +5,15 @@
   <link>https://ascent-type1.vercel.app/weekly/</link>
   <description>Research that shifted the picture on the barriers between humanity and a Type I civilization.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <item>
+   <title>A study reports an AI system reached expert-level pass rates analysing light measurements of 118 real samples, without prior information about them.</title>
+   <link>https://arxiv.org/abs/2612.40791</link>
+   <guid isPermaLink="false">2026-12-25:https://arxiv.org/abs/2612.40791</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+   <category>Knowledge is scattered · AI that does research</category>
+   <description>Knowledge is scattered · AI that does research. A study reports an AI system reached expert-level pass rates analysing light measurements of 118 real samples, without prior information about them.</description>
+  </item>
   <item>
    <title>A study suggests software can spot many proteins designed by the AI tools it tested, from their sequence alone, which could support biosecurity screening.</title>
    <link>https://arxiv.org/abs/2612.38435</link>
