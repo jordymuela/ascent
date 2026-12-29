@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "nodes": [
   {
    "id": "coord",
@@ -734,6 +734,12 @@
    "query": "abs:recycling AND (abs:photovoltaic OR abs:battery)",
    "papers": [
     {
+     "id": "2612.42275",
+     "title": "Global technology-resolved mapping enables differentiated photovoltaic recycling",
+     "year": 2026,
+     "abstract": "Rapid expansion of global solar photovoltaic (PV) locks in substantial waste containing valuable metals and potential pollutants. Yet assessments assuming regional technology averages obscure differences in module composition and treatment. Here we develop a technology-resolved global asset inventory to classify five technologies across 37,545 utility-scale PV plants, and reconstruct their deployment and technological transitions from 1984 to 2025. Under early-loss assumptions, cumulative retired system waste reaches 188.5-277.4 Mt by 2050, with US$380 billion recoverable in the net-zero scena"
+    },
+    {
      "id": "2612.30327",
      "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
      "year": 2026,
@@ -915,6 +921,12 @@
    "unblock": "Data centres in orbit that pay for themselves.",
    "query": "abs:\"data center\" AND abs:space AND abs:orbit",
    "papers": [
+    {
+     "id": "2612.42567",
+     "title": "PCOR: Predictive Collective-Aware Orbital Routing for Space-Based AI Compute Clusters",
+     "year": 2026,
+     "abstract": "Clusters of low Earth orbit (LEO) satellites with artificial intelligence (AI) accelerators and free-space optical (FSO) links are being explored as space-based AI data centers. In the absence of failures, inter-satellite connectivity remains fixed, while orbital motion causes predictable variations in link distances and capacities. Training traffic is dominated by synchronous all-reduce, which sums the satellites' gradients and returns the sum to all. A single radiation-induced satellite failure can interrupt the all-reduce operation. We propose Predictive Collective-Aware Orbital Routing (PC"
+    },
     {
      "id": "2607.14172",
      "title": "The Cost and Network Limits of Space-Based AI Compute",
@@ -1607,6 +1619,12 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-29",
+   "node": "m_recycle",
+   "headline": "A study suggests mapping solar plants by panel type could raise recyclers' reach from 60.6% to 97.7% of thin-film panels, over the same area.",
+   "url": "https://arxiv.org/abs/2612.42275"
+  },
   {
    "date": "2026-12-25",
    "node": "k_ai4sci",
