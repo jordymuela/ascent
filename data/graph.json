@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "nodes": [
   {
    "id": "coord",
@@ -120,6 +120,12 @@
    "unblock": "Faster approvals and shorter waiting lists to connect to the grid.",
    "query": "abs:\"transmission expansion\" AND abs:planning",
    "papers": [
+    {
+     "id": "2612.44725",
+     "title": "Co-Optimizing Storage, Electrolyzer, and Grid Expansion at Nodal Resolution: Implications for German Transmission Planning",
+     "year": 2026,
+     "abstract": "The transition to a renewable energy system requires technologies that provide flexibility across time and space. This study quantifies how battery storage systems and electrolyzers affect transmission expansion requirements and system operation in Germany in 2040 by distinguishing the effects of optimizing their dispatch, siting, and capacity expansion at nodal resolution. We apply a two-step modeling approach combining a European zonal capacity expansion problem with an hourly, nodal capacity expansion problem of the German energy system. A stabilized Benders decomposition enables the effici"
+    },
     {
      "id": "2603.29867",
      "title": "Analyzing Performance and Scalability of Benders Decomposition for Generation and Transmission Expansion Planning Models",
@@ -646,6 +652,18 @@
    "query": "abs:\"grid-forming\" AND abs:inverter",
    "papers": [
     {
+     "id": "2612.45584",
+     "title": "Formulation of Synced Parallel Control Paths on the Direct Control Scheme for Seamless Grid-Forming/Grid-Following Transitions of Multiple Inverters",
+     "year": 2026,
+     "abstract": "The Control-Sync method builds on the direct control scheme for grid-forming (GFM) inverters, in which decoupled phase-angle and voltage-amplitude paths drive the PWM generator without inner current loops. In Control-Sync, the GFM and grid-following (GFL) controllers run simultaneously: the inactive controller runs in the background and is kept aligned with the active one, so the inverter can transition smoothly between modes (GFL-to-GFM and GFM-to-GFL). Because the direct scheme has no inner current loop to suppress inrush currents, current limiting during short-circuit faults or low-impedanc"
+    },
+    {
+     "id": "2612.44052",
+     "title": "PMU-Based Jacobian Estimation and Covariance Volatility Indicators for Dynamic Security Assessment with Grid-Following and Grid-Forming Inverters",
+     "year": 2026,
+     "abstract": "Rising inverter-based generation increases the need for indicators that show, from measurements alone, how close a power system is to instability. This paper estimates the power flow Jacobian from phasor measurement unit (PMU) data and pairs it with a covariance volatility indicator (CVI) for dynamic security assessment. The Jacobian is shown to be the map between the covariances of power injections and of bus voltages and angles. It is recovered from time-lagged covariances, which PMU noise does not bias. The CVI is the largest growth in voltage and angle covariance relative to a secure basel"
+    },
+    {
      "id": "2612.25657",
      "title": "Non-Intrusive Stability Enforcement for Power Transmission Systems with IBRs",
      "year": 2026,
@@ -680,12 +698,6 @@
      "title": "Developing Optimization-Based Inverter Models for Short Circuit Studies",
      "year": 2023,
      "abstract": "As inverter-based generation becomes more common in distribution networks, it is important to create models for use in optimization-based problems that accurately represent their non-linear behavior when saturated. This work presents models for grid-following and grid-forming inverters, and demonstrates their use in optimization-based fault studies. The developed models are shown to provide results in line with experimental tests from literature; however, grid-forming inverter models fail to provide feasible solutions for certain fault types even when currents, voltages, and powers from the mo"
-    },
-    {
-     "id": "2207.02818",
-     "title": "mu-synthesis-based Generalized Robust Framework for Grid-following and Grid-forming Inverters",
-     "year": 2022,
-     "abstract": "Grid-following and grid-forming inverters are integral components of microgrids and for integration of renewable energy sources with the grid. For grid following inverters, which need to emulate controllable current sources, a significant challenge is to address the large uncertainty of the grid impedance. For grid forming inverters, which need to emulate a controllable voltage source, large uncertainty due to varying loads has to be addressed. In this article, a mu-synthesis-based robust control design methodology, where performance under quantified uncertainty is guaranteed, is developed und"
     }
    ],
    "terms": [
@@ -1434,6 +1446,12 @@
    "query": "abs:reproducibility AND abs:research",
    "papers": [
     {
+     "id": "2612.44695",
+     "title": "KíLín: An Open Framework for Private AI Assistants",
+     "year": 2026,
+     "abstract": "Artificial intelligence (AI) is transforming scientific research, but its growing reliance on commercial cloud services raises concerns about data privacy, reproducibility, transparency, and user control. Here, we introduce KíLín, an open-source framework for building private AI assistants. KíLín can run entirely offline on the researcher's computer. Researchers can select language models, define project types, and develop specialized tools according to their needs and preferences. Answers include references to user-provided sources, while execution traces record the steps through which they w"
+    },
+    {
      "id": "2612.38564",
      "title": "Reproducibility in Machine-Learning research in engineering: Practices, Barriers, and policy preferences",
      "year": 2026,
@@ -1474,12 +1492,6 @@
      "title": "Reproducibility and Transparency versus Privacy and Confidentiality: Reflections from a Data Editor",
      "year": 2023,
      "abstract": "Transparency and reproducibility are often seen in opposition to privacy and confidentiality. Data that need to be kept confidential are seen as an impediment to reproducibility, and privacy would seem to inhibit transparency. I bring a more nuanced view to the discussion, and show, using examples from over 1,000 reproducibility assessments, that confidential data can very well be used in reproducible and transparent research. The key insight is that access to most confidential data, while tedious, is open to hundreds if not thousands of researchers. In cases where few researchers can consider"
-    },
-    {
-     "id": "2209.05097",
-     "title": "Reproducibility in machine learning for medical imaging",
-     "year": 2022,
-     "abstract": "Reproducibility is a cornerstone of science, as the replication of findings is the process through which they become knowledge. It is widely considered that many fields of science are undergoing a reproducibility crisis. This has led to the publications of various guidelines in order to improve research reproducibility. This didactic chapter intends at being an introduction to reproducibility for researchers in the field of machine learning for medical imaging. We first distinguish between different types of reproducibility. For each of them, we aim at defining it, at describing the requiremen"
     }
    ],
    "terms": [
@@ -1593,6 +1605,12 @@
    "query": "abs:\"energy efficiency\" AND abs:computing AND abs:AI",
    "papers": [
     {
+     "id": "2612.45924",
+     "title": "Scalable photonic neural processing on networking chiplets",
+     "year": 2026,
+     "abstract": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer. Yet these networks primarily transport rather than process information. Here we demonstrate a scalable photonic computing architecture based on optical networking chiplets, in which light enables both communication and computation. We construct a programmable system integrating semiconductor membrane laser arrays, a reconfigurable Mach-Zehnder interferometer mesh, silicon photonic receivers, field-programmable electr"
+    },
+    {
      "id": "2612.28168",
      "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
      "year": 2026,
@@ -1619,6 +1637,18 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-30",
+   "node": "t_compute",
+   "headline": "Researchers report running AI language models such as GPT-2 using light-based chips for key calculations; energy-efficiency figures are still projections from modelling.",
+   "url": "https://arxiv.org/abs/2612.45924"
+  },
+  {
+   "date": "2026-12-30",
+   "node": "c_permit",
+   "headline": "A modelling study suggests planning batteries, hydrogen plants and power lines together could cut Germany's 2040 AC power-line investment costs by 18%.",
+   "url": "https://arxiv.org/abs/2612.44725"
+  },
   {
    "date": "2026-12-29",
    "node": "m_recycle",
