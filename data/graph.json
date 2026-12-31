@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "nodes": [
   {
    "id": "coord",
@@ -885,6 +885,12 @@
    "query": "abs:\"radiative cooling\" AND abs:daytime",
    "papers": [
     {
+     "id": "2612.48487",
+     "title": "Skyward-routing radiative cooler for urban heat mitigation",
+     "year": 2026,
+     "abstract": "Radiative cooling is a promising passive strategy for dissipating heat into outer space. However, existing radiative coolers face a fundamental challenge in urban heat mitigation. Their specular or diffuse reflection can intensify solar trapping, while omnidirectional thermal emission facilitates longwave radiative exchange with hot canyon surfaces. These effects limit facade cooling, elevate ground temperatures, and increase pedestrian-level radiant heat exposure. Here, we introduce a skyward-routing radiative cooler that addresses this challenge by directing reflected sunlight and thermal em"
+    },
+    {
      "id": "2310.09304",
      "title": "Daytime radiative cooling under extreme weather conditions",
      "year": 2023,
@@ -933,6 +939,12 @@
    "unblock": "Data centres in orbit that pay for themselves.",
    "query": "abs:\"data center\" AND abs:space AND abs:orbit",
    "papers": [
+    {
+     "id": "2612.47950",
+     "title": "Data Centers in Space: A Thermal and Energy Assessment of Orbital Computing",
+     "year": 2026,
+     "abstract": "Proposals to move data centers into orbit rest mainly on two claims: space is a cold heat sink and solar energy is abundant and free. We investigate both aspects for data centers in standard low Earth orbit (LEO), dawn-dusk sun-synchronous orbit (SSO), and geostationary orbit. For a reference 10 MW IT load, about 9,100 m$^2$ of radiator is needed, more than 20 times the radiator area of the International Space Station. When continuous operation is required, the batteries for eclipse take much of the launch mass: 32.5% in standard LEO and 14.5% in dawn-dusk SSO. For dawn-dusk SSO and an expecte"
+    },
     {
      "id": "2612.42567",
      "title": "PCOR: Predictive Collective-Aware Orbital Routing for Space-Based AI Compute Clusters",
@@ -1637,6 +1649,18 @@
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-31",
+   "node": "h_compute",
+   "headline": "A study estimates launch alone for an orbital data centre, at $1,400 per kilogram, could cost three to four times a comparable ground facility's annual budget.",
+   "url": "https://arxiv.org/abs/2612.47950"
+  },
+  {
+   "date": "2026-12-31",
+   "node": "h_cool",
+   "headline": "A study reports a building surface that directs sunlight and heat skyward, keeping nearby ground 5.5 °C cooler by day than conventional diffuse cooling surfaces.",
+   "url": "https://arxiv.org/abs/2612.48487"
+  },
   {
    "date": "2026-12-30",
    "node": "t_compute",
