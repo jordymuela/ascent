@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "nodes": [
   {
    "id": "coord",
@@ -1458,6 +1458,12 @@
    "query": "abs:reproducibility AND abs:research",
    "papers": [
     {
+     "id": "2612.50230",
+     "title": "Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems",
+     "year": 2026,
+     "abstract": "Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility and model evaluation practices in this field. Using a structured checklist, we assessed a stratified random sample of 215 journal articles published between 2017 and 2026 that applied supervised ML to building energy systems. Only 4% of articles openly shared their source code, 4% shared their own data, and 2% shared both. None of the nine code repositories provided instructions for reproducing the reported results. Although 59% of articles compared the proposed method with an"
+    },
+    {
      "id": "2612.44695",
      "title": "KíLín: An Open Framework for Private AI Assistants",
      "year": 2026,
@@ -1498,12 +1504,6 @@
      "title": "Reproducibility in Machine Learning-Driven Research",
      "year": 2023,
      "abstract": "Research is facing a reproducibility crisis, in which the results and findings of many studies are difficult or even impossible to reproduce. This is also the case in machine learning (ML) and artificial intelligence (AI) research. Often, this is the case due to unpublished data and/or source-code, and due to sensitivity to ML training conditions. Although different solutions to address this issue are discussed in the research community such as using ML platforms, the level of reproducibility in ML-driven research is not increasing substantially. Therefore, in this mini survey, we review the l"
-    },
-    {
-     "id": "2305.14478",
-     "title": "Reproducibility and Transparency versus Privacy and Confidentiality: Reflections from a Data Editor",
-     "year": 2023,
-     "abstract": "Transparency and reproducibility are often seen in opposition to privacy and confidentiality. Data that need to be kept confidential are seen as an impediment to reproducibility, and privacy would seem to inhibit transparency. I bring a more nuanced view to the discussion, and show, using examples from over 1,000 reproducibility assessments, that confidential data can very well be used in reproducible and transparent research. The key insight is that access to most confidential data, while tedious, is open to hundreds if not thousands of researchers. In cases where few researchers can consider"
     }
    ],
    "terms": [
@@ -1649,6 +1649,12 @@
   }
  ],
  "moves": [
+  {
+   "date": "2027-01-01",
+   "node": "k_repro",
+   "headline": "A study of 215 papers applying machine learning to building energy found only 4% openly shared their code and 4% shared their data.",
+   "url": "https://arxiv.org/abs/2612.50230"
+  },
   {
    "date": "2026-12-31",
    "node": "h_compute",
